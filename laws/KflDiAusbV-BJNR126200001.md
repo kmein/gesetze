@@ -1,4 +1,4 @@
-% Verordnung über die Berufsausbildung für Kaufleute in den Dienstleistungsbereichen Gesundheitswesen sowie Veranstaltungswirtschaft
+% Verordnung über die Berufsausbildung für Kaufleute in den Dienstleistungsbereichen Gesundheitswesen sowie Veranstaltungswirtschaft*
 % Ausfertigungsdatum: 25.06.2001
  
 # Eingangsformel
@@ -1473,10 +1473,6 @@ Qualitätsmanagement,
 9. Materialwirtschaft
 
 fortzuführen.
-
-# Anlage 2 – (weggefallen)
-
-\-
 
 # Anlage 3 – (zu § 17)Ausbildungsrahmenplan für die Berufsausbildung zum Veranstaltungskaufmann/zur Veranstaltungskauffrau
 

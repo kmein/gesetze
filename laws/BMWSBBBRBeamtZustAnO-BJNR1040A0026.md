@@ -1,4 +1,4 @@
-% Anordnung zur Übertragung beamtenrechtlicher Befugnisse des Bundeministeriums für Wohnen, Stadtentwicklung und Bauwesen auf das Bundesamt für Bauwesen und Raumordnung  (BMWSBBBRBeamtZustAnO)
+% Anordnung zur Übertragung beamtenrechtlicher Befugnisse des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen auf das Bundesamt für Bauwesen und Raumordnung  (BMWSBBBRBeamtZustAnO)
 % Ausfertigungsdatum: 08.09.2026
  
 # Eingangsformel

@@ -25,7 +25,7 @@ Die Daten, die im Ausländerzentralregister gespeichert werden dürfen, ergeben 
 
 1. weder eine Ausländerbehörde, eine Aufnahmeeinrichtung noch das Bundesamt für Migration und Flüchtlinge aktenführende Behörde ist oder
 
-2. ein Asylgesuch geäußert hat, unerlaubt eingereist ist oder sich unerlaubt im Geltungsbereich dieses Gesetzes aufhält und nach Speicherung eines dieser Sachverhalte keine Angaben zum Zuzug oder Fortzug gespeichert wurden.
+2. einen Asylantrag gestellt hat, unerlaubt eingereist ist oder sich unerlaubt im Geltungsbereich dieses Gesetzes aufhält und nach Speicherung eines dieser Sachverhalte keine Angaben zum Zuzug oder Fortzug gespeichert wurden.
 
 (4) Die Registerbehörde ersetzt die seit dem 5. Februar 2016 nach § 3 Absatz 3 Nummer 3 gespeicherten Daten zur Teilnahme an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes rückwirkend durch Daten zur Teilnahme an einem Integrationskurs nach § 43 des Aufenthaltsgesetzes, welche ihr von der zuständigen Organisationseinheit des Bundesamtes für Migration und Flüchtlinge in einem automatisierten Verfahren übermittelt werden. Für die Richtigkeit der übermittelten Daten ist die beteiligte Organisationseinheit des Bundesamtes für Migration und Flüchtlinge verantwortlich.
 
@@ -33,7 +33,7 @@ Die Daten, die im Ausländerzentralregister gespeichert werden dürfen, ergeben 
 
 (1) Die öffentlichen Stellen, die nach dem AZR-Gesetz verpflichtet oder berechtigt sind, an die Registerbehörde Daten zu übermitteln, die im Register zu speichern sind, ergeben sich aus Spalte C der Abschnitte I und II der Anlage zu dieser Verordnung.
 
-(2) Maßgeblich für die Datenübermittlung ist der Zeitpunkt, in dem einer der Anlässe nach § 2 oder § 28 des AZR-Gesetzes oder eine Entscheidung zu einem der Anlässe nach § 3 Absatz 1 Nummer 7 oder Absatz 4 Nummer 7 oder § 29 Absatz 1 Nummer 6 des AZR-Gesetzes vorliegt. Einzelheiten zum Zeitpunkt ergeben sich aus Spalte B der Abschnitte I bis III der Anlage zu dieser Verordnung. Die zur Datenübermittlung verpflichteten Stellen haben die Daten unverzüglich zu übermitteln. Bei mehreren Anlässen oder Entscheidungen können die Daten in einer Übermittlung zusammengefaßt werden, wenn dadurch keine wesentliche Verzögerung eintritt.
+(2) Maßgeblich für die Datenübermittlung ist der Zeitpunkt, in dem einer der Anlässe nach § 2 oder § 28 des AZR-Gesetzes oder eine Entscheidung zu einem der Anlässe nach § 3 Absatz 1 Nummer 7 oder Absatz 4 Nummer 7 oder § 29 Nummer 6 des AZR-Gesetzes vorliegt. Einzelheiten zum Zeitpunkt ergeben sich aus Spalte B der Abschnitte I bis III der Anlage zu dieser Verordnung. Die zur Datenübermittlung verpflichteten Stellen haben die Daten unverzüglich zu übermitteln. Bei mehreren Anlässen oder Entscheidungen können die Daten in einer Übermittlung zusammengefaßt werden, wenn dadurch keine wesentliche Verzögerung eintritt.
 
 (3) Die Datenübermittlung an die Registerbehörde darf im Wege der Direkteingabe erfolgen. Sofern eine Zulassung der übermittelnden Stelle nach § 22 nicht möglich ist, darf die Übermittlung auch elektronisch oder schriftlich erfolgen. Die Übermittlung muss nach dem Stand der Technik abgesichert werden. Die Einhaltung des Stands der Technik wird vermutet, wenn die Übermittlung den in den Technischen Richtlinien (TR) des Bundesamtes für Sicherheit in der Informationstechnik niedergelegten Anforderungen entspricht.
 
@@ -55,7 +55,7 @@ Die Daten, die im Ausländerzentralregister gespeichert werden dürfen, ergeben 
 
 (2) Erfolgt die Datenübermittlung auf anderem Wege, übermitteln die Stellen der Registerbehörde, soweit vorhanden, die AZR-Nummer, andernfalls die ihnen bekannten Grundpersonalien. Für die Registerbehörde gilt Absatz 1 entsprechend.
 
-(3) Daten, die nach § 29 Absatz 1 Nummer 6 bis 12 des AZR-Gesetzes gespeichert werden, sind unter Angabe der Visadatei-Nummer, des Familiennamens und der Vornamen der betroffenen Person zu übermitteln, damit diese Daten dem Datensatz zugespeichert werden können, der im konkreten Visumverfahren anlässlich der Übermittlung der Daten zum Visumantrag in der AZR-Visadatei angelegt wurde. Die Registerbehörde hat programmtechnische Vorkehrungen zu treffen, dass eine Speicherung dieser Daten als neuer Datensatz ausgeschlossen ist.
+(3) Daten, die nach § 29 Nummer 6 bis 11 des AZR-Gesetzes gespeichert werden, sind unter Angabe der Visadatei-Nummer, des Familiennamens und der Vornamen der betroffenen Person zu übermitteln, damit diese Daten dem Datensatz zugespeichert werden können, der im konkreten Visumverfahren anlässlich der Übermittlung der Daten zum Visumantrag in der AZR-Visadatei angelegt wurde. Die Registerbehörde hat programmtechnische Vorkehrungen zu treffen, dass eine Speicherung dieser Daten als neuer Datensatz ausgeschlossen ist.
 
 # § 6 – Dokumente
 
@@ -269,7 +269,7 @@ Merkmalsauswahl und Auskunftsumfang bei einer Gruppenauskunft sind auf die Daten
 
 (1) Die Registerbehörde hat sicherzustellen, daß die Aufzeichnungen nach den §§ 9, 13 und 31 Abs. 3 des AZR-Gesetzes bei der Eingabe und beim Abruf von Daten, die von ihr selbst oder von anderen Stellen vorgenommen werden, durch ein selbsttätiges Verfahren erfolgen. Sie hat sich unabhängig von Prüfungen durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit durch regelmäßige Kontrollen von der ordnungsgemäßen Funktion dieses Verfahrens zu überzeugen.
 
-(2) Aufzeichnungen nach Absatz 1 sind sechs Monate nach ihrer Entstehung zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden. Aufzeichnungen nach § 4 Abs. 4 des AZR-Gesetzes sind unverzüglich nach Löschung der Übermittlungssperre, Aufzeichnungen nach § 27 Abs. 2 des AZR-Gesetzes ein Jahr nach ihrer Entstehung zu löschen.
+(2) Aufzeichnungen nach Absatz 1 sind zwei Jahre nach ihrer Entstehung zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden. Aufzeichnungen nach § 4 Abs. 4 des AZR-Gesetzes sind unverzüglich nach Löschung der Übermittlungssperre, Aufzeichnungen nach § 27 Abs. 2 des AZR-Gesetzes ein Jahr nach ihrer Entstehung zu löschen.
 
 (3) Mitteilungen nach § 11 Abs. 1 Satz 3 und Abs. 2 Satz 3 des AZR-Gesetzes sind sechs Monate nach Eingang bei der Registerbehörde zu vernichten, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.
 
@@ -323,11 +323,19 @@ c) Daten nach § 3 Absatz 4 Nummer 3 und 7 in Verbindung mit § 2 Absatz 3 Numme
 
 d) Daten zur Förderung der freiwilligen Ausreise und Reintegration nach § 3 Absatz 1 Nummer 6 des AZR-Gesetzes,
 
-3. nach zwölf Monaten Daten nach § 3 Absatz 2 Nummer 9 bis 11 in Verbindung mit § 2 Absatz 1a und 2 Nummer 1 des AZR-Gesetzes,
+e) Daten nach § 3 Absatz 2 Nummer 1a des AZR-Gesetzes
 
-4. nach 18 Monaten Daten nach § 3 Absatz 1 Nummer 7 in Verbindung mit § 2 Absatz 2b des AZR-Gesetzes,
+f) Daten nach § 3 Absatz 1 Nummer 3 und 7 in Verbindung mit § 2 Absatz 2 Nummer 14 und Daten nach § 3 Absatz 6 in Verbindung mit § 2 Absatz 4 des AZR-Gesetzes, sofern nicht Nummer 4 Buchstabe b einschlägig ist,
 
-5. nach sechs Monaten Daten zu Freiheitsentziehungen nach den §§ 62, 62b und 62c des Aufenthaltsgesetzes und Artikel 28 der Verordnung (EU) Nr. 604/2013,
+3. nach zwölf Monaten Daten nach § 3 Absatz 1 Nummer 5e und nach § 3 Absatz 2 Nummer 9 bis 12 in Verbindung mit § 2 Absatz 1a und 2 Nummer 1 des AZR-Gesetzes,
+
+4. nach 18 Monaten
+
+a) Daten nach § 3 Absatz 1 Nummer 7 in Verbindung mit § 2 Absatz 2b des AZR-Gesetzes,
+
+b) Daten nach § 3 Absatz 1 Nummer 3 und 7 in Verbindung mit § 2 Absatz 2 Nummer 14 und Daten nach § 3 Absatz 6 in Verbindung mit § 2 Absatz 4 des AZR-Gesetzes, sofern bis zu diesem Zeitpunkt noch keine Einreise der Person erfolgt ist,
+
+5. nach sechs Monaten Daten zu Freiheitsentziehungen nach den §§ 62, 62b und 62c des Aufenthaltsgesetzes und Artikel 44 der Verordnung (EU) 2024/1351,
 
 6. nach zwölf Monaten Daten nach § 3 Absatz 1 Nummer 1, 3, 4 und 7 in Verbindung mit § 2 Absatz 2c des AZR-Gesetzes, sofern bis zu diesem Zeitpunkt noch keine Einreise der Person erfolgt ist.
 
@@ -337,7 +345,9 @@ Die Fristen beginnen in den Fällen der Nummer 1 Buchstabe a bis c und e sowie d
 
 # § 19 – Löschung von Daten, Löschungsfristen in der Visadatei
 
-In der Visadatei des Registers ist der Datensatz eines Ausländers spätestens nach fünf Jahren zu löschen, wenn Daten nach § 29 Abs. 1 des AZR-Gesetzes gespeichert sind. Sind zusätzlich Daten nach § 29 Abs. 2 des AZR-Gesetzes gespeichert, erfolgt eine Löschung spätestens nach zehn Jahren. Die Fristen beginnen mit Ablauf des Vierteljahres, in dem letztmals Daten übermittelt worden sind.
+(1) In der Visadatei des Registers ist der Datensatz eines Ausländers spätestens nach fünf Jahren zu löschen. Von Satz 1 ausgenommen sind Datensätze von Angehörigen bestimmter Staaten, die vom Bundesministerium des Innern im Einvernehmen mit dem Auswärtigen Amt festgelegt werden, deren Datensätze nach zehn Jahren zu löschen sind. Die Fristen beginnen mit Ablauf des Vierteljahres, in dem letztmals Daten übermittelt worden sind.
+
+(2) Abweichend von Absatz 1 werden Daten nach § 29 Nummer 4a des AZR-Gesetzes nach drei Jahren gelöscht. Die Frist beginnt mit Ablauf des Vierteljahres, in dem die Daten übermittelt worden sind.
 
 # § 19a – Auswirkungen späterer Rechtsänderungen auf den Registerbestand
 
@@ -539,5 +549,5 @@ wenn die rechtlichen Voraussetzungen vorliegen,
 (7) =  
 wenn ein Anlass oder eine Entscheidung nach (1) bis (6) die Datenübermittlung notwendig macht.
 
-Anlage: (+++ Text der Anlage in Bearbeitung: Stand entspricht Art. 15 G v. 22.7.2026 I Nr. 222 +++)  
-Anlage Abschn. I Nr. 4 Spalte D Kursivdruck: Gemäß Art. 8 Nr. 5 Buchst. a DBuchst. dd G v. 22.7.2026 I Nr. 222 soll mWv 1.11.2025 die Angabe "- Staatsangehörigkeits- und Vertriebenenbehörden zu Spalte A Buchstabe c" gestrichen werden. Aufgrund textlicher Unstimmigkeit ist die Änderungsanweisung nicht ausführbar. Anlage Abschn. I Nr. 9c: IdF d. Art. 2 Nr. 5 Buchst. r G v. 8.5.2024 I Nr. 152 mWv 1.11.2025 (Kursivdruck müsste lauten: "BeschV")
+Anlage Abschn. I Nr. 4 Spalte D Kursivdruck: Gemäß Art. 8 Nr. 5 Buchst. a DBuchst. dd G v. 22.7.2026 I Nr. 222 soll mWv 1.11.2025 die Angabe "- Staatsangehörigkeits- und Vertriebenenbehörden zu Spalte A Buchstabe c" gestrichen werden. Aufgrund textlicher Unstimmigkeit ist die Änderungsanweisung nicht ausführbar. Anlage Abschn. I Nr. 9c: IdF d. Art. 2 Nr. 5 Buchst. r G v. 8.5.2024 I Nr. 152 mWv 1.11.2025 (Kursivdruck müsste lauten: "BeschV")  
+Anlage Abschn. II Nr. 35 Spalte D Kursivdruck: Gemäß Art. 2 Nr. 6 Buchst. g DBuchst. cc G v. 22.7.2026 I Nr. 222 soll mWv 1.11.2026 die Angabe: "Angaben zum Verpflichtungsgeber sowie die Verpflichtungserklärung als Dokument (§ 29 Absatz 1 Nummer 10) werden nur an die Ausländerbehörden, die in der Rechtsverordnung nach § 58 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde und andere mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörden, die deutschen Auslandsvertretungen, das Bundesamt für Auswärtige Angelegenheiten und andere öffentliche Stellen im Visumverfahren, die Träger der Sozialhilfe, die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen, die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen und die Jugendämter übermittelt." gestrichen werden. Aufgrund textlicher Unstimmigkeit ist die Änderungsanweisung nicht ausführbar.

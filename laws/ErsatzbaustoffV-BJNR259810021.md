@@ -163,7 +163,7 @@ dauerhaft an demselben Standort betriebene Aufbereitungsanlage;
 
 8. Zwischenlager:
 
-Anlagen zum Lagern von Bodenmaterial oder Baggergut, die in Anhang 1 Nummern 8.12 und 8.14 der Verordnung über genehmigungsbedürftige Anlagen (4. BImSchV) in der Fassung der Bekanntmachung vom 31. Mai 2017 (BGBl. I S. 1440), die durch Artikel 1 der Verordnung vom 12. Januar 2021 (BGBl. I S. 69) geändert worden ist, aufgeführt sind;
+Anlagen zum Lagern von Bodenmaterial oder Baggergut, die in Anhang 1 Nummern 8.5 und 8.7 der Verordnung über genehmigungsbedürftige Anlagen vom 19. November 2026 (BGBl. 2026 I Nr. 352, S. 2) aufgeführt sind;
 
 9. Überwachungsstelle:
 

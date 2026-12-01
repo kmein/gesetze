@@ -1,29 +1,45 @@
-% Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter  (Immobiliar-Darlehensvergabe-Sachkunde-Verordnung - ImmoDarlSachkV)
+% Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Verbraucherdarlehen befassten internen und externen Mitarbeiter  (Verbraucherdarlehensvergabe-Sachkunde-Verordnung - VDarlSachkV)
 % Ausfertigungsdatum: 25.04.2016
  
 # Eingangsformel
 
 Auf Grund des § 18a Absatz 11 Satz 2 des Kreditwesengesetzes, der durch Artikel 12 Nummer 3 des Gesetzes vom 11. März 2016 (BGBl. I S. 396) eingefügt worden ist, in Verbindung mit § 1 Nummer 5 der Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht vom 13. Dezember 2002 (BGBl. 2003 I S. 3), der zuletzt durch Artikel 1 Nummer 1 der Verordnung vom 8. April 2016 (BGBl. I S. 622) geändert worden ist, verordnet die Bundesanstalt für Finanzdienstleistungsaufsicht:
 
-# § 1 – Sachkunde der mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten Mitarbeiter
+# § 1 – Sachkunde der mit der Vergabe von Verbraucherdarlehen befassten Mitarbeiter
 
-(1) Die mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter der Kreditinstitute müssen über die in § 18a Absatz 6 des Kreditwesengesetzes genannten angemessenen Kenntnisse und Fähigkeiten verfügen. Die hierfür notwendige Sachkunde erfordert angemessene theoretische und praktische Kenntnisse
+(1) Die mit der Vergabe von Verbraucherdarlehen befassten internen und externen Mitarbeiter von Kreditinstituten nach § 1 Absatz 1 des Kreditwesengesetzes müssen über die in § 18a Absatz 6 des Kreditwesengesetzes genannten angemessenen Kenntnisse und Fähigkeiten entsprechend den Absätzen 2 und 3 verfügen und diese auf dem jeweils aktuellen Stand halten.
+
+(2) Die für die Vergabe von Allgemein-Verbraucherdarlehen notwendige Sachkunde erfordert angemessene theoretische und praktische Kenntnisse
+
+1. der rechtlichen Grundlagen für die Vergabe von Allgemein-Verbraucherdarlehen,
+
+2. des Verfahrens zur Prüfung der Kreditwürdigkeit des Verbrauchers,
+
+3. der einschlägigen Kreditprodukte und der mit dem Abschluss des Allgemein-Verbraucherdarlehensvertrags verbundenen Nebenleistungen,
+
+4. der Bewertung von üblicherweise bei Allgemein-Verbraucherdarlehen vereinbarten Sicherheiten sowie
+
+5. der Erbringung von Beratungsleistungen.
+
+(3) Die für die Vergabe von Immobiliar-Verbraucherdarlehen notwendige Sachkunde erfordert angemessene theoretische und praktische Kenntnisse
 
 1. der rechtlichen Grundlagen für die Vergabe von Immobiliar-Verbraucherdarlehen,
 
 2. des Verfahrens zur Prüfung der Kreditwürdigkeit des Verbrauchers,
 
-3. der einschlägigen Kreditprodukte und der üblicherweise mit ihnen angebotenen Nebenleistungen,
+3. der einschlägigen Kreditprodukte und der mit dem Abschluss des Immobiliar-Verbraucherdarlehensvertrags verbundenen Nebenleistungen,
 
-4. der Verfahren des Immobilienerwerbs einschließlich der Organisation und Funktionsweise von Grundbüchern sowie
+4. der Verfahren des Immobilienerwerbs einschließlich der Organisation und Funktionsweise von Grundbüchern,
 
-5. der Bewertung von Sicherheiten.
+5. der Bewertung von üblicherweise bei Immobiliar-Verbraucherdarlehen vereinbarten Sicherheiten sowie
 
-(2) Die nach Absatz 1 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, durch Schulungsnachweise oder in anderer geeigneter Weise belegt sein.
+6. der Erbringung von Beratungsleistungen.
+
+(4) Die nach den Absätzen 2 oder 3 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, durch Schulungsnachweise oder in anderer geeigneter Weise belegt sein.
 
 # § 2 – Berufsqualifikation als Sachkundenachweis
 
-(1) Die erforderliche Sachkunde gilt insbesondere durch eine der folgenden Berufsabschlüsse oder Berufsqualifikationen als nachgewiesen:
+(1) Die erforderliche Sachkunde nach § 1 Absatz 2 und 3 gilt insbesondere durch eine der folgenden Berufsabschlüsse oder Berufsqualifikationen als nachgewiesen:
 
 1. den staatlich anerkannten Abschluss
 
@@ -45,7 +61,9 @@ b) die Abschlussprüfung auf der Grundlage der ab dem 1. August 2014 geltenden F
 
 6. den Abschluss als Geprüfter Fachwirt für Versicherungen und Finanzen oder als Geprüfte Fachwirtin für Versicherungen und Finanzen oder
 
-7. den Abschluss als Geprüfter Fachberater für Finanzdienstleistungen oder als Geprüfte Fachberaterin für Finanzdienstleistungen, wenn zusätzlich eine mindestens zweijährige Berufserfahrung im Bereich der Immobiliardarlehensvergabe vorliegt.
+7. den Abschluss als Geprüfter Fachberater für Finanzdienstleistungen oder als Geprüfte Fachberaterin für Finanzdienstleistungen.
+
+Satz 1 Nummer 7 gilt für Mitarbeiter, die mit der Vergabe von Immobiliar-Verbraucherdarlehen befasst sind, nur, wenn zusätzlich eine mindestens zweijährige Berufserfahrung im Bereich der Immobiliardarlehensvergabe vorliegt.
 
 (2) Als Nachweis wird außerdem der Abschluss eines Studiums der Mathematik, der Wirtschafts- oder Rechtswissenschaften (Hochschul- oder Fachhochschulabschluss) anerkannt, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt.
 

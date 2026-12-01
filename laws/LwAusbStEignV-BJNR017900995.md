@@ -27,6 +27,6 @@ Die Ausbildungsstätte soll ein hauptberuflich bewirtschafteter Betrieb sein und
 
 Eine Ausbildungsstätte, die den Anforderungen dieser Verordnung nicht in vollem Umfang entspricht, kann für die Ausbildung anerkannt werden, wenn sichergestellt ist, daß eine erforderliche Ausbildungsmaßnahme außerhalb der Ausbildungsstätte oder in einer anderen anerkannten Ausbildungsstätte durchgeführt werden kann.
 
-# § 4 – Inkrafttreten, Außerkrafttreten
+# § 4 – Außerkrafttreten
 
-Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
+Diese Verordnung tritt mit Ablauf des 31. Juli 2027 außer Kraft.

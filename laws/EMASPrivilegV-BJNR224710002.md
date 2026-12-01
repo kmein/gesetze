@@ -53,9 +53,7 @@ Die zuständige Behörde soll dem Betreiber einer EMAS-Anlage auf Antrag gestatt
 
 # § 7 – Berichte
 
-(1) Betreiber von EMAS-Anlagen können der zuständigen Behörde anstelle einer Emissionserklärung gemäß der Verordnung über Emissionserklärungen eine vom Umweltgutachter validierte Umwelterklärung vorlegen, die den Anforderungen des § 27 Abs. 1 des Bundes-Immissionsschutzgesetzes sowie der Verordnung über Emissionserklärungen genügt. In der Umwelterklärung ist zu erklären, dass die Voraussetzungen nach Satz 1 eingehalten sind.
-
-(2) Der Betreiber einer EMAS-Anlage hat
+Der Betreiber einer EMAS-Anlage hat
 
 1. eine Durchschrift des Berichts nach § 12 Abs. 6 der Verordnung zur Emissionsbegrenzung von leichtflüchtigen halogenierten organischen Verbindungen in der jeweils geltenden Fassung,
 

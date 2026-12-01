@@ -469,9 +469,11 @@ an die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes o
 
 3. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen, oder Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, das Bundeskriminalamt als Strafverfolgungsbehörde, die Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Polizeidienststellen der Länder,
 
-4. Überprüfung von Angaben in Zusammenhang mit den Regelungen des Energiesteuergesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über den Bezug von steuerbegünstigten Kraftstoffen für die Schifffahrt an Dienststellen der Zollverwaltung des Bundes,
+4. Erfüllung der Aufgaben als Vermögensabschöpfungsstelle nach Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 an Staatsanwaltschaften und das Bundeskriminalamt,
 
-5. Durchführung der Marktbeobachtung nach § 14 des Güterkraftverkehrsgesetzes an das Bundesamt für Logistik und Mobilität
+5. Überprüfung von Angaben in Zusammenhang mit den Regelungen des Energiesteuergesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über den Bezug von steuerbegünstigten Kraftstoffen für die Schifffahrt an Dienststellen der Zollverwaltung des Bundes,
+
+6. Durchführung der Marktbeobachtung nach § 14 des Güterkraftverkehrsgesetzes an das Bundesamt für Logistik und Mobilität
 
 übermittelt werden.
 
@@ -619,13 +621,15 @@ ein benannter Vertreter mit den Angaben nach Buchstabe a und Name der Vereinigun
 
 (3) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung das Nähere über Art und Umfang der zu speichernden Daten nach Absatz 2 zu bestimmen.
 
-(4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, zum Zwecke der
+(4) Die nach Absatz 2 gespeicherten personenbezogenen Daten dürfen, soweit dies erforderlich ist, übermittelt werden zum Zwecke der
 
 1. Durchführung von Verwaltungsaufgaben nach diesem Gesetz oder auf Grund dieses Gesetzes oder des Seeaufgabengesetzes erlassener Rechtsvorschriften an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder an andere mit Aufgaben der Kennzeichnung betraute Stellen,
 
-2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, der Vollstreckung oder des Vollzuges von Maßnahmen im Sinne des § 11 Absatz 1 Nummer 8 des Strafgesetzbuches an Gerichte, Staatsanwaltschaften und das Bundeskriminalamt als Strafverfolgungsbehörde, oder
+2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr stehen, der Vollstreckung oder des Vollzuges von Maßnahmen im Sinne des § 11 Absatz 1 Nummer 8 des Strafgesetzbuches an Gerichte, Staatsanwaltschaften und das Bundeskriminalamt als Strafverfolgungsbehörde,
 
-3. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte und Staatsanwaltschaften übermittelt werden.
+3. Erfüllung der Aufgaben als Vermögensabschöpfungsstelle nach Artikel 5 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 an Staatsanwaltschaften und das Bundeskriminalamt,
+
+4. Verfolgung von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte und Staatsanwaltschaften.
 
 (5) Die Wasserstraßen- und Schifffahrtsämter übermitteln in regelmäßigen Abständen, mindestens jedoch alle drei Monate, die nach Absatz 2 gespeicherten Daten an das beim Präsidium der Wasserschutzpolizei Nordrhein-Westfalen zu führende Verzeichnis zur Durchführung schifffahrts- oder hafenpolizeilicher Vollzugsaufgaben.
 

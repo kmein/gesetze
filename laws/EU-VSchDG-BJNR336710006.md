@@ -46,6 +46,14 @@ cc) Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, di
 dd)  
 nach § 73 Absatz 1 des Wertpapierinstitutsgesetzes im Inland eine Zweigniederlassung betreibt oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden Dienstleistungsverkehrs Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,
 
+c) eines Unternehmens handelt, das
+
+aa)  
+als Kreditgeber im Sinne des § 1 Absatz 1 des Absatzfinanzierungsaufsichtsgesetzes tätig wird oder
+
+bb)  
+Institut im Sinne des § 1 Absatz 2 des Absatzfinanzierungsaufsichtsgesetzes ist und nach § 2 Absatz 2 des Absatzfinanzierungsaufsichtsgesetzes tätig wird,
+
 und der Verdacht des Verstoßes sich auf die jeweilige Tätigkeit bezieht,
 
 2a. die Bundesanstalt für Finanzdienstleistungsaufsicht im Falle eines Verdachtes eines Verstoßes gegen die zur Umsetzung der in Nummer 24 des Anhangs der Verordnung (EU) 2017/2394 erlassenen Rechtsvorschriften,

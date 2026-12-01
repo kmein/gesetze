@@ -13,7 +13,7 @@ Einen betriebsangehörigen Abfallbeauftragten zu bestellen haben
 
 1. die Betreiber folgender Anlagen:
 
-a) genehmigungsbedürftige Anlagen, die in den folgenden Nummern des Anhangs 1 zur Verordnung über genehmigungsbedürftige Anlagen vom 2. Mai 2013 (BGBl. I S. 973, 3756), die durch Artikel 3 der Verordnung vom 28. April 2015 (BGBl. I S. 670) geändert worden ist, in der jeweils geltenden Fassung aufgeführt sind:
+a) genehmigungsbedürftige Anlagen, die in den folgenden Nummern des Anhangs 1 zur Verordnung über genehmigungsbedürftige Anlagen vom 19. November 2026 (BGBl. 2026 I Nr. 352, S. 2), in der jeweils geltenden Fassung aufgeführt sind:
 
 aa)  
 Anlagen nach den Nummern 1 bis 7 sowie den Nummern 9 und 10, soweit pro Kalenderjahr mehr als 100 Tonnen gefährliche Abfälle oder 2 000 Tonnen nicht gefährliche Abfälle anfallen, und

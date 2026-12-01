@@ -217,6 +217,10 @@ die Unterstützung darf nur gewährt werden, soweit sie erforderlich ist, um Tä
 
 29. mit der Bundesanstalt für Finanzdienstleistungsaufsicht kooperieren und Informationen austauschen, soweit dies für ihre Aufgabenerfüllung erforderlich ist, insbesondere in Bezug auf die ergriffenen Maßnahmen gemäß der Verordnung (EU) 2022/2554; die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt an das Bundesamt die für dessen Aufgabenerfüllung erforderlichen Informationen.
 
+30. Aufgaben und Befugnisse als zuständige Marktüberwachungsbehörde gemäß der Verordnung (EU) 2024/2847 wahrnehmen,
+
+31. Aufgaben und Befugnisse als zuständige notifizierende Behörde gemäß der Verordnung (EU) 2024/2847 wahrnehmen.
+
 (2) Das Bundesamt kann die Länder auf Ersuchen bei der Sicherung ihrer Informationstechnik unterstützen.
 
 (3) Das Bundesamt kann besonders wichtige Einrichtungen auf deren Ersuchen bei der Sicherung ihrer Informationstechnik beraten und unterstützen oder auf qualifizierte Sicherheitsdienstleister verweisen.
@@ -251,7 +255,9 @@ die Unterstützung darf nur gewährt werden, soweit sie erforderlich ist, um Tä
 
 4. besonders wichtige Einrichtungen und wichtige Einrichtungen gemäß § 40 Absatz 3 Nummer 4 Buchstabe a über die sie betreffenden Informationen zu unterrichten,
 
-5. seine Aufgaben als zuständige Behörde, CSIRT und zentrale Anlaufstelle im Sinne der NIS-2-Richtlinie wahrzunehmen.
+5. seine Aufgaben als zuständige Behörde, CSIRT und zentrale Anlaufstelle im Sinne der NIS-2-Richtlinie wahrzunehmen,
+
+6. seine Aufgaben als CSIRT gemäß der Verordnung (EU) 2024/2847 wahrzunehmen.
 
 (4) Eine Weitergabe nach Absatz 3 Nummer 1, 2 oder 4 erfolgt nicht, soweit die gemäß Absatz 2 gemeldeten Informationen
 
@@ -1408,6 +1414,18 @@ In den Fällen des Satzes 1 Nummer 3 und 4 ist § 30 Absatz 2 Satz 3 des Gesetze
 # § 66 – Anwendungsbestimmungen und Übergangsregelung
 
 § 2 Nummer 22 und 24 sowie § 33 Absatz 2 und 5 sind erst anzuwenden, wenn eine Rechtsverordnung auf der Grundlage des § 4 Absatz 3 und § 5 Absatz 1 des KRITIS-Dachgesetzes in Kraft getreten ist. Bis zum Inkrafttreten dieser Rechtsverordnung sind § 2 Nummer 22 und 24 sowie § 33 Absatz 2 in der bis einschließlich 16. März 2026 geltenden Fassung sowie § 33 Absatz 5 in der bis einschließlich 28. Juli 2026 geltenden Fassung weiter anzuwenden.
+
+# § 66 – Notifizierung und Akkreditierung
+
+(1) Das Bundesamt ist die notifizierende Behörde gemäß der Verordnung (EU) 2024/2847.
+
+(2) Die Bewertung und Überwachung von Konformitätsbewertungsstellen gemäß der Verordnung (EU) 2024/2847 obliegt der nationalen Akkreditierungsstelle im Sinne und im Einklang mit der Verordnung (EG) Nr. 765/2008. Die Akkreditierung kann unter Bedingungen oder Auflagen erteilt werden. Sie kann befristet oder mit dem Vorbehalt des Widerrufs erteilt sowie auch nachträglich um Auflagen ergänzt werden.
+
+(3) Das Bundesamt kann abweichend von Absatz 2 die Bewertung von Konformitätsbewertungsstellen selbst durchführen, sofern an der Notifizierung der Konformitätsbewertungsstellen ein öffentliches Interesse besteht. In diesen Fällen obliegt dem Bundesamt auch die Überwachung dieser Konformitätsbewertungsstellen. § 3 Absatz 1 des Akkreditierungsstellengesetzes gilt entsprechend.
+
+(4) Hat das Bundesamt aufgrund der Bewertung nach Absatz 2, belegt durch die Vorlage einer Akkreditierungsurkunde, oder aufgrund eigener Bewertung nach Absatz 3 festgestellt, dass eine Konformitätsbewertungsstelle die Anforderungen nach Artikel 39 der Verordnung (EU) 2024/2847 erfüllt, so erteilt sie dieser die Befugnis, Konformitätsbewertungen vorzunehmen und notifiziert diese nach Artikel 35 Absatz 1 der Verordnung (EU) 2024/2847 der Kommission und den anderen Mitgliedstaaten.
+
+(5) Die Befugnis nach Absatz 4 kann unter Bedingungen oder Auflagen erteilt werden. Sie kann befristet oder mit dem Vorbehalt des Widerrufs erteilt werden sowie auch nachträglich um Auflagen ergänzt werden. Die Befugnis ist unter der aufschiebenden Bedingung zu erteilen, dass weder die Europäische Kommission noch ein anderer Mitgliedstaat Einwände nach Artikel 43 Absatz 5 der Verordnung (EU) 2024/2847 gegen die Notifizierung erheben.
 
 # Anlage 1 – Sektoren besonders wichtiger und wichtiger Einrichtungen
 

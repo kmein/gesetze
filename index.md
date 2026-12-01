@@ -24,6 +24,7 @@
 - [AbgrV](laws/AbgrV-BJNR022550985.md) Verordnung über die Abgrenzung der im Pflegesatz nicht zu berücksichtigenden Investitionskosten von den pflegesatzfähigen Kosten der Krankenhäuser
 - [AbrStV](laws/AbrStV-BJNR292600005.md) Verordnung über Abrechnungsstellen im Scheckverkehr
 - [AbschlagsV](laws/AbschlagsV-BJNR098100001.md) Verordnung über Abschlagszahlungen bei Bauträgerverträgen
+- [AbsFinAG](laws/AbsFinAG-BJNR08B0B0026.md) Gesetz zur Aufsicht über Verbraucherkredite im Rahmen der Absatzfinanzierung
 - [AbsFondsForstAuflG](laws/AbsFondsForstAuflG-BJNR095020011.md) Gesetz zur Auflösung und Abwicklung der Anstalt Absatzförderungsfonds der deutschen Forst- und Holzwirtschaft
 - [AbsFondsLwAuflG](laws/AbsFondsLwAuflG-BJNR095010011.md) Gesetz zur Auflösung und Abwicklung der Anstalt Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft
 - [ABüFöG](laws/ABüFöG-BJNR0D60B0026.md) Gesetz zur befristeten Förderung einer Aktivierung des Bauüberhangs
@@ -31,7 +32,7 @@
 - [AbwAG](laws/AbwAG-BJNR027210976.md) Gesetz über Abgaben für das Einleiten von Abwasser in Gewässer
 - [AbwasserMeistPrV](laws/AbwasserMeistPrV-BJNR036900005.md) Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Abwassermeister/Geprüfte Abwassermeisterin
 - [AbwUTechAusbV](laws/AbwUTechAusbV-BJNR18B0C0023.md) Verordnung über die Berufsausbildung zum Umwelttechnologen für Abwasserbewirtschaftung und zur Umwelttechnologin für Abwasserbewirtschaftung *
-- [AbwV](laws/AbwV-BJNR056610997.md) Verordnung über Anforderungen an das Einleiten von Abwasser in Gewässer
+- [AbwV](laws/AbwV-BJNR056610997.md) Verordnung über Anforderungen an das Einleiten von Abwasser
 - [ABZusForstAbkPOLG](laws/ABZusForstAbkPOLG-BJNR083520996.md) Gesetz zu dem Abkommen vom 20. März 1995 zwischen der Bundesrepublik Deutschland und der Republik Polen über den Autobahnzusammenschluß sowie über den Bau und den Umbau einer Grenzbrücke im Raum Forst und Erlenholz (Olszyna)
 - [ABZusGrBrückVtrCESG](laws/ABZusGrBrückVtrCESG-BJNR078520997.md) Gesetz zu dem Vertrag vom 13. Juli 1995 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über den Zusammenschluß der deutschen Autobahn A 6 und der tschechischen Autobahn D 5 an der gemeinsamen Staatsgrenze durch Errichtung einer Grenzbrücke
 - [ABZusPolAbkG](laws/ABZusPolAbkG-BJNR366220994.md) Gesetz zu dem Abkommen vom 23. April 1993 zwischen der Bundesrepublik Deutschland und der Republik Polen über den Autobahnzusammenschluß im Raum Frankfurt/Oder und Schwetig
@@ -426,6 +427,7 @@
 - [BAföG-MedPflegbV](laws/BAföG-MedPflegbV-BJNR078700022.md) Verordnung über die Ausbildungsförderung für Medizinalfachberufe und für Pflegeberufe
 - [BAföG-TeilerlaßV](laws/BAföG-TeilerlaßV-BJNR014390983.md) Verordnung über den leistungsabhängigen Teilerlaß von Ausbildungsförderungsdarlehen
 - [BAföGZustV 2004](laws/BAföGZustV_2004-BJNR004200004.md) Verordnung über die örtliche Zuständigkeit für Ausbildungsförderung im Ausland
+- [BAföG§23Abs1S1Nr1FbBek](laws/BAföG§23Abs1S1Nr1FbBek-BJNR1170A0025.md) Bekanntmachung des Freibetrags für Auszubildende nach § 23 Absatz 1 Satz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes
 - [BahnG](laws/BahnG-BJNR200910934.md) Gesetz über Maßnahmen zur Aufrechterhaltung des Betriebs von Bahnunternehmen des öffentlichen Verkehrs
 - [BahnVorschrAnwG](laws/BahnVorschrAnwG-BJNR208110934.md) Gesetz betreffend die Anwendung landesgesetzlicher Vorschriften über Bahneinheiten
 - [BAIUDBwOWiZustV](laws/BAIUDBwOWiZustV-BJNR168500013.md) Verordnung über die Zuständigkeit des Bundesamtes für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr für die Verfolgung und Ahndung von Ordnungswidrigkeiten
@@ -440,6 +442,7 @@
 - [BApO](laws/BApO-BJNR006010968.md) Bundes-Apothekerordnung
 - [BAPOErmÜV](laws/BAPOErmÜV-BJNR1200A0025.md) Verordnung zur Übertragung der Ermächtigung zum Erlass von Prüfungsordnungen durch die Zentrale der Bundesagentur für Arbeit
 - [BAPostG](laws/BAPostG-BJNR232510994.md) Gesetz über die Errichtung einer Bundesanstalt für Post und Telekommunikation Deutsche Bundespost
+- [BAProFinBFPrV](laws/BAProFinBFPrV-BJNR14D0C0026.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Finanzberatung – Bachelor Professional in Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung – Bachelor Professional in Finanzberatung
 - [BAProITFPrV](laws/BAProITFPrV-BJNR1270A0024.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional in IT
 - [BAProNotFPrV](laws/BAProNotFPrV-BJNR0CD0A0025.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Notariat
 - [BAProRWFPrV](laws/BAProRWFPrV-BJNR0F40B0026.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Recht und über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Gewerblicher Rechtsschutz
@@ -1006,7 +1009,7 @@
 - [BMWiTWidAnO 2009](laws/BMWiTWidAnO_2009-BJNR130800009.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Wirtschaft und Technologie
 - [BMWiTWidAnO 2010](laws/BMWiTWidAnO_2010-BJNR006900010.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Bundeskartellamtes in Angelegenheiten nach dem Bundesumzugskostengesetz und der Trennungsgeldverordnung
 - [BMWKBGebKAIV](laws/BMWKBGebKAIV-BJNR0F80A0023.md) Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Klimaschutz für individuell zurechenbare öffentliche Leistungen in seinem sowie dem Zuständigkeitsbereich des Bundesamts für Wirtschaft und Ausfuhrkontrolle für die Kriegswaffenkontrolle, Ausfuhrkontrolle und Investitionsprüfung
-- [BMWSBBBRBeamtZustAnO](laws/BMWSBBBRBeamtZustAnO-BJNR1040A0026.md) Anordnung zur Übertragung beamtenrechtlicher Befugnisse des Bundeministeriums für Wohnen, Stadtentwicklung und Bauwesen auf das Bundesamt für Bauwesen und Raumordnung
+- [BMWSBBBRBeamtZustAnO](laws/BMWSBBBRBeamtZustAnO-BJNR1040A0026.md) Anordnung zur Übertragung beamtenrechtlicher Befugnisse des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen auf das Bundesamt für Bauwesen und Raumordnung
 - [BMWSBBDGAnO](laws/BMWSBBDGAnO-BJNR1100A0024.md) Anordnung zur Durchführung des Bundesdisziplinargesetzes für den Geschäftsbereich des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen
 - [BMWSBBesBeihUnffAnO](laws/BMWSBBesBeihUnffAnO-BJNR0560A0025.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und für die Vertretung der Bundesrepublik Deutschland bei Klagen der Beamtinnen und Beamten des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen in Angelegenheiten der Besoldung, der Beihilfe und der Unfallfürsorge auf das Bundesverwaltungsamt
 - [BMWSBBVAWidVertrAnO](laws/BMWSBBVAWidVertrAnO-BJNR1050A0026.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und für die Vertretung der Bundesrepublik Deutschland bei Klagen der Beamtinnen und Beamten des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen in Angelegenheiten des Reisekosten-, Umzugskosten- und Trennungsgeldrechts auf das Bundesverwaltungsamt
@@ -1127,7 +1130,7 @@
 - [BQFG](laws/BQFG-BJNR251510011.md) Gesetz über die Feststellung der Gleichwertigkeit von Berufsqualifikationen
 - [BRAO](laws/BRAO-BJNR005650959.md) Bundesrechtsanwaltsordnung
 - [BRAO§206DV](laws/BRAO§206DV-BJNR288600002.md) Verordnung zur Durchführung des § 206 der Bundesrechtsanwaltsordnung
-- [BrauMäAusbV](laws/BrauMäAusbV-BJNR148300021.md) Verordnung über die Berufsausbildung zum Brauer und Mälzer und zur Brauerin und Mälzerin*
+- [BrauMäAusbV](laws/BrauMäAusbV-BJNR148300021.md) Verordnung über die Berufsausbildung zum Brauer und Mälzer und zur Brauerin und Mälzerin *
 - [BrauMMstrV](laws/BrauMMstrV-BJNR132900996.md) Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Brauer- und Mälzer-Handwerk
 - [BrbMstrV](laws/BrbMstrV-BJNR302400005.md) Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Brunnenbauer-Handwerk
 - [BRegSitzBek](laws/BRegSitzBek-BJNR172500999.md) Bekanntmachung über die Sitzentscheidung der Bundesregierung
@@ -1190,6 +1193,7 @@
 - [BSV 2015](laws/BSV_2015-BJNR239600014.md) Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen Rentenversicherung für das Jahr 2015
 - [BSV 2018](laws/BSV_2018-BJNR397600017.md) Verordnung zur Bestimmung der Beitragssätze in der gesetzlichen Rentenversicherung für das Jahr 2018
 - [BSWAG](laws/BSWAG-BJNR187400993.md) Gesetz über den Ausbau der Schienenwege des Bundes
+- [BSWAV](laws/BSWAV-BJNR157AA0026.md) Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei Brennstoffwechselprojekten
 - [BT/EPÜbertrAnO](laws/BT_EPÜbertrAnO-BJNR1330A0024.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Bescheiden und Widerspruchsbescheiden und die Vertretung der Bundesrepublik Deutschland bei Klagen, Klageerwiderungen oder Rechtsmitteln von beihilfeberechtigten Mitgliedern des Bundestages sowie beihilfeberechtigten ehemaligen Mitgliedern des Bundestages und des Europäischen Parlaments sowie ihren Hinterbliebenen auf das Bundesverwaltungsamt
 - [BTÄO](laws/BTÄO-BJNR004160965.md) Bundes-Tierärzteordnung
 - [BTAuflAnO 2024](laws/BTAuflAnO_2024-BJNR1B20A0024.md) Anordnung über die Auflösung des 20. Deutschen Bundestages
@@ -1494,7 +1498,6 @@
 - [DrogistAusbV](laws/DrogistAusbV-BJNR011970992.md) Verordnung über die Berufsausbildung zum Drogist/zur Drogistin
 - [DruckerAusbV](laws/DruckerAusbV-BJNR057000011.md) Verordnung über die Berufsausbildung zum Medientechnologen Druck und zur Medientechnologin Druck*)
 - [DruckLV](laws/DruckLV-BJNR019090972.md) Verordnung über Arbeiten in Druckluft
-- [DruckMstrV](laws/DruckMstrV-BJNR011480984.md) Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Drucker-(Buchdrucker-)Handwerk
 - [DruckverarbAusbV](laws/DruckverarbAusbV-BJNR097600011.md) Verordnung über die Berufsausbildung zum Medientechnologen Druckverarbeitung und zur Medientechnologin Druckverarbeitung*)
 - [DSCZustV](laws/DSCZustV-BJNR0E50A0024.md) Verordnung zur Bestimmung der öffentlichen Stelle für die Errichtung und den Betrieb des Datenschutzcockpits
 - [DSiegelErl](laws/DSiegelErl-BJNR100260950.md) Erlaß über die Dienstsiegel
@@ -1688,8 +1691,8 @@
 - [EntsorgFondsGZVereinnV](laws/EntsorgFondsGZVereinnV-BJNR167400017.md) Verordnung über die Vereinnahmung von Zahlungen nach dem Entsorgungsfondsgesetz
 - [EntsorgÜG](laws/EntsorgÜG-BJNR012000017.md) Gesetz zur Regelung des Übergangs der Finanzierungs- und Handlungspflichten für die Entsorgung radioaktiver Abfälle der Betreiber von Kernkraftwerken
 - [EntwLStG](laws/EntwLStG-BJNR010130963.md) Gesetz über steuerliche Maßnahmen zur Förderung von privaten Kapitalanlagen in Entwicklungsländern
+- [EnVKBgV](laws/EnVKBgV-BJNR1240C0026.md) Verordnung zur Sanktionsbewehrung unionsrechtlicher Verordnungen auf dem Gebiet der Kennzeichnung von energieverbrauchsrelevanten Produkten 2
 - [EnVKG](laws/EnVKG-BJNR107010012.md) Gesetz zur Kennzeichnung von energieverbrauchsrelevanten Produkten, Personenkraftwagen und Reifen mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen
-- [EnVKV](laws/EnVKV-BJNR261600997.md) Verordnung zur Kennzeichnung von energieverbrauchsrelevanten Produkten mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen
 - [EnWFachwBAProFV](laws/EnWFachwBAProFV-BJNR1000A0023.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Energiewirtschaft oder Geprüfte Fachwirtin für Energiewirtschaft – Bachelor-Professional in Energiewirtschaft
 - [EnWG](laws/EnWG-BJNR197010005.md) Gesetz über die Elektrizitäts- und Gasversorgung
 - [EnWG2005§28r§28sAnwBek](laws/EnWG2005§28r§28sAnwBek-BJNR0D8AA0024.md) Bekanntmachung über die Erteilung einer beihilferechtlichen Genehmigung der Europäischen Kommission zur Anwendung von § 28r Absatz 1 bis 9 und § 28s Absatz 1 bis 5 des Energiewirtschaftsgesetzes
@@ -1833,8 +1836,6 @@
 - [EVerbrStBV](laws/EVerbrStBV-BJNR141400999.md) Einfuhr-Verbrauchsteuerbefreiungsverordnung
 - [EVerkSiV](laws/EVerkSiV-BJNR027300976.md) Verordnung zur Sicherstellung des Eisenbahnverkehrs
 - [EVO](laws/EVO-BJNR0D00A0023.md) Eisenbahnverkehrs-Verordnung
-- [EVPG](laws/EVPG-BJNR025800008.md) Gesetz über die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte*)
-- [EVPGV](laws/EVPGV-BJNR322110013.md) Verordnung zur Durchführung des Gesetzes über die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte
 - [EVV](laws/EVV-BJNR12E0A0023.md) Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen bei den Besonderen Leistungen im Einzelfall im Sozialen Entschädigungsrecht
 - [EVZStiftG](laws/EVZStiftG-BJNR126300000.md) Gesetz zur Errichtung einer Stiftung "Erinnerung, Verantwortung und Zukunft"
 - [EWGBauartGenV](laws/EWGBauartGenV-BJNR020230971.md) Verordnung über EWG-Bauartgenehmigungen für Kontrollgeräte und Schaublätter
@@ -1957,8 +1958,8 @@
 - [FinDAGKostV](laws/FinDAGKostV-BJNR150400002.md) Verordnung über die Umlegung von Kosten nach dem Finanzdienstleistungsaufsichtsgesetz
 - [FinDASa](laws/FinDASa-BJNR150000002.md) Satzung der Bundesanstalt für Finanzdienstleistungsaufsicht
 - [FinDASaV](laws/FinDASaV-BJNR149900002.md) Verordnung über die Satzung der Bundesanstalt für Finanzdienstleistungsaufsicht
+- [FinDFachbFPrV](laws/FinDFachbFPrV-BJNR14D0B0026.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachberater für Finanzdienstleistungen – Geprüfter Berufsspezialist für die Finanzberatung von privaten Haushalten oder Geprüfte Fachberaterin für Finanzdienstleistungen – Geprüfte Berufsspezialistin für die Finanzberatung von privaten Haushalten
 - [FinDiszErstV](laws/FinDiszErstV-BJNR0020A0023.md) Verordnung zur Durchführung der Erstattung von Mitteln aus der Finanzdisziplin des Europäischen Garantiefonds für die Landwirtschaft an die Empfänger von Direktzahlungen
-- [FinDPrV](laws/FinDPrV-BJNR027400012.md) Verordnung über die Prüfung zu anerkannten Fortbildungsabschlüssen in der Finanzdienstleistungswirtschaft
 - [FinPlG](laws/FinPlG-BJNR006979966.md) Erstes Gesetz zur Überleitung der Haushaltswirtschaft des Bundes in eine mehrjährige Finanzplanung
 - [FinRVV](laws/FinRVV-BJNR083800016.md) Verordnung über Finanzrückversicherungsverträge und Verträge ohne hinreichenden Risikotransfer
 - [FinStabDEV](laws/FinStabDEV-BJNR011000021.md) Verordnung zur Durchführung von Datenerhebungen durch die Deutsche Bundesbank zur Erfüllung der Aufgaben nach dem Finanzstabilitätsgesetz
@@ -1993,7 +1994,6 @@
 - [FleiAusbV 2005](laws/FleiAusbV_2005-BJNR089800005.md) Verordnung über die Berufsausbildung zum Fleischer/zur Fleischerin
 - [FleiMstrV](laws/FleiMstrV-BJNR210900012.md) Verordnung über die Meisterprüfung in den Teilen I und II im Fleischer-Handwerk
 - [FlErwV](laws/FlErwV-BJNR207200995.md) Verordnung über den Erwerb land- und forstwirtschaftlicher Flächen und das Verfahren nach dem Ausgleichsleistungsgesetz
-- [FlexMstrV](laws/FlexMstrV-BJNR201400994.md) Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Flexografen-Handwerk
 - [FlG](laws/FlG-BJNR071400008.md) Fleischgesetz*)
 - [FlGlasTechAusbV](laws/FlGlasTechAusbV-BJNR043100018.md) Verordnung über die Berufsausbildung zum Flachglastechnologen und zur Flachglastechnologin *
 - [FloristAusbV](laws/FloristAusbV-BJNR01E0A0025.md) Verordnung über die Berufsausbildung zum Floristen und zur Floristin *
@@ -2599,7 +2599,6 @@
 - [IMIS-ZustV](laws/IMIS-ZustV-BJNR353610017.md) Verordnung über die Zuständigkeiten von Bundesbehörden im integrierten Mess- und Informationssystem für die Überwachung der Umweltradioaktivität nach dem Strahlenschutzgesetz
 - [IMLebensmFPrV](laws/IMLebensmFPrV-BJNR013900017.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Industriemeister – Fachrichtung Lebensmittel und Geprüfte Industriemeisterin – Fachrichtung Lebensmittel
 - [ImmobKfmAusbV](laws/ImmobKfmAusbV-BJNR039800006.md) Verordnung über die Berufsausbildung zum Immobilienkaufmann/zur Immobilienkauffrau
-- [ImmoDarlSachkV](laws/ImmoDarlSachkV-BJNR097200016.md) Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter
 - [ImmoFachwPrV](laws/ImmoFachwPrV-BJNR011700008.md) Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Immobilienfachwirt/Geprüfte Immobilienfachwirtin
 - [ImmoKWPLV](laws/ImmoKWPLV-BJNR052900018.md) Verordnung zur Festlegung von Leitlinien zu den Kriterien und Methoden der Kreditwürdigkeitsprüfung bei Immobiliar-Verbraucherdarlehensverträgen 1
 - [ImmoWertV](laws/ImmoWertV-BJNR280500021.md) Verordnung über die Grundsätze für die Ermittlung der Verkehrswerte von Immobilien und der für die Wertermittlung erforderlichen Daten
@@ -2807,7 +2806,7 @@
 - [KF-VO](laws/KF-VO-BJNR000730979.md) Verordnung über die Einfuhrabgabenfreiheit von Waren in Sendungen von Privatpersonen an Privatpersonen
 - [KFBauMechAusbV](laws/KFBauMechAusbV-BJNR0780A0023.md) Verordnung über die Berufsausbildung zum Karosserie- und Fahrzeugbaumechaniker und zur Karosserie- und Fahrzeugbaumechanikerin *
 - [KfbG](laws/KfbG-BJNR020949992.md) Gesetz zur Bereinigung von Kriegsfolgengesetzen
-- [KflDiAusbV](laws/KflDiAusbV-BJNR126200001.md) Verordnung über die Berufsausbildung für Kaufleute in den Dienstleistungsbereichen Gesundheitswesen sowie Veranstaltungswirtschaft
+- [KflDiAusbV](laws/KflDiAusbV-BJNR126200001.md) Verordnung über die Berufsausbildung für Kaufleute in den Dienstleistungsbereichen Gesundheitswesen sowie Veranstaltungswirtschaft *
 - [KfSachvG](laws/KfSachvG-BJNR020860971.md) Gesetz über amtlich anerkannte Sachverständige und amtlich anerkannte Prüfer für den Kraftfahrzeugverkehr
 - [KfSachvV](laws/KfSachvV-BJNR008540972.md) Verordnung zur Durchführung des Kraftfahrsachverständigengesetzes
 - [KFV](laws/KFV-BJNR0B20A0025.md) Verordnung zur vorübergehenden Abweichung von der Binnenschiffspersonalverordnung für kleine Fahrgastschiffe
@@ -3578,6 +3577,7 @@
 - [Münz10EuroBek 2023-08-11](laws/Münz10EuroBek_2023-08-11-BJNR0F20A0023.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze „Feuerwehr“)
 - [Münz10EuroBek 2024-02-20](laws/Münz10EuroBek_2024-02-20-BJNR04C0A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze "Polizei")
 - [Münz10EuroBek 2025-08-05](laws/Münz10EuroBek_2025-08-05-BJNR0BF0A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze „Technisches Hilfswerk“)
+- [Münz10EuroBek 2026-11-12](laws/Münz10EuroBek_2026-11-12-BJNR1540A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze „Rettungsdienste“)
 - [Münz11EuroBek 2024-02-20](laws/Münz11EuroBek_2024-02-20-BJNR05A0A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 11 Euro (Gedenkmünze "UEFA Fußball-Europameisterschaft 2024")
 - [Münz1DMBek](laws/Münz1DMBek-BJNR006850950.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 1 Deutschen Mark
 - [Münz1PfBek 1948](laws/Münz1PfBek_1948-BJNR701500948.md) Bekanntmachung über die Ausprägung von Münzen im Nennwert von 1 Pfennig
@@ -3686,6 +3686,8 @@
 - [Münz2EuroBek 2024-02-20/2](laws/Münz2EuroBek_2024-02-20_2-BJNR04F0A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze "175. Jubiläum Paulskirchenverfassung")
 - [Münz2EuroBek 2025-04-22](laws/Münz2EuroBek_2025-04-22-BJNR0780A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Saarland“)
 - [Münz2EuroBek 2025-11-06](laws/Münz2EuroBek_2025-11-06-BJNR10F0A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „35 Jahre Deutsche Einheit“)
+- [Münz2EuroBek 2026-11-12/1](laws/Münz2EuroBek_2026-11-12_1-BJNR1550A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Bremen“)
+- [Münz2EuroBek 2026-11-12/2](laws/Münz2EuroBek_2026-11-12_2-BJNR1560A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Konrad Adenauer“)
 - [Münz2PfBek 1950](laws/Münz2PfBek_1950-BJNR006860950.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
 - [Münz2PfBek 1968](laws/Münz2PfBek_1968-BJNR013160968.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
 - [Münz5/10PfBek](laws/Münz5_10PfBek-BJNR700200949.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 5 und 10 Pfennig
@@ -3760,6 +3762,7 @@
 - [Münz5EuroBek 2024-02-20/1](laws/Münz5EuroBek_2024-02-20_1-BJNR0560A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 5 Euro (Gedenkmünze „Grünes Heupferd“)
 - [Münz5EuroBek 2024-02-20/2](laws/Münz5EuroBek_2024-02-20_2-BJNR0570A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 5 Euro (Gedenkmünze „Hirschkäfer“)
 - [Münz5EuroBek 2024-02-20/3](laws/Münz5EuroBek_2024-02-20_3-BJNR0580A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 5 Euro (Gedenkmünze „Hainschwebfliege“)
+- [Münz5EuroBek 2026-11-12](laws/Münz5EuroBek_2026-11-12-BJNR1570A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 5 Euro (Gedenkmünze „Ariane 6“)
 - [MünzG](laws/MünzG-BJNR240230999.md) Münzgesetz
 - [MünzUmschriftBek](laws/MünzUmschriftBek-BJNR508800950.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 1, 5, 10 und 50 Pfennig, die an Stelle der Schrift "Bank deutscher Länder" die Umschrift "Bundesrepublik Deutschland" tragen
 - [MuKFrRGDBest 1](laws/MuKFrRGDBest_1-DDNR003900953.md) Erste Durchführungsbestimmung zum Gesetz über den Mutter- und Kinderschutz und die Rechte der Frau - Ausstellung von Ausweisen für Schwangere und Wöchnerinnen
@@ -3890,6 +3893,7 @@
 - [ÖDAPrV](laws/ÖDAPrV-BJNR16E0A0023.md) Verordnung über die Durchführung der Abschlussprüfung in den staatlich anerkannten Ausbildungsberufen des öffentlichen Dienstes
 - [ÖDZustG](laws/ÖDZustG-BJNR007050960.md) Gesetz über die Zuständigkeit auf dem Gebiet des Rechts des öffentlichen Dienstes
 - [ÖkodesignG](laws/ÖkodesignG-BJNR0BF0B0026.md) Gesetz über die umweltgerechte Gestaltung von Produkten 1
+- [ÖkodesignGV](laws/ÖkodesignGV-BJNR1240B0026.md) Verordnung zur Durchführung des Ökodesign-Gesetzes 1
 - [ÖkoKennzG](laws/ÖkoKennzG-BJNR344100001.md) Gesetz zur Einführung und Verwendung eines Kennzeichens für Erzeugnisse des ökologischen Landbaus
 - [ÖkoKennzV](laws/ÖkoKennzV-BJNR058900002.md) Verordnung zur Gestaltung und Verwendung des Öko-Kennzeichens
 - [ÖLG](laws/ÖLG-BJNR235810008.md) Gesetz zur Durchführung der Rechtsakte der Europäischen Union auf dem Gebiet des ökologischen Landbaus sowie zur Regelung der Anforderungen an die Bio-Kennzeichnung in gemeinschaftlichen Verpflegungseinrichtungen
@@ -4189,6 +4193,7 @@
 - [PrfgZFortbAUTV](laws/PrfgZFortbAUTV-BJNR260000007.md) Verordnung über die Gleichstellung österreichischer Prüfungszeugnisse mit Zeugnissen über anerkannte Fortbildungsabschlüsse
 - [PrfgZFrankrV](laws/PrfgZFrankrV-BJNR008570977.md) Verordnung zur Gleichstellung französischer Prüfungszeugnisse mit Zeugnissen über das Bestehen der Abschlußprüfung oder Gesellenprüfung in anerkannten Ausbildungsberufen
 - [PrHaushStatG](laws/PrHaushStatG-BJNR000180961.md) Gesetz über die Statistik der Wirtschaftsrechnungen privater Haushalte
+- [PrintMedMstrV](laws/PrintMedMstrV-BJNR1220B0026.md) Verordnung über die Meisterprüfung in den Teilen I und II im Print- und Medientechnologen (Drucker, Siebdrucker, Flexografen)-Handwerk
 - [PrisenGO](laws/PrisenGO-BJNR015930939.md) Prisengerichtsordnung
 - [PrisenO](laws/PrisenO-BJNR015850939.md) Prisenordnung
 - [PrKG](laws/PrKG-BJNR224700007.md) Gesetz über das Verbot der Verwendung von Preisklauseln bei der Bestimmung von Geldschulden
@@ -4365,7 +4370,7 @@
 - [RobErhÜbkG](laws/RobErhÜbkG-BJNR200900987.md) Gesetz zu dem Übereinkommen vom 1. Juni 1972 zur Erhaltung der antarktischen Robben
 - [ROG](laws/ROG-BJNR298610008.md) Raumordnungsgesetz *)
 - [RohmilchGütV](laws/RohmilchGütV-BJNR004710021.md) Verordnung zur Förderung der Güte von Rohmilch
-- [RohrFLtgV](laws/RohrFLtgV-BJNR380900002.md) Verordnung über Rohrfernleitungsanlagen
+- [RohrFLtgV](laws/RohrFLtgV-BJNR1610B0026.md) Verordnung über Rohrfernleitungsanlagen
 - [RohrIndUTechAusbV](laws/RohrIndUTechAusbV-BJNR18B0E0023.md) Verordnung über die Berufsausbildung zum Umwelttechnologen für Rohrleitungsnetze und Industrieanlagen und zur Umwelttechnologin für Rohrleitungsnetze und Industrieanlagen *
 - [RohrMeistPrV](laws/RohrMeistPrV-BJNR033900005.md) Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Meister/Geprüfte Meisterin für Rohr-, Kanal- und Industrieservice
 - [RohTabBeih2006V](laws/RohTabBeih2006V-BJNR048000007.md) Verordnung zur Festsetzung des endgültigen Beihilfebetrags für Rohtabak für das Erntejahr 2006
@@ -4539,7 +4544,6 @@
 - [SchRegO](laws/SchRegO-BJNR015910940.md) Schiffsregisterordnung
 - [SchRG](laws/SchRG-BJNR014990940.md) Gesetz über Rechte an eingetragenen Schiffen und Schiffsbauwerken
 - [SchRGÄndG](laws/SchRGÄndG-BJNR012950968.md) Gesetz zur Änderung des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken, der Schiffsregisterordnung und des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung
-- [SchriSeMstrV](laws/SchriSeMstrV-BJNR079900995.md) Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Schriftsetzer-(Buchdrucker-)Handwerk
 - [SchrZAbkG](laws/SchrZAbkG-BJNR203820981.md) Gesetz zum Wiener Abkommen vom 12. Juni 1973 über den Schutz typographischer Schriftzeichen und ihre internationale Hinterlegung
 - [SchSG](laws/SchSG-BJNR286010998.md) Schiffssicherheitsgesetz
 - [SchSiAusbV 2008](laws/SchSiAusbV_2008-BJNR093200008.md) Verordnung über die Berufsausbildung zur Fachkraft für Schutz und Sicherheit *)
@@ -4702,7 +4706,6 @@
 - [SichLVFinV](laws/SichLVFinV-BJNR082800016.md) Verordnung über die Finanzierung des Sicherungsfonds für die Lebensversicherer
 - [SichLVV](laws/SichLVV-BJNR117000006.md) Verordnung über die Übertragung von Aufgaben und Befugnissen eines Sicherungsfonds für die Lebensversicherung an die Protektor Lebensversicherungs-AG
 - [SiebdrAusbV](laws/SiebdrAusbV-BJNR059000011.md) Verordnung über die Berufsausbildung zum Medientechnologen Siebdruck und zur Medientechnologin Siebdruck*)
-- [SiebdrMstrV](laws/SiebdrMstrV-BJNR212600006.md) Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Siebdrucker-Handwerk
 - [SiMedErl](laws/SiMedErl-BJNR005890978.md) Erlaß über die Stiftung der Silbermedaille für den Behindertensport
 - [SiV](laws/SiV-BJNR197200022.md) Verordnung über die Anforderungen an Sicherheiten und die Anlage bestimmter Vermögen
 - [SIVFPrV](laws/SIVFPrV-BJNR1280F0024.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Berufsspezialist für Systemintegration und Vernetzung oder Geprüfte Berufsspezialistin für Systemintegration und Vernetzung
@@ -4968,7 +4971,7 @@
 - [STzV](laws/STzV-BJNR315700005.md) Verordnung über die Teilzeitbeschäftigung von Soldatinnen und Soldaten der Bundeswehr
 - [SubvG](laws/SubvG-BJNR020370976.md) Gesetz gegen mißbräuchliche Inanspruchnahme von Subventionen
 - [SüdumfStG](laws/SüdumfStG-BJNR190600993.md) Gesetz über den Bau der "Südumfahrung Stendal" der Eisenbahnstrecke Berlin-Oebisfelde
-- [SÜFV](laws/SÜFV-BJNR0210A0023.md) Verordnung zur Feststellung der Behörden des Bundes mit Aufgaben von vergleichbarer Sicherheitsempfindlichkeit wie die der Nachrichtendienste des Bundes und zur Feststellung der öffentlichen Stellen des Bundes und der nichtöffentlichen Stellen mit lebens- oder verteidigungswichtigen Einrichtungen
+- [SÜFV](laws/SÜFV-BJNR15A0B0026.md) Verordnung zur Feststellung der Behörden des Bundes mit Aufgaben von vergleichbarer Sicherheitsempfindlichkeit wie die der Nachrichtendienste des Bundes und zur Feststellung der öffentlichen Stellen des Bundes und der nichtöffentlichen Stellen mit lebens- oder verteidigungswichtigen Einrichtungen
 - [SÜG](laws/SÜG-BJNR086700994.md) Gesetz über die Voraussetzungen und das Verfahren von Sicherheitsüberprüfungen des Bundes und den Schutz von Verschlusssachen
 - [SüßwAusbV](laws/SüßwAusbV-BJNR044400014.md) Verordnung über die Berufsausbildung zum Süßwarentechnologen und zur Süßwarentechnologin*
 - [SUEV](laws/SUEV-BJNR003670962.md) Verordnung über die einmalige Unfallentschädigung nach § 84 des Soldatenversorgungsgesetzes
@@ -5228,6 +5231,7 @@
 - [UkraineAufenthÜV](laws/UkraineAufenthÜV-BJNR606700022.md) Verordnung zur vorübergehenden Befreiung vom Erfordernis eines Aufenthaltstitels von anlässlich des Krieges in der Ukraine eingereisten Personen
 - [UKRatZustAnO](laws/UKRatZustAnO-BJNR14F0A0024.md) Anordnung des Unabhängigen Kontrollrates zur Übertragung von Zuständigkeiten in Angelegenheiten der Personalverwaltung auf das Bundesverwaltungsamt
 - [UkV](laws/UkV-BJNR253800005.md) Verordnung über die Zuständigkeit und das Verfahren bei der Unabkömmlichstellung
+- [UMS-VO](laws/UMS-VO-BJNR1600C0026.md) Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes, des Wasserhaushaltsgesetzes, des Kreislaufwirtschaftsgesetzes und des Bundesberggesetzes
 - [UmstBauSparkV](laws/UmstBauSparkV-BJNR005510959.md) Verordnung über die Umstellungsrechnung der Bausparkassen aus Anlaß der Neuordnung des Geldwesens
 - [UmstG](laws/UmstG-BJNR700050948.md) Drittes Gesetz zur Neuordnung des Geldwesens
 - [UmstGeldInstV](laws/UmstGeldInstV-BJNR005890958.md) Verordnung über die Umstellungsrechnung der Geldinstitute aus Anlaß der Neuordnung des Geldwesens
@@ -5326,6 +5330,7 @@
 - [VBGÜbertrAnOBek](laws/VBGÜbertrAnOBek-BJNR0DA0A0025.md) Bekanntmachung der Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Verwaltungs-Berufsgenossenschaft (VBG)
 - [VbrInsFV](laws/VbrInsFV-BJNR070300002.md) Verordnung zur Einführung von Formularen für das Verbraucherinsolvenzverfahren und das Restschuldbefreiungsverfahren
 - [VBVG](laws/VBVG-BJNR092500021.md) Gesetz über die Vergütung von Vormündern und Betreuern
+- [VDarlSachkV](laws/VDarlSachkV-BJNR097200016.md) Verordnung über die Anforderungen an die Sachkunde der mit der Vergabe von Verbraucherdarlehen befassten internen und externen Mitarbeiter
 - [VDG](laws/VDG-BJNR274510017.md) Vertrauensdienstegesetz
 - [VDuG](laws/VDuG-BJNR1100B0023.md) Gesetz zur gebündelten Durchsetzung von Verbraucherrechten
 - [VDV](laws/VDV-BJNR011400019.md) Verordnung zu Vertrauensdiensten 1, 2
@@ -6020,7 +6025,6 @@
 - [10. ProdSV](laws/10._ProdSV-BJNR266810016.md) Zehnte Verordnung zum Produktsicherheitsgesetz
 - [10. RAG](laws/10._RAG-BJNR013430967.md) Zehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung
 - [11. ÄndG LAG](laws/11._ÄndG_LAG-BJNR005450959.md) Elftes Gesetz zur Änderung des Lastenausgleichsgesetzes
-- [11. BImSchV](laws/11._BImSchV-BJNR069400004.md) Elfte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über Emissionserklärungen)
 - [11. ProdSV](laws/11._ProdSV-BJNR003900016.md) Elfte Verordnung zum Produktsicherheitsgesetz 1
 - [11. RAG](laws/11._RAG-BJNR011890968.md) Elftes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung
 - [11. RAV](laws/11._RAV-BJNR158200995.md) Verordnung zur elften Anpassung der Renten in dem in Artikel 3 des Einigungsvertrages genannten Gebiet und zur Bestimmung weiterer Rechengrößen der Sozialversicherung für 1996
@@ -6087,6 +6091,7 @@
 - [28. BImSchV](laws/28._BImSchV-BJNR312500021.md) Achtundzwanzigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes 1
 - [29. BImSchV](laws/29._BImSchV-BJNR073500000.md) Neunundzwanzigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 - [3. ÄndV - 6. DV-BEG](laws/3._ÄndV_-_6._DV-BEG-BJNR015710982.md) Dritte Verordnung zur Änderung der Sechsten Verordnung zur Durchführung des Bundesentschädigungsgesetzes
+- [3. AgrarErzAnpBeihV](laws/3._AgrarErzAnpBeihV-BJNR1510A0026.md) Dritte Verordnung zur Gewährung einer außergewöhnlichen Anpassungsbeihilfe für Erzeuger in bestimmten Agrarsektoren 1
 - [3. BetrAVStatVO](laws/3._BetrAVStatVO-BJNR516800990.md) Dritte Verordnung zur Durchführung einer Bundesstatistik über Art und Umfang der betrieblichen Altersversorgung
 - [3. DV LuftBO](laws/3._DV_LuftBO-BJNR504800009.md) Dritte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb des Luftfahrtgerätes außerhalb von Luftfahrtunternehmen)
 - [3. DV-BEG](laws/3._DV-BEG-BJNR001570955.md) Dritte Verordnung zur Durchführung des Bundesentschädigungsgesetzes
@@ -6107,7 +6112,7 @@
 - [38. BImSchV](laws/38._BImSchV-BJNR389200017.md) Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes 1, 2
 - [39. BImSchV](laws/39._BImSchV-BJNR106510010.md) Neununddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes*)
 - [4. ÄndG LAG](laws/4._ÄndG_LAG-BJNR004039955.md) Viertes Gesetz zur Änderung des Lastenausgleichsgesetzes
-- [4. BImSchV](laws/4._BImSchV-BJNR097310013.md) Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
+- [4. BImSchV](laws/4._BImSchV-BJNR1600B0026.md) Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 - [4. DV LuftBO](laws/4._DV_LuftBO-BJNR507700997.md) Vierte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)
 - [4. DV-BEG](laws/4._DV-BEG-BJNR002810957.md) Vierte Verordnung zur Durchführung des Bundesentschädigungsgesetzes
 - [4. KugBeV](laws/4._KugBeV-BJNR1520A0025.md) Vierte Verordnung über die Bezugsdauer für das Kurzarbeitergeld

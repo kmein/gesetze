@@ -2732,6 +2732,8 @@ sind unbeschadet der Mitteilungspflichten nach § 87 Abs. 2, 4 und 5 des Aufenth
 
 5. die Namensänderung,
 
+5a. die Änderung der Geschlechtsangabe, wenn sie ohne Änderung des Namens erfolgt,
+
 6. die Änderung oder Berichtigung des staatsangehörigkeitsrechtlichen Verhältnisses,
 
 7. die Geburt,

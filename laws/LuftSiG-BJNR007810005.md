@@ -438,7 +438,7 @@ entspricht. Die Standards nach Satz 2 Nummer 1 gelten als erfüllt, wenn die Sic
 
 4. eine Person fesseln, wenn Tatsachen die Annahme rechtfertigen, dass die Person den Luftfahrzeugführer oder Dritte angreifen oder Sachen beschädigen wird.
 
-(3) Zur Durchsetzung der Maßnahmen darf der Luftfahrzeugführer Zwangsmittel anwenden. Die Anwendung körperlicher Gewalt ist nur zulässig, wenn andere Zwangsmittel nicht in Betracht kommen, keinen Erfolg versprechen oder unzweckmäßig sind. Der Gebrauch von Schusswaffen ist Polizeivollzugsbeamten, insbesondere denjenigen der Bundespolizei nach § 4a des Bundespolizeigesetzes vorbehalten.
+(3) Zur Durchsetzung der Maßnahmen darf der Luftfahrzeugführer Zwangsmittel anwenden. Die Anwendung körperlicher Gewalt ist nur zulässig, wenn andere Zwangsmittel nicht in Betracht kommen, keinen Erfolg versprechen oder unzweckmäßig sind. Der Gebrauch von Schusswaffen ist Polizeivollzugsbeamten, insbesondere denjenigen der Bundespolizei nach § 5 des Bundespolizeigesetzes vorbehalten.
 
 (4) Alle an Bord befindlichen Personen haben den Anordnungen des Luftfahrzeugführers oder seiner Beauftragten nach Absatz 2 Folge zu leisten.
 

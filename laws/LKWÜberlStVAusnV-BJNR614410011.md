@@ -13,7 +13,7 @@ Die Verordnung regelt die Voraussetzungen, bei deren Erfüllen bestimmte Fahrzeu
 
 (1) Der Verkehr mit Fahrzeugen und Fahrzeugkombinationen mit Überlänge ist ausschließlich auf den in der Anlage festgelegten Strecken nach Maßgabe der folgenden Vorschriften zulässig.
 
-(2) Abweichend von Absatz 1 dürfen in § 3 Satz 1 Nummer 1 bezeichnete Sattelkraftfahrzeuge das gesamte Streckennetz aller Länder – ausgenommen das Streckennetz des Landes Berlin – nutzen.
+(2) Abweichend von Absatz 1 dürfen Sattelkraftfahrzeuge nach § 3 Satz 1 Nummer 1 das gesamte Streckennetz aller Länder nutzen.
 
 (+++ § 2 Abs. 2: Zur Anwendung vgl. § 13 Abs. 1 +++)
 
@@ -37,7 +37,7 @@ Im Fall des Satzes 1 Nummer 2 bis 5 gilt dies jedoch nur zum überwiegenden Tran
 
 # § 4 – Abmessungen
 
-(1) Fahrzeuge und Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1 Nummer 1, 2 und 4 dürfen abweichend von § 32 Absatz 4 Nummer 2 der Straßenverkehrs-Zulassungs-Ordnung die höchstzulässige Gesamtlänge bis zu einer Gesamtlänge von 17,88 m und die höchstzulässige Teillänge des Sattelanhängers bis zu einer Teillänge Achse Zugsattelzapfen bis zur hinteren Begrenzung von 13,38 m überschreiten.
+(1) Fahrzeuge und Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1 Nummer 1, 2 und 4 dürfen abweichend von § 32 Absatz 4 Nummer 2 der Straßenverkehrs-Zulassungs-Ordnung die höchstzulässige Gesamtlänge bis zu einer Gesamtlänge von 17,88 m und die höchstzulässige Teillänge des Sattelanhängers bis zu einer Teillänge Achse Zugsattelzapfen bis zur hinteren Begrenzung von 13,38 m überschreiten. Abweichend von Satz 1 dürfen Fahrzeuge oder Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1 Nummer 1 mit zweiachsiger Zugmaschine die festgelegten höchstzulässigen Längen bis zu einer Gesamtlänge von 18,41 m überschreiten, sofern die Überschreitung ausschließlich wegen des verlängerten Führerhauses gemäß Anhang XIII der Durchführungsverordnung (EU) 2021/535 erfolgt. Die Ausstattung der Fahrzeuge mit solchen Führerhäusern darf nicht zu einem größeren Ladevermögen dieser Fahrzeuge führen.
 
 (2) Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1 Nummer 2 bis 4 dürfen abweichend von § 32 Absatz 4 Nummer 3 der Straßenverkehrs-Zulassungs-Ordnung und abweichend von § 22 Absatz 4 Satz 2 der Straßenverkehrs-Ordnung die höchstzulässige Gesamtlänge bis zu einer Gesamtlänge von 25,25 m überschreiten.
 
@@ -145,7 +145,7 @@ Kommt es beim Verkehr mit Fahrzeugen mit Überlänge im Sinne des § 3 Satz 1 Nu
 
 # § 13 – Übergangs- und Anwendungsbestimmungen
 
-(1) Mit Ablauf des 31. Dezember 2026 sind nicht mehr anzuwenden:
+(1) Mit Ablauf des 31. Dezember 2033 sind nicht mehr anzuwenden:
 
 1. § 2 Absatz 2,
 
@@ -159,12 +159,12 @@ Kommt es beim Verkehr mit Fahrzeugen mit Überlänge im Sinne des § 3 Satz 1 Nu
 
 # Anlage – (zu § 2 Absatz 1)
 
-(Fundstelle: BGBl. 2025 I Nr. 25, S. 1 – 98)
+(Fundstelle: BGBl. 2026 I Nr. 345, S. 3 – 105)
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -176,19 +176,19 @@ jeweils in beide Fahrtrichtungen</th>
 <tbody data-valign="top">
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Autobahnanfang Heiligenhafen-Ost bis AS<span id="FnR.F832460_1"></span><a href="#F832460_1" class="FnR">1</a></sup> Blankenheim und von AS Kelberg bis AK<span id="FnR.F832460_2"></span><a href="#F832460_2" class="FnR">2</a></sup> Saarbrücken</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Autobahnanfang Heiligenhafen-Ost bis AS<span id="FnR.F837982_1"></span><a href="#F837982_1" class="FnR">1</a></sup> Blankenheim und von AS Kelberg bis AK<span id="FnR.F837982_2"></span><a href="#F837982_2" class="FnR">2</a></sup> Saarbrücken</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AK Oberhausen bis AD<span id="FnR.F832460_3"></span><a href="#F832460_3" class="FnR">3</a></sup> Werder (A 10)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AK Oberhausen bis AD<span id="FnR.F837982_3"></span><a href="#F837982_3" class="FnR">3</a></sup> Werder (A 10)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von BG<span id="FnR.F832460_4"></span><a href="#F832460_4" class="FnR">4</a></sup> Niederlande/Deutschland bis BG Deutschland/Österreich</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von BG<span id="FnR.F837982_4"></span><a href="#F837982_4" class="FnR">4</a></sup> Niederlande/Deutschland bis BG Deutschland/Österreich</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von BG Niederlande/Deutschland bis AS Krombach, von AD Kirchheim (A 7) bis AS Görlitz</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von BG Niederlande/Deutschland bis AS Krombach, von AD Kirchheim (A 7) bis BG Deutschland/Polen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 5</td>
@@ -212,7 +212,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Kreuz Oranienburg (B 96) über AD Havelland, AD Werder, AD Potsdam und AD Nuthetal über Schönefelder Kreuz (A 13), AD Spreeau (A 12) und AD Barnim (A 11) bis AD Kreuz Oranienburg (B 96)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Kreuz Oranienburg (B 96) über AD Havelland, AD Werder, AD Potsdam und AD Nuthetal über Schönefelder Kreuz (A 13), und AD Spreeau (A 12) und AD Barnim (A 11) bis AD Kreuz Oranienburg (B 96)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
@@ -228,7 +228,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 14</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 105 (Hornstorf) bis LG<span id="FnR.F832460_5"></span><a href="#F832460_5" class="FnR">5</a></sup> Mecklenburg-Vorpommern/Brandenburg und von AK Magdeburg bis AD Nossen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 105 (Hornstorf) bis AS Karstädt und von AK Magdeburg bis AD Nossen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 15</td>
@@ -248,11 +248,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 21</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Bargteheide bis AS Nettelsee</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Bargteheide bis AS Preetz</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 23</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Hamburg-Nordwest bis AS Heide-West inkl. notwendigem Kreuzen der B 4 (Stadtstraße Holsteiner Chaussee) bei Fahrten von A 23 zu A 7, Fahrtrichtung Norden</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Hamburg-Nordwest bis AS Heide-West inkl. notwendigem Kreuzen der B 4 (Stadtstraße Holsteiner Chaussee) bei Fahrten von A 23 zu A 7, Fahrtrichtung Norden</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
@@ -336,7 +336,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 49</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AK Kassel-Mitte (A 7) bis AS Gudensberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AK Kassel-Mitte (A 7) bis Ohmtal-Dreieck (A 5)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 52</td>
@@ -384,7 +384,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 71</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Artern/Thüringen bis AD Werntal (A 70)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Südharz (A 38) bis AD Werntal (A 70)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 72</td>
@@ -392,7 +392,8 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 73</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Suhl (A 71) bis AS Nürnberg/Fürth und von AS Nürnberg-Hafen-Ost bis AD Nürnberg-Feucht</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Suhl (A 71) bis AS Nürnberg/Fürth und<br />
+von AS Nürnberg-Hafen-Ost bis AD Nürnberg-Feucht</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 81</td>
@@ -480,7 +481,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 448</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Bochum-West bis AS Bochum Wiemelhausen/Anschluss L 705 (bei km 4,6 nahe AK Bochum-Süd) und von AS Altenbochum bis AK Dortmund/Witten</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Bochum-West bis AK Dortmund/Witten</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 480</td>
@@ -583,28 +584,32 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Dreieck Darmstadt/Griesheim (A 67) bis Anschluss B 26</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 864</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dreieck Bad Dürrheim mit BAB 81 bis zum Anschluss an die B 27 bei Donaueschingen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 952</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Starnberg bis AS Percha</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 980</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Allgäu bis AS Waltenhofen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">A 995</td>
 <td data-valign="top" data-charoff="50">von AS München-Giesing bis AK München-Süd</td>
 </tr>
 </tbody>
 </table>
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
-<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Bundesstraße<span id="FnR.F832460_6"></span><a href="#F832460_6" class="FnR">6</a></sup></th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Bundesstraße<span id="FnR.F837982_5"></span><a href="#F837982_5" class="FnR">5</a></sup></th>
 <th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Streckenabschnitt<br />
 jeweils in beide Fahrtrichtungen</th>
 </tr>
@@ -627,7 +632,7 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Ausfahrt L 20 (Land Brandenburg) bis Abzweig B 273 und von A 14 (AS Grabow) bis L 07, 19288 Kummer und von B 191 bis L 072 (19288 Ludwigslust)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B5 (Bergedorfer Straße)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 5 (Bergedorfer Straße)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Hamburg-Billstedt-Markt bis AS Hamburg-Billstedt</td>
 </tr>
 <tr class="even">
@@ -636,7 +641,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Nordrhein-Westfalen/Rheinland-Pfalz bis B 256, von Einmündung Hubertusstraße, 57614 Wahlrod bis B 413 (57629 Höchstenbach) von AS Maintal-Bischofsheim (A 66) bis Anschluss A 661 (Ratswegkreisel-Ratsweg Richtung Bad Homburg), 60314 Frankfurt am Main, von A 3 (AS Aschaffenburg-West) bis Stadtgrenze Aschaffenburg (Ausfahrt Strietwald) und von Langenzenn (St 2252) bis Fürth (FÜs<span id="FnR.F832460_7"></span><a href="#F832460_7" class="FnR">7</a></sup> 2/Ortsgrenze Fürth)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Nordrhein-Westfalen/Rheinland-Pfalz bis B 256, von Einmündung Hubertusstraße, 57614 Wahlrod bis B 413 (57629 Höchstenbach), von AS Maintal-Bischofsheim (A 66) bis Anschluss A 661 (Ratswegkreisel-Ratsweg Richtung Bad Homburg), 60314 Frankfurt am Main, von A 3 (AS Aschaffenburg-West) bis Stadtgrenze Aschaffenburg (Ausfahrt Strietwald) und von Langenzenn (St 2252) bis Fürth (FÜs<span id="FnR.F837982_6"></span><a href="#F837982_6" class="FnR">6</a></sup> 2/Ortsgrenze Fürth)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
@@ -651,360 +656,364 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Weitnau (Hellengerst, südwestlich Kempten) bis A 980 (AS Waltenhofen)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 13 (A 995)</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS München-Giesing bis AS Sauerlach</td>
-</tr>
-<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 10/Neckartalstraße in Richtung Kappelbergtunnel bis AS Nellmersbach</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15n</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Ergoldsbach (LA 9) bis AD Saalhaupt (A 93)</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A9 (AS Manching) bis Kreuz B 2/B 16 (Anschluss an B 2 aus bzw. zurück in Fahrtrichtung Neuburg an der Donau) und weiter bis AS Gewerbegebiet Riedlingen (Südspange)</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Manching) bis Kreuz B 2/B 16 (Anschluss an B 2 aus bzw. zurück in Fahrtrichtung Neuburg an der Donau) und weiter bis AS Gewerbegebiet Riedlingen (Südspange)</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16<br />
 B 2<br />
 B 25</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Augsburgerstraße (St 2035)/B 16 bei Neuburg a. d. Donau auf die B 16, Lechbrücke (B 16), B 2, B 25, Nördlinger Straße, bis Nördlinger Straße 24, 86609 Donauwörth</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 17</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Landsberg am Lech-West) bis A 8 (AS Augsburg-West)</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nördlich Sonthofen (B 308/OA<span id="FnR.F832460_8"></span><a href="#F832460_8" class="FnR">8</a></sup> 5) bis A 980 (AS Waltenhofen)</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nördlich Sonthofen (B 308/OA<span id="FnR.F837982_7"></span><a href="#F837982_7" class="FnR">7</a></sup> 5) bis A 980 (AS Waltenhofen)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 20</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92, AS 22 (Landau a. d. Isar) südlich auf B 20, bis Abfahrt auf Industriestraße, weiter bis Industriestraße 8, 84326 Falkenberg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 27</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 80 bis Anschluss L 3464 (bei Werleshausen), von AS Fulda-Nord (A 7) bis Anschluss L 3079 (Leipziger Straße, 36037 Fulda) und von Anschluss B 254 bis AS Fulda Süd (A 66)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 28</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Neu-Ulm (B 10/St 2021) bis A 7 (AD Hittistetten)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 29</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 10/Neckartalstraße in Richtung Schwäbisch Gmünd bis Wendemöglichkeit Schwäbisch Gmünd vor Einhorn-Tunnel Tunnelportal West</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 10/Neckartalstraße in Richtung Schwäbisch Gmünd bis Wendemöglichkeit Schwäbisch Gmünd vor Einhorn-Tunnel Tunnelportal West</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 30</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Bayern (Wiblingen/Neu-Ulm) bis AD Neu-Ulm (B 28), von LG Bayern/Baden-Württemberg bis Anschluss Biberach/Jordanbad</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 30</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Bayern (Wiblingen/Neu-Ulm) bis AD Neu-Ulm (B 28) von LG Bayern/Baden-Württemberg bis Anschluss Biberach/Jordanbad</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 33</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 Kreuz Hegau (40) bis AS Allensbach West/Markelfingen</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 35</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 bis LG Rheinland-Pfalz/Baden-Württemberg</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 35</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 bis LG Rheinland-Pfalz Baden-Württemberg</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 39</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 Abzweig Richtung Landauer Straße, 67346 Speyer (Römerberg/Berghausen) bis LG Rheinland-Pfalz/Baden Württemberg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 40</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 66 (Krifteler Dreieck) bis AS B 43 östlich Kelsterbach mit Ausnahme AS Schwanheimer Knoten bis Anschluss Mainzer Landstraße, Frankfurt (K 803) und von AS Hochheim-Süd (A 671) bis Anschluss Hauptstraße, 55246 Wiesbaden (Stadtteil Mainz-Kostheim)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 41</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Neunkirchen-Spiesen) bis A 62 (AS Birkenfeld)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 42</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 327 (56076 Koblenz) bis Max-Schwarz-Straße, 56112 Lahnstein</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 43</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Frankfurt-Süd) bis A 3 (AS Kelsterbach) sowie Anschluss B 40 (Querspange Kelsterbach) und von Kreisel Mönchhofgelände (Abzweig Mönchhofallee) über AS Raunheim (A 3) bis Abzweig Kelsterbacher Straße, 65479 Raunheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 43a</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 45/A 66 (Hanauer Kreuz) bis AS B 45 südlich Hanau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 44</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 426 bis Marie-Curie-Straße, 64579 Gernsheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 45</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS B 43a südlich Hanau bis AS L 3097, 63110 Rodgau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 47</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 (67547 Worms) bis LG Rheinland-Pfalz/Hessen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 48</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 242 (55450 Langenlonsheim) bis Weidenstraße, 55450 Langenlonsheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 49</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 602 (54292 Trier) bis Verteilerkreis, 54292 Trier, von L 327 (56410 Montabaur) bis Übergang B 255 (56410 Montabaur) und von A 3 (AS Limburg/Nord) bis A 485 (AS Bergwerkswald)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 602 (54292 Trier) bis Verteilerkreis, 54292 Trier, von L 327 (56410 Montabaur) bis Übergang B 255 (56410 Montabaur) und von A 3 (AS Limburg/Nord) bis A 485 (AS Bergwerkswald)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 50</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 60 (AK Wittlich) bis Abzweig B 327 (54497 Morbach-Hinzerath) und von A 61 (AS Rheinböllen) bis Übergang zur B 327 (55483 Hirschfeld (Hunsrück))</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 50</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 60 (AK Wittlich) bis KVP 54518 Platten und von A 61 (AS Rheinböllen) bis L 182 (55483 Lautzenhausen)</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Haiger/Burbach (A 45) bis Anschluss Kalteiche-Ring, 35708 Haiger</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Niederaula/A 7 bis Anschluss Industriestraße, 36272 Niederaula, von AS Friedewald/A 4 bis Anschluss Gottfried-Schenker-Straße, 36289 Friedewald von Bahnhofstraße, 57584 Scheuerfeld bis LG Hessen/Rheinland-Pfalz</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Niederaula/A 7 bis Anschluss Industriestraße, 36272 Niederaula, von AS Friedewald/A 4 bis Anschluss Gottfried-Schenker-Straße, 36289 Friedewald, von Bahnhofstraße, 57584 Scheuerfeld bis LG Hessen/Rheinland-Pfalz</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 76</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Anschluss B 404 bis Anschluss B 201</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 77</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Anschluss K 44 (Krummenorter Heide, 24791 Alt Duvenstedt) bis Anschluss K 69 (Loher Straße, 24768 Rendsburg)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 80</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Hann. Münden-Hedemünden (A 7) bis Anschluss B 27</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 89</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 4, LG Bayern/Thüringen, über B 89 Unterlind, An der Müß nach An der Lehmgrube 11, 96515 Sonneberg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 90</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Bad Lobenstein) über B 90 bis L 1095</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 96</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Neubrandenburg Ost), 17098 Friedland, bis LG Mecklenburg-Vorpommern/Brandenburg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 96</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 10 (AD Kreuz Oranienburg) bis AS Oranienburg-Süd</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 96</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 10 (AS Rangsdorf) bis Birkenweg, 15834 Rangsdorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 96</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 35 (17098 Neubrandenburg) bis LG Mecklenburg-Vorpommern/Brandenburg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 96</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 104 (17033 Neubrandenburg) bis B 104 (Ring Neubrandenburg)</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 101</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 10 (AS Ludwigsfelde-Ost) bis AS Märkische Allee (GVZ<span id="FnR.F832460_9"></span><a href="#F832460_9" class="FnR">9</a></sup> Großbeeren Nord)</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 101</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 10 (AS Ludwigsfelde-Ost) bis AS Märkische Allee (GVZ<span id="FnR.F837982_8"></span><a href="#F837982_8" class="FnR">8</a></sup> Großbeeren Nord)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 103</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Laage) bis B 108 und L 39 (18299 Laage) und von B 192 (19395 Plau am See) bis LG Brandenburg/Mecklenburg-Vorpommern</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 103</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Meyenburg) bis Ausfahrt Rapshagener Straße, 16928 Pritzwalk Ortsteil Falkenhagen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 104</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 106 (19057 Schwerin) bis LG Mecklenburg-Vorpommern/Schleswig-Holstein</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 104</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Güstrow) bis B 96 (17098 Neubrandenburg) und von B 96 (17098 Neubrandenburg) bis B 197 (17039 Sponholz)</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 104</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Güstrow) bis B 96 (17098 Neubrandenburg) und von B 96 (17098 Neubrandenburg) bis B 197 (17039 Sponholz)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 105</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 01 (23942 Dassow) bis L 03 (23936 Grevesmühlen) und von A 14 (AS Wismar) bis Osttangente (23966 Wismar)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 106</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 208/L 12 (23970 Wismar) bis B 104 (19057 Schwerin) und von B 104 bis B 321 (19061 Schwerin)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 110</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Rostock-Süd) bis Kösterbecker Straße (18184 Roggentin), von A 20 (AS Tessin) bis A 20 (AS Jarmen) und von B 194 (17109 Demmin) bis B 194 (innerhalb Demmin geht B 110 in B 194 über)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 191</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Neustadt-Glewe) bis L 083 (19370 Parchim), von L 083 bis B 103 (19395 Plau am See) und von A 14 (AS Grabow) bis LG Mecklenburg-Vorpommern/Niedersachsen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 192</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Malchow) bis B 392 und L 17 (19399 Goldberg)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 194</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 104 (17153 Stavenhagen) bis Pommerndreieck (18516 Süderholz)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 195</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Zarrentin) bis Straße Ausbau (19258 Gallin)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 197</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Neubrandenburg Ost) bis B 104 (17039 Sponholz)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 198</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 103 (19395 Plau am See) bis L 241 (17209 Bütow)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 206</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Weede) bis A 7 (AS Bad Bramstedt)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 207</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Fährhafen Puttgarden, 23769 Fehmarn, bis A 1, Autobahnanfang Heiligenhafen-Ost</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 208</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Wismar-Mitte) bis B 106 (23970 Wismar)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 247</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Gotha) bis Westfalenstraße, 99885 Ohrdruf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 247</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Gotha) über B 7 bis Gleichestraße, 99867 Gotha</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 247</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 38 (AS Leinefelde-Worbis) bis Abfahrt Leinefelde-Süd, L 1032, 37327 Leinefelde-Worbis</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 251</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Zierenberg (A 44) bis Abzweig Raiffeisenstraße, 34497 Korbach</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 254</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 323 bis Autohof Marburger Straße 13, 34576 Homberg Efze/Lützelwig, von B 27 bis Anschluss L 3418 (Karl-Storch-Straße), 36041 Fulda</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 255</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A3 (AS Montabaur) bis Übergang B 49 (56410 Montabaur)</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 255</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Montabaur) bis Übergang B 49 (56410 Montabaur)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 256</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Alliger Weg, 56642 Kruft bis Übergang K 47 (56626 Andernach), von A 3 (AS Neuwied) bis Weyerbuscher Weg, 56587 Oberhonnefeld und von B 8 (57610 Altenkirchen) bis Übergang B 414 (57610 Altenkirchen)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 257</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 565 (53501 Grafschaft-Gelsdorf) bis Kesselinger Straße, 53506 Ahrbrück</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 262</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 48 (AS Mayen) bis A 61 (AS Mendig)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 266</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Übergang A 573 (53474 Bad Neuenahr-Ahrweiler) bis B 9 (53498 Sinzig)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 269</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Abzweig B 327 (54497 Morbach) bis Abzweig Bischofsdhroner Straße, 54497 Morbach</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 270</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Opelkreisel, 67663 Kaiserslautern bis L 367 (67661 Kaiserlautern-Siegelbach)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 271</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 61 (AS Alzey) bis Karl-Heinz-Kipp-Straße, 55262 Alzey</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 272</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 65 (AS Landau Nord) bis K 40 (76879 Hochstadt (Pfalz))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 273</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 5 bis Abzweig Robert-Bosch-Straße (Kreisverkehr) der Stadt Nauen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 281</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Triptis) bis Kreisverkehr, 07819 Oberpöllnitz (B 281)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 281</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Eisfeld-Nord) über B 281 (ehemalige B 4) bis An der Gromauer (Gewerbegebiet Gromauer), 98673 Eisfeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 282</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Schleiz) bis L 1095, 07907 Schleiz</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Bad Berneck/Himmelkron) bis A 93 (AS Marktredwitz Nord)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 313</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 10 Plochinger Dreieck bis A 8 AS Wendlingen (55)</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 321</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Suckow) bis B 191 (19370 Parchim) und von B 191 (19370 Parchim) bis LUP<span id="FnR.F832460_10"></span><a href="#F832460_10" class="FnR">10</a></sup> 29 (19230 Hagenow)</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 321</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Suckow) bis B 191 (19370 Parchim) und von B 191 (19370 Parchim) bis LUP<span id="FnR.F837982_9"></span><a href="#F837982_9" class="FnR">9</a></sup> 29 (19230 Hagenow)</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 322</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AD Delmenhorst (B 75) bis A 1 (AD Stuhr)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 323</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Homberg Efze (A 7) bis Anschluss B 254 (bei Cassdorf/Homberg Efze)</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 327</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 (56075 Koblenz) bis B 42 (56076 Koblenz)</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 327</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 (56075 Koblenz) bis B 42 (56076 Koblenz) und von Abzweig Hans-Georg-Mettler-Straße, 54497 Morbach bis Übergang B 50 (55483 Hirschfeld (Hunsrück))</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 392</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 192 (19399 Goldberg) bis (19089 Crivitz)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 404</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21, AS Wankendorf, bis Stadtgrenze Kiel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21, AS Preetz, bis Stadtgrenze Kiel</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 410</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Gerolstein) bis L 29 (Lindenstraße, 54568 Gerolstein)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 410</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A1 (AS Gerolstein) bis L 29 (Lindenstraße, 54568 Gerolstein)</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 412</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 61 (AS Niederzissen) bis Industriegebiet Scheid, 56651 Niederzissen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 413</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 258 (56269 Dierdorf) bis B 8 (57629 Höchstenbach)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 414</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Übergang B 256 (57610 Altenkirchen) bis K 151 (57610 Altenkirchen)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 421</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Kelberg) bis L 10 (54578 Walsdorf)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 426</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Pfungstadt (A 67) bis Anschluss B 44</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 429</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 480 (AS Wettenberg) bis Kreuzung mit B 49 (Klein Linden)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 451</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Anschluss L 3464 bis Hausnummer 23, 37213 Witzenhausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 457</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Fernwald (A 5) bis Anschluss Hungener Straße, 35423 Lich</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">B 469</td>
 <td data-valign="top" data-charoff="50">von LG Hessen/Bayern bis südlich Trennfurt (südlicher Ortsanschluss)</td>
 </tr>
@@ -1013,10 +1022,10 @@ B 25</td>
 
 Nachgeordnetes Streckennetz Baden-Württemberg:
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -1040,11 +1049,11 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rotackerstraße 12, 76437 Rastatt, Lochfeldstraße, Untere Wiesen (K 3716), B 462 bis AS Rastatt-Nord (49)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rotackerstraße 12, 76437 Rastatt, Lochfeldstraße, Untere Wiesen (K 3716), B 462 bis AS Rastatt-Nord (49)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung Sandhofen/Waldhof/Hafen, Bürstadter Straße, Diffenestraße, Ölhafenstraße bis Wendehammer und Otto-Hahn-Straße bis Ecke Werner-Heisenberg-Straße, in 68169 Mannheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung Sandhofen/Waldhof/Hafen, Bürstadter Straße, Diffenestraße, Ölhafenstraße bis Wendehammer und Otto-Hahn-Straße bis Ecke Werner-Heisenberg-Straße, in 68169 Mannheim</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1052,7 +1061,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung Sandhofen Waldhof/Hafen, Bürstadter Straße bis Priebuser Straße, in 68302 Mannheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung Sandhofen/Waldhof/Hafen, Bürstadter Straße bis Priebuser Straße, in 68302 Mannheim</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1060,27 +1069,27 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L1183 Calwer Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-West, K 1073 Böblinger Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-West, K 1073 Böblinger Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24) A 81</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24) A 81</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Entenseestraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Entenseestraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1088,7 +1097,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-Süd, Schickardstraße, in 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-Süd, Schickardstraße, in 71034 Böblingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1116,7 +1125,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073 Böblinger Straße, Schickardstraße, in 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073 Böblinger Straße, Schickardstraße, in 71034 Böblingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1124,7 +1133,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schickardstraße, in 71034 Böblingen K 1077 Herrenberger Straße, AS Böblingen-Süd, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schickardstraße, in 71034 Böblingen, K 1077 Herrenberger Straße, AS Böblingen-Süd, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1132,19 +1141,19 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, Gottlieb-Daimler-Straße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße, Benzstraße, Gottlieb-Daimler-Straße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073 Böblinger Straße, Dornierstraße, Otto-Lilienthal-Straße, in 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073 Böblinger Straße, Dornierstraße, Otto-Lilienthal-Straße, in 71034 Böblingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1152,7 +1161,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-Süd, Schickardstraße, in 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183 Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-Süd, Schickardstraße, in 71034 Böblingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1168,7 +1177,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werk Rastatt Tor 1, in 76437 Rastatt Wilhelm-Busch-Straße, L 77a, B 462, AS 49 (Rastatt-Nord)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werk Rastatt Tor 1, in 76437 Rastatt, Wilhelm-Busch-Straße, L 77a, B 462, AS 49 (Rastatt-Nord)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1212,11 +1221,11 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Hardrain, in 76456 Kuppenheim, L 67, K 3713, Kuppenheimer Straße, Nassenackerstraße, Uchtweide, K 3714, B 462, L 77a, Wilhelm-Busch-Straße (L 77), K 3769, bis Werk Rastatt Tor 7, in 76437 Rastatt</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Hardrain, in 76456 Kuppenheim, L 67, K 3713, Kuppenheimer Straße, Nassenackerstraße, Uchtweide, K 3714, B 462, L 77a, Wilhelm-Busch-Straße (L 77), K 3769, bis Werk Rastatt Tor 7, in 76437 Rastatt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werk Rastatt Tor 7, in 76437 Rastatt K 3769, Wilhelm-Busch-Straße (L 77), L 77a, B 462, K 3714, Uchtweide, Nassenackerstraße, Kuppenheimer Straße, K 3713, L 67 Im Hardrain, in 76456 Kuppenheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werk Rastatt Tor 7, in 76437 Rastatt, K 3769, Wilhelm-Busch-Straße (L 77), L 77a, B 462, K 3714, Uchtweide, Nassenackerstraße, Kuppenheimer Straße, K 3713, L 67, Im Hardrain, in 76456 Kuppenheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1228,7 +1237,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lochfeldstraße 33, 76437 Rastatt, Lochfeldstraße, K 3716, Untere Wiesen/K 3716, B 462, AS 49 (Rastatt-Nord) auf A 5. Von Autobahndreieck Karlsruhe auf A 8 bis AS 51 (Kreuz Stuttgart), weiter auf A 81 bis AS 24 (Böblingen-Hulb), B 464, Böblinger Straße, Dornierstraße bis Hanns-Klemm-Straße 27, 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lochfeldstraße 33, 76437 Rastatt, Lochfeldstraße, K 3716, Untere Wiesen/K 3716, B 462, AS 49 (Rastatt-Nord) auf A 5. Von Autobahndreieck Karlsruhe auf A 8 bis AS 51 (Kreuz Stuttgart), weiter auf A 81 bis AS 24 (Böblingen-Hulb), B 464, Böblinger Straße, Dornierstraße bis Hanns-Klemm-Straße 27, 71034 Böblingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1236,7 +1245,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS 49 Rastatt-Nord Richtung Rastatt/Ötigheim, B 462, B 3, Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser Straße 1, in 76316 Malsch</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS 49 Rastatt-Nord Richtung Rastatt/Ötigheim, B 462, B 3, Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser-Straße 1, in 76316 Malsch</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1244,7 +1253,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 Abfahrt Karlsruhe-Süd, B 3, Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser Straße 1, in 76316 Malsch</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 Abfahrt Karlsruhe-Süd, B 3, Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser-Straße 1, in 76316 Malsch</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1260,7 +1269,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 7 AS 117 Giengen/Herbrechtingen, B 492, B 19, Daimlerstraße 12, in 89542 Herbrechtingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 7 AS 117 Giengen/Herbrechtingen, B 492, B 19, Daimlerstraße 12, in 89542 Herbrechtingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1272,7 +1281,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Bühlfeld 2 – 8, in 89537 Giengen an der Brenz, B 492/B 19, AS 117 Giengen/Herbrechtingen A 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Bühlfeld 2 – 8, in 89537 Giengen an der Brenz, B 492/B 19, AS 117 Giengen/Herbrechtingen A 7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1296,7 +1305,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Magirusstraße 4 – 10, in 89129 Langenau, L 1079, Oberes Feld (L 1070) AS Langenau A 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Magirusstraße 4 – 10, in 89129 Langenau, L 1079, Oberes Feld (L 1070), AS Langenau A 7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1308,7 +1317,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 12 Ilsfeld, Auensteiner Straße (L  1100) bis Abzweig Busstadt, Busstadt, Sälzerstraße 6, in 74360 Ilsfeld</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 12 Ilsfeld, Auensteiner Straße (L 1100) bis Abzweig Busstadt, Busstadt, Sälzerstraße 6, in 74360 Ilsfeld</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1352,7 +1361,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81, AS 23 (Böblingen/Sindelfingen), Wolfgang-Brumme-Allee, Rudolf-Diesel-Straße, Käsbrünnlestraße, Mercedes-Benz Tor 1, 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 23 (Böblingen/Sindelfingen), Wolfgang-Brumme-Allee, Rudolf-Diesel-Straße, Käsbrünnlestraße, Mercedes-Benz Tor 1, 71063 Sindelfingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1364,7 +1373,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 17 (Stuttgart-Zuffenhausen), B 10, Ausfahrt Kornwestheimer Straße, Kornwestheimer Straße bis Raiffeisenstraße 6, in 70825 Korntal-Münchingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 17 (Stuttgart-Zuffenhausen), B 10, Ausfahrt Kornwestheimer Straße, Kornwestheimer Straße bis Raiffeisenstraße 6, in 70825 Korntal-Münchingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1376,7 +1385,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Adestraße 48 – 54 Stuttgart, Porschestraße, Stammheimer Straße, Adestraße, B 10, B 27, B 27 a, Kornwestheimer Straße/L 1143, L 1143, Sigelstraße 53, in 70806 Kornwestheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Adestraße 48 – 54 Stuttgart, Porschestraße, Stammheimer Straße, Adestraße, B 10, B 27, B 27a, Kornwestheimer Straße/L 1143, L 1143, Sigelstraße 53, in 70806 Kornwestheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1464,7 +1473,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS 18 Feuerbach (A 81), B 295, L 1143 Flachter Straße, L 1141 Hemminger Straße, Holderäcker Straße bis Motorstraße 9, in 70499 Stuttgart</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS 18 Feuerbach (A 81), B 295, L 1143 Flachter Straße, L 1141 Hemminger Straße, Holderäcker Straße bis Motorstraße 9, in 70499 Stuttgart</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1500,7 +1509,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 1152 (ab Kreuzung zu Stuttgarter Straße, Uhingen) auf B 10 (in Richtung Uhingen/Göppingen)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 1152 (ab Kreuzung zu Stuttgarter Straße, Uhingen) auf B 10 (in Richtung Uhingen/Göppingen)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1532,7 +1541,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 27 (Gärtringen), B 14 in Richtung Herrenberg, Daimlerstraße, K 1047 Zeppelinstraße, Mühlstraße, Nagolder Straße, Hindenburgstraße, Tübinger Straße, B 296 bis AS 28 (Herrenberg) auf A 81</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81, AS 27 (Gärtringen), B 14 in Richtung Herrenberg, Daimlerstraße, K 1047 Zeppelinstraße, Mühlstraße, Nagolder Straße, Hindenburgstraße, Tübinger Straße, B 296 bis AS 28 (Herrenberg) auf A 81</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1544,7 +1553,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Altkrautheim, L 515/Ginsbacher Straße, in 74239 Krautheim, L 1025/L 515/Gommersdorfer Straße, L 515/Marienplatz, L 515, L 515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße, L 514/Friedhofstraße, L 514, Zur Wasserscheide, B 292, A 81 (AS Boxberg, Richtung Würzburg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Altkrautheim, L 515/Ginsbacher Straße, in 74239 Krautheim, L 1025/L 515/Gommersdorfer Straße, L 515/Marienplatz, L 515, L 515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße, L 514/Friedhofstraße, L 514, Zur Wasserscheide, B 292, A 81 (AS Boxberg, Richtung Würzburg)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1560,7 +1569,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 (aus Richtung Augsburg kommend) – bei Ausfahrt 62 Ulm-West auf B 10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im Kreisverkehr auf Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10 alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt Stelzenäcker – links in Eiselauer Weg – Albrecht-Berblinger-Straße 2, 89160 Dornstadt (KV Terminal Ulm)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 (aus Richtung Augsburg kommend) – bei Ausfahrt 62 Ulm-West auf B 10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im Kreisverkehr auf Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10 alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt Stelzenäcker – links in Eiselauer Weg – Albrecht-Berblinger-Straße 2, 89160 Dornstadt (KV Terminal Ulm)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1568,7 +1577,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 bei Ausfahrt 62 Ulm-West auf B 10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im Kreisverkehr auf Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10 alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt Stelzenäcker bis Mergelgrube, in 89081 Ulm</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 bei Ausfahrt 62 Ulm-West auf B 10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im Kreisverkehr auf Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10 alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt Stelzenäcker bis Mergelgrube, in 89081 Ulm</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1576,7 +1585,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 bei Ausfahrt 63 Ulm-Ost auf L 1079 Richtung Ulm, dann rechts auf K9915, rechts in Albstraße bis Albstraße 92, in 89081 Ulm</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 8 bei Ausfahrt 63 Ulm-Ost auf L 1079 Richtung Ulm, dann rechts auf K 9915, rechts in Albstraße bis Albstraße 92, in 89081 Ulm</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1584,7 +1593,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 bei Ausfahrt 54 (Esslingen) auf L 1202, Esslinger Straße, Plieninger Straße, L 1204/L 1209, L 1204, K 1269, Plieninger Straße 56, in 73760 Ostfildern</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 bei Ausfahrt 54 (Esslingen) auf L 1202, Esslinger Straße, Plieninger Straße, L 1204/L 1209, L 1204, K 1269, Plieninger Straße 56, in 73760 Ostfildern</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1592,7 +1601,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 bei Ausfahrt 52a – 52b, Nord-Süd-Straße, Maybachstraße, bis Benzstraße 11, in 70771 Leinfelden – Echterdingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 bei Ausfahrt 52a – 52b, Nord-Süd-Straße, Maybachstraße, bis Benzstraße 11, in 70771 Leinfelden-Echterdingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1616,7 +1625,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lise-Meitner-Straße 10, in 72202 Nagold, rechts in Graf-Zeppelin-Straße, Kreisverkehr 2. Ausfahrt auf K 4346 Richtung Mötzingen, nächster Kreisverkehr 1. Ausfahrt Richtung L 1361, links auf L 1361, geradeaus L 361, rechts auf L 362, Kreisverkehr Eisberg 2. Ausfahrt Richtung Herrenberg, K 1030, Kreisverkehr Emminger Straße, Kreisverkehr K 1047 und K 1081, Gewerbegebiet Herrenberg Zeppelin- und Daimlerstraße, B 14, Weiterfahrt bis Böblingen, Herrenberger Straße bis Auffahrt B 464 in Richtung Sindelfingen, Benzstraße, in 71063 Sindelfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lise-Meitner-Straße 10, in 72202 Nagold, rechts in Graf-Zeppelin-Straße, Kreisverkehr 2. Ausfahrt auf K 4346 Richtung Mötzingen, nächster Kreisverkehr 1. Ausfahrt Richtung L 1361, links auf L 1361, geradeaus L 361, rechts auf L 362, Kreisverkehr Eisberg 2. Ausfahrt Richtung Herrenberg, K 1030, Kreisverkehr Emminger Straße, Kreisverkehr K 1047 und K 1081, Gewerbegebiet Herrenberg Zeppelin- und Daimlerstraße, B 14, Weiterfahrt bis Böblingen, Herrenberger Straße bis Auffahrt B 464 in Richtung Sindelfingen, Benzstraße, in 71063 Sindelfingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1648,7 +1657,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 57a Ettenheim, auf L 103, Kreisverkehr zweite Ausfahrt, weiter auf L 103 bis Kreuzung Wolfsmatten rechts auf Wolfsmatten, links auf Rheinstraße, rechts zur Zufahrt Wolfsmatten 5 in 77955 Ettenheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 57a Ettenheim, auf L 103, Kreisverkehr zweite Ausfahrt, weiter auf L 103 bis Kreuzung Wolfsmatten rechts auf Wolfsmatten, links auf Rheinstraße, rechts zur Zufahrt Wolfsmatten 5 in 77955 Ettenheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1656,7 +1665,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A5 AS 57a Ettenheim, auf L 103 Kreisverkehr erste Ausfahrt in Nikola-Tesla-Straße, rechts in Rudolf-Hell-Straße in 77955 Ettenheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 57a Ettenheim, auf L 103 Kreisverkehr erste Ausfahrt in Nikola-Tesla-Straße, rechts in Rudolf-Hell-Straße in 77955 Ettenheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1672,19 +1681,19 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Mannheim Brühl/Rheinau, auf B 36 bis Ausfahrt Hafen/Rheinau-Süd, auf Schwetzinger Landstraße, rechts in Rheinaustraße, bis Kreuzung Düsseldorfer Straße, links in Düsseldorfer Straße bis Nummer 1-7 in 68219 Mannheim-Rheinau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Mannheim Brühl/Rheinau, auf B 36 bis Ausfahrt Hafen/Rheinau-Süd, auf Schwetzinger Landstraße, rechts in Rheinaustraße, bis Kreuzung Düsseldorfer Straße, links in Düsseldorfer Straße bis Nummer 1 – 7 in 68219 Mannheim-Rheinau</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Düsseldorfer Straße 1-7 in 68219 Mannheim-Rheinau bis Kreuzung Rheinaustraße, rechts in Rheinaustraße, gerade über Kreuzung Schwetzinger Landstraße auf B 36, B 36 bis A 6 AS Mannheim Brühl/Rheinau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Düsseldorfer Straße 1 – 7 in 68219 Mannheim-Rheinau bis Kreuzung Rheinaustraße, rechts in Rheinaustraße, gerade über Kreuzung Schwetzinger Landstraße auf B 36, B 36 bis A 6 AS Mannheim Brühl/Rheinau</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS Karlsruhe Süd, auf B 3, rechts in Schleife um auf B 3 zu bleiben bis Kreuzung L 607, rechts auf L607, weiter auf Rudolf-Plank-Straße, links in Einsteinstraße, links in Zeppelinstraße, bis Zeppelinstraße 21 in 76275 Ettlingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS Karlsruhe Süd, auf B 3, rechts in Schleife um auf B 3 zu bleiben bis Kreuzung L 607, rechts auf L 607, weiter auf Rudolf-Plank-Straße, links in Einsteinstraße, links in Zeppelinstraße, bis Zeppelinstraße 21 in 76275 Ettlingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zeppelinstraße 21 in 76275 Ettlingen, rechts in Einsteinstraße, bis Rudolf-Plank-Straße, rechts in Rudolf-Plank-Straße, bis Anschlusstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zeppelinstraße 21 in 76275 Ettlingen, rechts in Einsteinstraße, bis Rudolf-Plank-Straße, rechts in Rudolf-Plank-Straße, bis Anschlussstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1692,7 +1701,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemenstraße 5 in 76275 Ettlingen, links auf Hertzstraße, bis Kreisverkehr, erste Ausfahrt auf Rudolf-Planck-Straße, bis Anschlusstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensstraße 5 in 76275 Ettlingen, links auf Hertzstraße, bis Kreisverkehr, erste Ausfahrt auf Rudolf-Planck-Straße, bis Anschlussstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1704,7 +1713,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Mannheim-Sandhofen, auf B 44, rechts auf Burstädter Straße, weiter über Diffenstraße, rechts ab in Otto-Hahn-Straße, links in Werner-Heisenberg-Straße in 68169 Mannheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Mannheim-Sandhofen, auf B 44, rechts auf Burstädter Straße, weiter über Diffenstraße, rechts ab in Otto-Hahn-Straße, links in Werner-Heisenberg-Straße in 68169 Mannheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1712,7 +1721,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen über B 463 auf L 410, rechts in Robert-Bosch-Straße in 72186 Empfingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen über B 463 auf L 410, rechts in Robert-Bosch-Straße in 72186 Empfingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1728,11 +1737,11 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Heilbronn/Neckarsulm, auf B 27/Neckarsulmer Straße Richtung Süden, bis Kreuzung Karl-Wüst-Straße, rechts in Karl-Wüst-Straße, gerade über Kreuzung Austraße, links in Salzstraße, bis Salzstraße Nr. 174 in 74076 Heilbronn</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 6 AS Heilbronn/Neckarsulm, auf B 27/Neckarsulmer Straße Richtung Süden, bis Kreuzung Karl-Wüst-Straße, rechts in Karls-Würst-Straße, gerade über Kreuzung Austraße, links in Salzstraße, bis Salzstraße Nr. 174 in 74076 Heilbronn</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salzstraße 174 in 74076 Heilbronn, bis Kreuzung Karl-Wüst-Straße, rechts in Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung B 27/Neckarsulmer Straße, auf B 27/Neckarsulmer Straße bis A 6 AS Heilbronn/Neckarsulm</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salzstraße 174 in 74076 Heilbronn, bis Kreuzung Karls-Wüst-Straße, rechts in Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung B 27/Neckarsulmer Straße, auf B 27/Neckarsulmer Straße bis A 6 AS Heilbronn/Neckarsulm</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1740,7 +1749,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Buchäckerring 6 in 74806 Bad Rappenau, links auf Buchäckerring bleiben, bis Kreuzung L1107, rechts auf L 1107 bis A 6 AS Bad Rappenau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Buchäckerring 6 in 74806 Bad Rappenau, links auf Buchäckerring bleiben, bis Kreuzung L 1107, rechts auf L 1107 bis A 6 AS Bad Rappenau</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1756,7 +1765,7 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße 5 in 74076 Heilbronn, weiter in Albertstraße, rechts auf Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung B27/Neckarsulmer Straße, auf B27/Neckarsulmer Straße bis A6 AS Heilbronn/Neckarsulm</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße 5 in 74076 Heilbronn, weiter in Albertstraße, rechts auf Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung B 27/Neckarsulmer Straße, auf B 27/Neckarsulmer Straße bis A 6 AS Heilbronn/Neckarsulm</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1768,11 +1777,11 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Neuenstadt am Kocher, auf L1088, bis Kreuzung Wilhelm-Maybach-Straße, rechts in Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Neuenstadt am Kocher, auf L 1088, bis Kreuzung Wilhelm-Maybach-Straße, rechts in Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher, bis Kreuzung L1088, links auf L1088, bis A 81 AS Neuenstadt am Kocher</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher, bis Kreuzung L 1088, links auf L 1088, bis A 81 AS Wilhelm-Maybach-Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1800,8 +1809,8 @@ jeweils nur in der angegebenen Fahrtrichtung</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Bruchsal (A5, Ausfahrt 42), B 35 (Richtung Bruchsal), bis Kreuzung B 35, B 35a, L 556 weiter auf B 35, bis Kreuzung Christian-Pähr-Straße, bis Kreisverkehr Industriestraße/John-Deere-Straße, bis John-Deere-Straße Tor 1<br />
-Im Falle einer Sperrung auf der Christian-Pährstraße darf weiter über die B 35, L 558 in die John-Deerstraße gefahren werden. Kreisverkehre im Streckenabschnitt dürfen nicht direkt zum Rechts abbiegen genutzt werden, sondern sind einmal zu umrunden.</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Bruchsal (A 5, Ausfahrt 42), B 35 (Richtung Bruchsal), bis Kreuzung B 35, B 35a, L 556 weiter auf B 35, bis Kreuzung Christian-Pähr-Straße, bis Kreisverkehr Industriestraße/John-Deere-Straße, bis John-Deere-Straße Tor 1<br />
+Im Falle einer Sperrung auf der Christian-Pähr-Straße darf weiter über die B 35, L 558 in die John-Deere-Straße gefahren werden. Kreisverkehre im Streckenabschnitt dürfen nicht direkt zum rechts abbiegen genutzt werden, sondern sind einmal zu umrunden.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1822,11 +1831,11 @@ Im Falle einer Sperrung der Christian-Pähr-Straße darf weiter über die B 35, 
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werksgelände Robert Bosch, Auf der Breit, K 9659, B10, Auffahrt auf A 5 AS Karlsruhe-Nord</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werksgelände Robert Bosch, Auf der Breit, K 9659, B 10, Auffahrt auf A 5 AS Karlsruhe-Nord</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kiefernstraße 11 in 76532 Baden-Baden OT Sandweier bis B 3, auf B 3 bis A5 AS 50(Rastatt-Süd) Richtung Karlsruhe</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kiefernstraße 11 in 76532 Baden-Baden OT Sandweier bis B 3, auf B 3 bis Autobahn-Auffahrt 50 (Rastatt-Süd) Richtung Karlsruhe</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1834,91 +1843,91 @@ Im Falle einer Sperrung der Christian-Pähr-Straße darf weiter über die B 35, 
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A81 AS 15 (Ludwigsburg-Nord) auf B27 Richtung Bietigheim-Bissingen, links auf Etzelstraße (K1671), rechts auf Laiernstraße bis Laiernstraße 20-24, 74321 Bietigheim-Bissingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 15 (Ludwigsburg-Nord) auf B 27 Richtung Bietigheim-Bissingen, links auf Etzelstraße (K 1671), rechts auf Laiernstraße bis Laiernstraße 20 – 24, 74321 Bietigheim-Bissingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Laiernstraße 20-24, 74321 Bietigheim-Bissingen links auf Etzelstraße, rechts auf B27 bis AS 15 A81</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Laiernstraße 20 – 24, 74321 Bietigheim-Bissingen links auf Etzelstraße, rechts auf B 27 bis AS 15 A 81</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A5 AS 49 (Rastatt-Nord) auf B 462, Untere Wiesen (K3716), links auf Edekastraße, 76437 Rastatt</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 49 (Rastatt-Nord) auf B 462, Untere Wiesen (K 3716), links auf Edekastraße, 76437 Rastatt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Edekastraße, 76437 Rastatt rechts auf Untere Wiesen (K3716), auf B462 bis A5 AS 49 (Rastatt-Nord)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Edekastraße, 76437 Rastatt rechts auf Untere Wiesen (K 3716), auf B 462 bis A 5 AS 49 (Rastatt-Nord)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf Bahnhofstraße (K2113), links in Im Holderbusch, links in Industriestraße (Werksgelände Edeka), 74189 Weinsberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf Bahnhofstraße (K 2113), links in Im Holderbusch, links in Industriestraße (Werksgelände Edeka), 74189 Weinsberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße (Werksgelände Edeka), 74189 Weinsberg, rechts auf Im Holderbusch, rechts auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS 10 (Weinsberg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße (Werksgelände Edeka), 74189 Weinsberg, rechts auf Im Holderbusch, rechts auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81 AS 10 (Weinsberg)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf Bahnhofstraße (K2113), links in Im Holderbusch, links in Sulmstraße bis Werksgelände Edeka, 74189 Weinsberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf Bahnhofstraße (K 2113), links in Im Holderbusch, links in Sulmstraße bis Werksgelände Edeka, 74189 Weinsberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sulmstraße (Werksgelände Edeka), 74189 Weinsberg, rechts in Im Holderbusch, rechts auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS 10 (Weinsberg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sulmstraße (Werksgelände Edeka), 74189 Weinsberg, rechts in Im Holderbusch, rechts auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81 AS 10 (Weinsberg)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf Bahnhofstraße (K2113), links in Edekastraße, links in Schillerstraße, rechts in Im Holderbusch, links in Sulmstraße bis Werksgelände Edeka, 74189 Weinsberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf Bahnhofstraße (K 2113), links in Edekastraße, links in Schillerstraße, rechts in Im Holderbusch, links in Sulmstraße bis Werksgelände Edeka, 74189 Weinsberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sulmstraße Werksgelände Edeka, 74189 Weinsberg, rechts in Im Holderbusch, links in Schillerstraße, rechts in Edekastraße, rechts auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS 10 (Weinsberg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sulmstraße Werksgelände Edeka, 74189 Weinsberg, rechts in Im Holderbusch, links in Schillerstraße, rechts in Edekastraße, rechts auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81 AS 10 (Weinsberg)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A61 AS 64 (Hockenheim) auf L722 Richtung Speyer, weiter auf B39 bis LG Baden-Württemberg/Rheinland-Pfalz</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 61 AS 64 (Hockenheim) auf L 722 Richtung Speyer, weiter auf B 39 bis LG Baden-Württemberg/Rheinland-Pfalz</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Rheinland-Pfalz auf B39, weiter auf L722 bis A61 AS 64 (Hockenheim)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Rheinland-Pfalz auf B 39, weiter auf L 722 bis A 61 AS 64 (Hockenheim)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A96 AK 9 (Leutkirch West) auf B465 Richtung Leutkirch, links auf Auf der Heid bis Auf der Heid 8, 88299 Leutkirch</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 AK 9 (Leutkirch West) auf B 465 Richtung Leutkirch, links auf Auf der Heid bis Auf der Heid 8, 88299 Leutkirch</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Auf der Heid 8, 88299 Leutkirch, rechts auf B465 bis A96 AK 9 (Leutkirch West)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Auf der Heid 8, 88299 Leutkirch, rechts auf B 465 bis A 96 AK 9 (Leutkirch West)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 AS Ulm Nord im KVP Süd in Eiselauer Weg bis KVP Nord, Ausfahrt in Himmelweiler, rechts in Otto-Lilienthal-Straße bis Otto-Lilienthal-Straße 11, 89160 Dornstadt</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AS Ulm Nord im KVP Süd in Eiselauer Weg bis KVP Nord, Ausfahrt in Himmelweiler, rechts in Otto-Lilienthal-Straße bis Otto-Lilienthal-Straße 11, 89160 Dornstadt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Lilienthal-Straße 11, 89160 Dornstadt links in Himmelweiler bis KVP Nord in Eiselauer Weg bis KVP Süd auf A8 AS Ulm Nord</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Lilienthal-Straße 11, 89160 Dornstadt links in Himmelweiler bis KVP Nord in Eiselauer Weg bis KVP Süd auf A 8 AS Ulm Nord</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A5 AS 49 (Rastatt-Nord) auf B462 Richtung Kuppenheim, rechts auf L67, rechts auf Mercedesstraße bis Mercedesstraße 1, 76456 Kuppenheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 49 (Rastatt-Nord) auf B 462 Richtung Kuppenheim, rechts auf L 67, rechts auf Mercedesstraße bis Mercedesstraße 1, 76456 Kuppenheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Mercedesstraße 1, 76456 Kuppenheim links auf L67 weiter auf B462 Richtung Rastatt bis A5 AS 49 (Rastatt-Nord)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Mercedesstraße 1, 76456 Kuppenheim links auf L 67 weiter auf B 462 Richtung Rastatt bis A 5 AS 49 (Rastatt-Nord)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A81 AS Stuttgart-Zuffenhausen auf B10, bis Abfahrt Schwieberdinger Straße, Schwieberdinger Straße bis Kreuzung Nordseestraße, rechts in Nordseestraße, bis Kreuzung Otto-Dürr-Straße, links in Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS Stuttgart-Zuffenhausen auf B 10, bis Abfahrt Schwieberdinger Straße, Schwieberdinger Straße bis Kreuzung Nordseestraße, rechts in Nordseestraße, bis Kreuzung Otto-Dürr-Straße, links in Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen, rechts in Nordseestraße, bis Kreuzung Schwieberdinger Straße, links in Schwieberdinger Straße, gerade über Kreuzung Korntaler Straße, weiter auf B10, bis A81 AS Stuttgart-Zuffenhausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen, rechts in Nordseestraße, bis Kreuzung Schwieberdinger Straße, links in Schwieberdinger Straße, gerade über Kreuzung Korntaler Straße, weiter auf B 10, bis A 81 AS Stuttgart-Zuffenhausen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A5 AS 48 (Karlsruhe-Süd) auf L605, weiter auf Südtangente K9657, weiter auf B10 bis LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 48 (Karlsruhe-Süd) auf L 605, weiter auf Südtangente K 9657, weiter auf B 10 bis LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke) auf B10, weiter auf Südtangente K9657, weiter auf L605 bis A5 AS 48 (Karlsruhe-Süd)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke) auf B 10, weiter auf Südtangente K 9657, weiter auf L 605 bis A 5 AS 48 (Karlsruhe-Süd)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1926,23 +1935,23 @@ Im Falle einer Sperrung der Christian-Pähr-Straße darf weiter über die B 35, 
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Chemnitzer Straße 11 in 68309 Mannheim rechts in Magdeburger Straße, weiter auf Magdeburger Straße bis B38, auf B38 bis LG Hessen/Baden-Württemberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Chemnitzer Straße 11 in 68309 Mannheim rechts in Magdeburger Straße, weiter auf Magdeburger Straße bis B 38, auf B 38 bis LG Hessen/Baden-Württemberg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr, weiter auf Bietigheimer Straße, rechts in Robert-Bosch-Straße, links in Carl-Benz-Straße, links in Ferdinand-Porsche-Straße, bis Ferdinand-Porsche-Straße 6, 71711 Murr</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr, weiter auf Bietigheimer Straße, rechts in Robert-Bosch-Straße, links in Carl-Benz-Straße, links in Ferdinand-Porsche-Straße, bis Ferdinand-Porsche-Straße 6, 71711 Murr</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Ferdinand-Porsche-Straße 6 in 71711 Murr, rechts in Carl-Benz-Straße, rechts in Robert-Bosch-Straße, links in Bietigheimer Straße, weiter auf Marbacher Straße, bis A81 AS 14 (Pleidelsheim)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Ferdinand-Porsche-Straße 6 in 71711 Murr, rechts in Carl-Benz-Straße, rechts in Robert-Bosch-Straße, links in Bietigheimer Straße, weiter auf Marbacher Straße, bis A 81 AS 14 (Pleidelsheim)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A81 AS 24 (Böblingen-Hulb) auf B464 Richtung Renningen, rechts auf Böblinger Straße, rechts in Dornierstraße, links in Junkersstraße bis Junkersstraße 1 in 71034 Böblingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 24 (Böblingen-Hulb) auf B 464 Richtung Renningen, rechts auf Böblinger Straße, rechts in Dornierstraße, links in Junkersstraße bis Junkersstraße 1 in 71034 Böblingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Junkersstraße 1 in 71034 Böblingen, rechts in Dornierstraße, links in Böblinger Straße, auf B464 Richtung Holzgerlingen, bis A81 AS 24 (Böblingen-Hulb)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Junkersstraße 1 in 71034 Böblingen, rechts in Dornierstraße, links in Böblinger Straße, auf B 464 Richtung Holzgerlingen, bis A 81 AS 24 (Böblingen-Hulb)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -1950,93 +1959,197 @@ Im Falle einer Sperrung der Christian-Pähr-Straße darf weiter über die B 35, 
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sirnauer Brücke 1, 73730 Esslingen am Neckar, Richtung Sirnauer Brücke, auf B10</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sirnauer Brücke 1, 73730 Esslingen am Neckar, Richtung Sirnauer Brücke, auf B 10</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 AS 52a (Stuttgart-Möhringen) auf B27 Richtung Tübingen, in Tübingen auf B28 (Reutlinger Straße) Richtung Reutlingen, von B28 abfahren Höhe Jettenburg, bis Kreisverkehr, zweite Ausfahrt in Markwiesenstraße, bis Markwiesenstraße 42, 72760 Reutlingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AS 52a (Stuttgart-Möhringen) auf B27 Richtung Tübingen, in Tübingen auf B 28 (Reutlinger Straße) Richtung Reutlingen, von B28 abfahren Höhe Jettenburg, bis Kreisverkehr, zweite Ausfahrt in Markwiesenstraße, bis Markwiesenstraße 42, 72760 Reutlingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Markwiesenstraße 42, 72760 Reutlingen, Markwiesenstraße bis Kreisverkehr, erste Ausfahrt auf B28, Richtung Tübingen, in Tübingen auf B27 Richtung Möhringen, auf A8 AS 52a (Stuttgart-Möhringen)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Markwiesenstraße 42, 72760 Reutlingen, Markwiesenstraße bis Kreisverkehr, erste Ausfahrt auf B 28, Richtung Tübingen, in Tübingen auf B 27 Richtung Möhringen, auf A 8 AS 52a (Stuttgart-Möhringen)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A81 AS 15 (Ludwigsburg-Nord) auf B27 Richtung Ludwigsburg, weiter B 27 durch Ludwigsburg, links in Friedrichstraße (L1140) in Richtung in Richtung Remseck am Neckar, weiter auf Ludwigsburger Straße (L1140), weiter auf L 1100 Richtung Neckarrems, weiter auf L1140, rechts in Fellbacher Straße, rechts in Brückenstraße, links in Erlenrainweg, rechts in Bernhardslaicher Weg, links in Öffinger Straße, bis Öffinger Straße 11, 71686 Remseck am Neckar</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 15 (Ludwigsburg-Nord) auf B 27 Richtung Ludwigsburg, weiter B 27 durch Ludwigsburg, links in Friedrichstraße (L 1140) in Richtung in Richtung Remseck am Neckar, weiter auf Ludwigsburger Straße (L 1140), weiter auf L 1100 Richtung Neckarrems, weiter auf L 1140, rechts in Fellbacher Straße, rechts in Brückenstraße, links in Erlenrainweg, rechts in Bernhardslaicher Weg, links in Öffinger Straße, bis Öffinger Straße 11, 71686 Remseck am Neckar</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Öffinger Straße 11, 71686 Remseck am Neckar, rechts in Bernhardslaicher Weg, links in Erlenrainweg, rechts in Brückenstraße, links in Fellbacher Straße, links auf L 1140, weiter auf L1100, weiter auf Ludwigsburger Straße (L1140), weiter Friedrichstraße (L1140), rechts auf B 27 bis A81 AS 15 (Ludwigsburg-Nord)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Öffinger Straße 11, 71686 Remseck am Neckar, rechts in Bernhardslaicher Weg, links in Erlenrainweg, rechts in Brückenstraße, links in Fellbacher Straße, links auf L 1140, weiter auf L 1100, weiter auf Ludwigsburger Straße (L 1140), weiter Friedrichstraße (L 1140), rechts auf B 27 bis A 81 AS 15 (Ludwigsburg-Nord)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS 32 (Sulz am Neckar) auf L409 Richtung Sulz am Neckar, im Kreisverkehr dritte Ausfahrt auf K5505 Richtung Wittershausen, rechts in Meboldstraße, rechts in Gottlieb-Daimler-Straße, links in Johannes-Keppler-Straße, links in Hartensteinstraße, 72172 Sulz am Neckar</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS 32 (Sulz am Neckar) auf L 409 Richtung Sulz am Neckar, im Kreisverkehr dritte Ausfahrt auf K 5505 Richtung Wittershausen, rechts in Meboldstraße, rechts in Gottlieb-Daimler-Straße, links in Johannes-Keppler-Straße, links in Hartensteinstraße, 72172 Sulz am Neckar</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Hartensteinstraße, 72172 Sulz am Neckar, rechts in Johannes-Keppler-Straße, rechts in Gottlieb-Daimler-Straße, links in Meboldstraße, links auf K5505 Richtung Holzhausen, im Kreisverkehr erste Ausfahrt auf L409 bis zur A81 AS 32 (Sulz am Neckar)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Hartensteinstraße, 72172 Sulz am Neckar, rechts in Johannes-Keppler-Straße, rechts in Gottlieb-Daimler-Straße, links in Meboldstraße, links auf K 5505 Richtung Holzhausen, im Kreisverkehr erste Ausfahrt auf L 409 bis zur A 81 AS 32 (Sulz am Neckar)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS 5 (Boxberg), B 292, links auf Zur Wasserscheide, L514, L514/Friedhofstraße, Windischbucher Straße, Assamstadter Straße, L515/Krautheimer Straße, L515, L 515/Marienplatz, L1025/L515/Gommersdorfer Straße, links in L515/Ginsbacher Straße, links in Uferweg, bis Uferweg 12, 74238 Krautheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS 5 (Boxberg), B 292, links auf Zur Wasserscheide, L 514, L 514/Friedhofstraße, Windischbucher Straße, Assamstadter Straße, L 515/Krautheimer Straße, L 515, L 515/Marienplatz, L 1025/L 515/Gommersdorfer Straße, links in L 515/Ginsbacher Straße, links in Uferweg, bis Uferweg 12, 74238 Krautheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Uferweg 12, 74238 Krautheim, rechts in L515/Ginsbacher Straße, rechts in L1025/Gommersdorfer Straße, links in L515/Bergstraße, L 515, L515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße, L514/Friedhofstraße, L514, Zur Wasserscheide, B292, A81 AS 5 (Boxberg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Uferweg 12, 74238 Krautheim, rechts in L 515/Ginsbacher Straße, rechts in L 1025/Gommersdorfer Straße, links in L515/Bergstraße, L 515, L515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße, L 514/Friedhofstraße, L 514, Zur Wasserscheide, B 292, A 81 AS 5 (Boxberg)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A5 AS 55 (Kreuz Offenburg), L98 in Richtung Goldscheuer bis Kreisverkehr, erste Ausfahrt L75 (Römerstraße), im Kreisverkehr dritte Ausfahrt in Industriestraße, links in Gustav Roos Straße bis Gustav Roos Straße 6 in 77694 Kehl</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 55 (Kreuz Offenburg), L 98 in Richtung Goldscheuer bis Kreisverkehr, erste Ausfahrt L75 (Römerstraße), im Kreisverkehr dritte Ausfahrt in Industriestraße, links in Gustav Roos Straße bis Gustav-Roos-Straße 6 in 77694 Kehl</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gustav Roos Straße 6 in 77694 Kehl, rechts in Industriestraße, im Kreisverkehr erste Ausfahrt in Römerstraße, im Kreisverkehr dritte Ausfahrt L98, bis A5 AS 55 (Kreuz Offenburg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gustav-Roos-Straße 6 in 77694 Kehl, rechts in Industriestraße, im Kreisverkehr erste Ausfahrt in Römerstraße, im Kreisverkehr dritte Ausfahrt L 98, bis A 5 AS 55 (Kreuz Offenburg)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS Empfingen, auf der B463 in die Lange Straße zu Edeka Südwest, 72336 Balingen (Rückweg wie Hinweg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen, auf der B 463 in die Lange Straße zu Edeka Südwest, 72336 Balingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen, Schrötenen, Lange Straße zu Edeka Südwest, 72336 Balingen (Rückweg wie Hinweg) Nur als Umleitungsstrecke</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen, auf der B 463 in die Lange Straße, Wasserwiesen, Schrötenen, Lange Straße zu Edeka Südwest, 72336 Balingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen zu Edeka Südwest, 72336 Balingen (Rückweg wie Hinweg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen zu Edeka Südwest, 72336 Balingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A81 AS Empfingen, auf der B463 Wilhelm-Kraut-Straße, Schrötenen, Lange Straße, 72336 Balingen (Rückweg wie Hinweg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS Empfingen, auf der B463 Wilhelm-Kraut-Straße, Schrötenen, Lange Straße, 72336 Balingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 49 Rastatt-Nord, auf B 462 Richtung Bischweier, links auf Rauentaler Straße (K 3714), rechts in Uchtweide 1, 76476 Bischweier (Rückweg wie Hinweg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 5 AS 49 Rastatt-Nord, auf B 462 Richtung Bischweier, links auf Rauentaler Straße (K 3714), rechts in neue Erschließungsstraße ICC West, 76476 Bischweier</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A5 AS 49 (Rastatt Nord) auf B 462 Richtung Gaggenau, links auf K 3737, rechts in Draisstraße, bis Draisstraße 2, 76571 Gaggenau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 49 (Rastatt Nord) auf B 462 Richtung Gaggenau, links auf K 3737, rechts in Draisstraße, bis Draisstraße 2, 76571 Gaggenau</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Draisstraße 2, 76571 Gaggenau auf Draisstraße, links in K 3737, rechts auf B462 bis A5 AS 49 (Rastatt Nord)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Draisstraße 2, 76571 Gaggenau auf Draisstraße, links in K 3737, rechts auf B 462 bis A 5 AS 49 (Rastatt Nord)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A5 AS 49 (Rastatt Nord) auf B462 Richtung Gaggenau, rechts auf L 613 (Berliner Straße), über Berliner Brücke, rechts in Hauptstraße (Mercedes-Benz Werk)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 49 (Rastatt Nord) auf B462 Richtung Gaggenau, rechts auf L 613 (Berliner Straße), über Berliner Brücke, rechts in Hauptstraße (Mercedes-Benz Werk)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Hauptstraße (Mercedes-Benz Werk) auf Hauptstraße, links auf L 613 über Berliner Brücke, rechts auf B 462 bis A 5 AS 49 (Rastatt Nord)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AK Stuttgart-Möhringen auf B 27 in Richtung Schömberg, links auf L 435 Richtung Deilingen, rechts auf Hauptstraße Richtung Wehingen, im Kreisverkehr erste Ausfahrt, links in Siemensstraße bis Siemensstraße 15 in 78564 Wehingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Siemensstraße 15 in 78564 Wehingen in Richtung Norden, rechts auf Siemensstraße bis Kreisverkehr, im Kreisverkehr dritte Ausfahrt in Deilinger Straße/Wehinger Straße Richtung Deilingen, weiter auf Hauptstraße, links auf Lange Straße (L 435) Richtung Schömberg, rechts auf B 27 bis A 8 AK Stuttgart-Möhringen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AS 34 (Rottweil) auf B 462 Richtung Rottweil, rechts auf B 27 Richtung Schömberg, rechts auf L 435 Richtung Deilingen, rechts auf Hauptstraße Richtung Wehingen, im Kreisverkehr erste Ausfahrt, links in Siemensstraße bis Siemensstraße 15 in 78564 Wehingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Siemensstraße 15 in 78564 Wehingen in Richtung Norden, rechts auf Siemensstraße bis Kreisverkehr, im Kreisverkehr dritte Ausfahrt in Deilinger Straße/Wehinger Straße Richtung Deilingen, weiter auf Hauptstraße, links auf Lange Straße (L 435) Richtung Schömberg, links auf B 27 Richtung Rottweil, rechts auf B 462 bis A 81 AS 34 Rottweil</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AK 17 (S-Zuffenhausen) auf B 10 Richtung Vaihingen an der Enz, rechts abbiegen auf L 1125, im Kreisverkehr zweite Ausfahrt auf Neue Bahnhofstraße, links abbiegen auf K 1698 Richtung Illingen, links in Kleinglattbacher Straße (K 1697), rechts in Wilhelmstrasse bis Wilhelmstraße 115 in 75428 Illingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Wilhelmstraße 115 in 75428 Illingen links in Wilhelmstraße, links in Kleinglattbacherstraße, rechts auf K 1698, rechts auf Neue Bahnhofstraße im Kreisverkehr erste Ausfahrt auf L 1125, links auf B 10 Richtung Enzweihingen, auf B 10 bis A 81 AK 17 (S-Zuffenhausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 AS 36 (Mannheim/Schwetzingen) auf B 36 Richtung Rheinau, rechts auf Schwetzinger Landstraße, rechts in Rhenaniastraße, links in Düsseldorfer Straße bis Düsseldorfer Straße 29 in 68219 Mannheim</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Düsseldorfer Straße 29 in 68219 Mannheim, rechts in Rhenaniastraße, weiter auf B 36 bis A 6 AS 36 (Mannheim/Schwetzingen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Landesgrenze Bayern auf L 264 Richtung Dettingen an der Iller bis Kellmünzer Straße 61 in 88451 Dettingen an der Iller</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kellmünzer Straße 61 in 88451 Dettingen an der Iller auf Kellmünzer Straße (L 264) Richtung Kleinkellmünz bis Landesgrenze Bayern</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AK 35 (Villingen-Schwenningen) auf B 27 Richtung Schwenningen, auf B 523, im Kreisverkehr dritte Ausfahrt in Auf Herdenen bis Auf Herdenen 33 in 78052 Villingen-Schwenningen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Auf Herdenen 33 in 78052 Villingen-Schwenningen links in Auf Herdenen, im Kreisverkehr erste Ausfahrt auf B 523, auf B 27 bis A 81 AK 35 (Villingen-Schwenningen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AK 52b (Kreuz Stuttgart-Degerloch) auf B 27 Richtung Echterdingen, weiter auf B 312 Richtung Metzingen, weiter auf B 28 Richtung Reutlingen, Abfahrt auf B 312 Richtung Pfullingen, Scheibengipfeltunnel, rechts in Reutlinger Straße (B 464), rechts in Am Südbahnhof, links in Wafiosstraße, links in August-Lämmle-Straße bis August-Lämmle-Straße 16 in 72766 Reutlingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von August-Lämmle-Straße 16 in 72766 Reutlingen rechts in Wafiosstraße, rechts in Am Südbahnhof, links in Reutlinger Straße (B 464), Scheibengipfeltunnel, weiter auf B 312, weiter auf B 28 Richtung Metzingen, weiter auf B 312 Richtung Aichtal, weiter auf B 27 bis A 8 AK Stuttgart</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 AS 17 (Stuttgart-Zuffenhausen) auf B 10 Richtung Zuffenhausen, links auf Korntaler Straße bis Korntaler Straße 197 in 70439 Stuttgart</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Korntaler Straße 197 in 70439 Stuttgart rechts in Korntaler Straße, links auf B 10 bis A 81 AS 17 (Stuttgart-Zuffenhausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 AK Stuttgart auf B 27 Richtung Filderstadt bis Ausfahrt Filderstadt-Ost, auf K 1225 Richtung Aichtal, im Kreisverkehr erste Ausfahrt in Hugo-Boss-Strasse bis Hugo-Boss-Strasse 1 – 7 in 70794 Filderstadt</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Hugo-Boss-Strasse 1 – 7 in 70794 Filderstadt bis Kreisverkehr dritte Ausfahrt auf K 1225, rechts auf B 312, links auf B 27 Richtung Echterdingen bis A 8 AK Stuttgart</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AS 54 (Appenweier) auf B 28 Richtung Kehl, rechts auf L 75 Richtung Kehl, weiter auf Hafenstraße im Kreisverkehr erste Ausfahrt in Carl-Benz-Straße, weiter in Oststraße bis Oststraße 6 in 77694 Kehl</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Oststraße 6 in 77694 Kehl rechts auf Oststraße, weiter in Carl-Benz-Straße, im Kreisverkehr dritte Ausfahrt in Hafenstraße, weiter auf L 75, rechts auf B 28 bis A 5 AS 54 (Appenweier)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 5 AK 62 (Freiburg-Mitte) auf B 31a Richtung Freiburg im Breisgau, abfahren auf Paduaallee, weiter auf Granadaallee, links in Markwaldstraße, im Kreisverkehr dritte Ausfahrt in Bebelstraße, rechts in Blankreutestraße bis Blankreutestraße 6 in 79108 Freiburg im Breisgau</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Blankreutestraße 6 in 79108 Freiburg im Breisgau rechts auf Blankreutestraße, links in Bebelstraße, im Kreisverkehr erste Ausfahrt in Markwaldstraße, rechts auf Granadaallee, weiter auf Paduaallee, rechts auf B 31a bis A 5 AK 62 (Freiburg-Mitte)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr, weiter auf Bietigheimer Straße, rechts auf L 1100, rechts auf Benninger Straße, weiter auf Ludwigsburger Straße, im Kreisverkehr zweite Ausfahrt in Krautlose, weiter auf L 1138, weiter auf Beihinger Straße, weiter auf Benninger Straße, rechts in Murrer Straße, links in Marbacher Straße bis Marbacher Straße 48 in 71691 Freiberg am Neckar</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Marbacher Straße 48 in 71691 Freiberg am Neckar, rechts auf Marbacher Straße, rechts in Murrer Straße, links auf Benninger Straße, weiter auf Beihinger Straße, weiter auf L 1138, weiter auf Krautlose, im Kreisverkehr zweite Ausfahrt in Ludwigsburger Straße, weiter auf Benninger Straße, links auf L 1100, links auf Bietigheimer Straße, weiter auf Marbacher Straße bis A 81 AS 14 (Pleidelsheim)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hymerring 6 in 97877 Wertheim auf Hymerring, links auf Almosenberg, rechts auf L 2310 in Richtung Bettingen bis zur AS 66 Wertheim/Lengfurt A3</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td data-valign="top" data-charoff="50">von Hauptstraße (Mercedes-Benz Werk) auf Hauptstraße, links auf L 613 über Berliner Brücke, rechts auf B 462 bis A 5 AS 49 (Rastatt Nord)</td>
+<td data-valign="top" data-charoff="50">A 3 AS 66 Wertheim/Lengfurt, rechts auf L2310, links auf Almosenberg, rechts auf Hymerring bis Hymerring 6 in 97877 Wertheim</td>
 </tr>
 </tbody>
 </table>
 
 Nachgeordnetes Streckennetz Bayern:
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -2052,7 +2165,7 @@ jeweils in beide Fahrtrichtungen, sofern nicht anders angegeben</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Hof/Töpen) über B 2 und Thomas-Dachser-Straße bis Thomas-Dachser-Straße 1, 95030 Hof</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Hof/Töpen) über B 2 und Thomas-Dachser-Straße bis Thomas-Dachser-Straße 1, 95030 Hof</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
@@ -2065,17 +2178,17 @@ WUG 18</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
-A<span id="FnR.F832460_11"></span><a href="#F832460_11" class="FnR">11</a></sup> 5</td>
+A<span id="FnR.F837982_10"></span><a href="#F837982_10" class="FnR">10</a></sup> 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Gersthofen-Nord) über Kreisstraße A 5, Messerschmittstraße und Einsteinring bis Einsteinring 8, 86368 Gersthofen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Gersthofen-Nord) über Messerschmittstraße, Gutenbergstraße und rechts Thyssenstraße bis Thyssenstraße 43, 86368 Gersthofen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Gersthofen-Nord) über Messerschmittstraße, Gutenbergstraße und rechts Thyssenstraße bis Thyssenstraße 43, 86368 Gersthofen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
 St 2036</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Gersthofen) über St 2036, Bahnhofstraße, Dieselstraße und Finkenweg bis Finkenweg 11, 86368 Gersthofen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Gersthofen) über St 2036, Bahnhofstraße, Dieselstraße und Finkenweg bis Finkenweg 11, 86368 Gersthofen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
@@ -2084,14 +2197,14 @@ St 2069</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
-HO<span id="FnR.F832460_12"></span><a href="#F832460_12" class="FnR">12</a></sup> 1</td>
+HO<span id="FnR.F837982_11"></span><a href="#F837982_11" class="FnR">11</a></sup> 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Hof/Töpen) über B 2, HO 1 und Tiefendorfer Straße bis Tiefendorfer Straße 5, 95183 Töpen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
 St 2380<br />
-AIC<span id="FnR.F832460_13"></span><a href="#F832460_13" class="FnR">13</a></sup> 25</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Königsbrunn-Süd) über Bobinger Straße, Lechstraße, St 2380, B 2, Chippenham-Ring, AIC 25 bis A 8 (AS Friedberg)</td>
+AIC<span id="FnR.F837982_12"></span><a href="#F837982_12" class="FnR">12</a></sup> 25</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Königsbrunn-Süd) über Bobinger Straße, Lechstraße, St 2380, B 2, Chippenham-Ring, AIC 25 bis A 8 (AS Friedberg)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2</td>
@@ -2104,7 +2217,7 @@ AIC<span id="FnR.F832460_13"></span><a href="#F832460_13" class="FnR">13</a></su
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8<br />
 B 299</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Feucht) über B 8, B 299, Münchener Ring und Alois-Senefelder-Straße bis Alois-Senefelder-Straße 5, 92318 Neumarkt i.d. OPf.</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Feucht) über B 8, B 299, Münchener Ring und Alois-Senefelder-Straße bis Alois-Senefelder-Straße 5, 92318 Neumarkt i.d.OPf.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B8<br />
@@ -2117,7 +2230,7 @@ St 2315</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8<br />
-WÜ<span id="FnR.F832460_14"></span><a href="#F832460_14" class="FnR">14</a></sup> 28</td>
+WÜ<span id="FnR.F837982_13"></span><a href="#F837982_13" class="FnR">13</a></sup> 28</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Rottendorf) über B 8, WÜ 28, Kitzinger Straße, WÜ 28 und Alte Landstraße bis Alte Landstraße 2, 97218 Gerbrunn</td>
 </tr>
 <tr class="odd">
@@ -2130,132 +2243,140 @@ WÜ<span id="FnR.F832460_14"></span><a href="#F832460_14" class="FnR">14</a></su
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8<br />
-R<span id="FnR.F832460_15"></span><a href="#F832460_15" class="FnR">15</a></sup> 5</td>
+R<span id="FnR.F837982_14"></span><a href="#F837982_14" class="FnR">14</a></sup> 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Rosenhof) über B 8 und Kreisstraße R 5 und Schlossstraße und Rosenhofer Straße bis Rosenhofer Straße 9, 93073 Neutraubling</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Rosenhof) über Ostumgehung Neutraubling, Rosenhofer Straße und Oberheisinger Straße bis Oberheisinger Straße 7, 93073 Neutraubling</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Rosenhof) über Ostumgehung Neutraubling, Rosenhofer Straße und Oberheisinger Straße bis Oberheisinger Straße 7, 93073 Neutraubling</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Rosenhof) über B 8, St 2660, St 2145, Walhallastraße bis Herbert-Quandt-Allee, 93055 Regensburg</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Plattling-West) über B 8, Nicolausstraße, Robert-Bosch-Straße bis Robert-Bosch-Straße 5, 94447 Plattling</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Plattling-West) über B 8, Nicolausstraße, Gottlieb-Daimler-Straße bis Gottlieb-Daimler-Straße 14, 94447 Plattling</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A3 (AS Aschaffenburg) über B8 (AS Mainaschaff-West), Industriestraße, Im Steinerts und Im Hofgewann bis Im Hofgewann 3+5, 63814 Mainaschaff</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A3 (AS Aschaffenburg) über B8 (AS Mainaschaff-West), Industriestraße, Im Steinerts und Im Hofgewann bis Im Hofgewann 3 + 5, 63814 Mainaschaff</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2145<br />
 St 2660</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Neutraubling) über St 2145, St 2660, Ostumgehung Neutraubling, Rosenhofer Straße und Oberheisinger Straße bis Oberheisinger Straße 7, 93073 Neutraubling</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 10<br />
-St 2509<br />
-St 2021</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Gewerbestraße bis Gewerbestraße 6a, 89075 Elchingen</td>
-</tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 10<br />
 St 2509<br />
 St 2021</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Glockeraustraße bis Glockeraustraße 20, 89075 Elchingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Gewerbestraße bis Gewerbestraße 6a, 89275 Elchingen</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 10<br />
+St 2509<br />
+St 2021</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Glockeraustraße bis Glockeraustraße 20, 89275 Elchingen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 10</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Nersingen) über B 10, Europastraße und Otto-Hahn-Straße bis Ernst-Abbe-Straße 5 – 7, 89231 Neu-Ulm</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 11</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Freising-Süd) über B 11 und Römerstraße bis Römerstraße 5, 85375 Neufahrn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 12</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Lindau) über B 12, Bregenzer Straße bis Bregenzer Straße 133, 88131 Lindau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 12<br />
 St 2055<br />
 St 2009</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Kempten (Allgäu)) über B 12, Stephanstraße, Berliner Platz, Adenauerring, St 2055, Rottachstraße, St 2009, Memminger Straße, Stiftsbleiche und Memminger Straße bis Memminger Straße 140, 87439 Kempten</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 13</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Unterschleißheim) über B 13 und Franz-Lehner-Straße bis Franz-Lehner-Straße 11, 85716 Unterschleißheim</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B13<br />
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 13<br />
 St 2342</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Unterschleißheim) über B 13, St 2342 (Landshuter Straße) und Ohmstraße bis Ohmstraße 2, 85716 Unterschleißheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 13<br />
 St 2223</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Ansbach) über B 13, An der Eich, St 2223, B 13 und Eyber Straße bis Anschluss B 14</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Wernberg-Köblitz) über B 14 und Klaus-Conrad-Straße bis Klaus-Conrad-Straße 2, 92533 Wernberg-Köblitz</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14<br />
 B 13<br />
 St 2410<br />
 St 1066</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Neuendettelsau) über St 2410, B 14, B13 und St 1066 bis A 6 (AS Aurach)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14<br />
 St 2240</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße und Industriestraße bis Industriestraße 22, 91227 Leinburg-Diepersdorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße und Industriestraße bis Industriestraße 22, 91227 Leinburg-Diepersdorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14<br />
 St 2240</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße, Industriestraße und Reichswaldstraße und Vogelherdstraße bis Vogelherdstraße 6, 91227 Leinburg-Diepersdorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14<br />
 St 2240</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße, Industriestraße und Reichswaldstraße bis Reichswaldstraße 6, 91227 Leinburg-Diepersdorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14<br />
-LAU<span id="FnR.F832460_16"></span><a href="#F832460_16" class="FnR">16</a></sup> 7</td>
+LAU<span id="FnR.F837982_15"></span><a href="#F837982_15" class="FnR">15</a></sup> 7</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf a. d. Pegnitz) über B 14, LAU 7 und Industriestraße bis Industriestraße 28, 91207 Lauf an der Pegnitz</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lauf a. d. Pegnitz) über B 14 und Oskar-Sembach-Ring bis Oskar-Sembach-Ring 1, 91207 Lauf an der Pegnitz</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 14</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 6 (AS Neuendettelsau) über St 2410, B 14, St 2410 (Klosterweg), Nürnberger Straße und Gewerbestraße bis Gewerbestraße 2, 91560 Heilsbronn</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Max-Planck-Straße und Leibnizstraße bis Leibnizstraße 8, 93055 Regensburg</td>
-</tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Junkerstraße bis Junkerstraße 7, 93055 Regensburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Max-Planck-Straße und Leibnizstraße bis Leibnizstraße 8, 93055 Regensburg</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Junkerstraße bis Junkerstraße 7, 93055 Regensburg</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Herbert-Quandt-Allee bis BMW AG, 93055 Regensburg</td>
 </tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Junkerstraße bis Junkerstraße 10 und 14, 93055 Regensburg</td>
+</tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Junkerstraße bis Junkerstraße 10 und 14, 93055 Regensburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Burgweintinger Straße bis Burgweintinger Straße 31, 93055 Regensburg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße und Burgweintinger Straße bis Burgweintinger Straße 31, 93055 Regensburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnitzstraße, Max-Planck-Straße, Edisonstraße, Obertraublinger Straße, Regensburger Straße und Ernst-Frenzel-Straße bis Edekastraße 1, 93083 Obertraubling</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
@@ -2281,7 +2402,7 @@ B 299</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15<br />
-SAD<span id="FnR.F832460_17"></span><a href="#F832460_17" class="FnR">17</a></sup> 5</td>
+SAD<span id="FnR.F837982_16"></span><a href="#F837982_16" class="FnR">16</a></sup> 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Ponholz) über St 2397, SAD 5, Obagstraße, Regensburger Straße bis Regensburger Straße 101, 93142 Maxhütte-Deglhof</td>
 </tr>
 <tr class="odd">
@@ -2301,7 +2422,7 @@ B 299</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 12<br />
 B 16<br />
-OAL<span id="FnR.F832460_18"></span><a href="#F832460_18" class="FnR">18</a></sup> 5</td>
+OAL<span id="FnR.F837982_17"></span><a href="#F837982_17" class="FnR">17</a></sup> 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Jengen/Kaufbeuren) bis AS Altdorf über B 16, OAL 5, Dietweg und Gewerbepark bis Gewerbepark 2 und OAL 5, B 16 und Füssener Straße bis Füssener Straße 1, 87640 Biessenhofen</td>
 </tr>
 <tr class="odd">
@@ -2314,7 +2435,7 @@ OAL 10</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 12<br />
 B 16<br />
 OAL 5</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Kempten) über B 12, B 16, OAL 5, Dietweg und Gewerbepark bis Gewerbepark 2, 87640 Biessenhofen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Kempten) über B 12, B 16, OAL 5, Dietweg und Gewerbepark bis Gewerbepark 2, 87640 Biessenhofen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 12<br />
@@ -2348,13 +2469,13 @@ B 300</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15<br />
 B 299<br />
-TIR<span id="FnR.F832460_19"></span><a href="#F832460_19" class="FnR">19</a></sup> 5<br />
+TIR<span id="FnR.F837982_18"></span><a href="#F837982_18" class="FnR">18</a></sup> 5<br />
 TIR 7</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Mitterteich-Süd) über B 299, B 15, TIR 5, TIR 7 und Liebenstein bis Liebenstein 15, 95703 Plößberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Mitterteich-Süd) über B 299, B 15, TIR 5, TIR 7 und Liebenstein bis Liebenstein 15, 95703 Plößberg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße, B 15, Siemensstraße, Kremser Straße bis Kremser Straße 18, 93055 Regensburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-Straße, B 15, Siemensstraße, Kremser Straße bis Kremser Straße 18, 93055 Regensburg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15<br />
@@ -2384,7 +2505,7 @@ R 21</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16<br />
-Rs<span id="FnR.F832460_20"></span><a href="#F832460_20" class="FnR">20</a></sup> 6</td>
+Rs<span id="FnR.F837982_19"></span><a href="#F837982_19" class="FnR">19</a></sup> 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Vilsecker Straße 2, 93057 Regensburg, über Rs 6, Coburger Straße, Weidener Straße und B 16 bis A 93 (AS Regensburg-Nord)</td>
 </tr>
 <tr class="even">
@@ -2394,7 +2515,7 @@ Rs<span id="FnR.F832460_20"></span><a href="#F832460_20" class="FnR">20</a></sup
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16<br />
 B 299</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Siegenburg) über B 299, B 16 und Umbertshausener Weg bis Umbertshausener Weg 7, 93333 Neustadt an der Donau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Siegenburg) über B 299, B 16 und Umbertshausener Weg bis Umbertshausener Weg 7, 93333 Neustadt an der Donau</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16<br />
@@ -2420,7 +2541,7 @@ St 2035</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16<br />
-ND<span id="FnR.F832460_21"></span><a href="#F832460_21" class="FnR">21</a></sup> 18</td>
+ND<span id="FnR.F837982_20"></span><a href="#F837982_20" class="FnR">20</a></sup> 18</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 16 (AS Weichering/Osterfeldsiedlung) über ND 18 und Glockenbecherstraße bis Glockenbecherstraße 1 – 7, 86706 Weichering</td>
 </tr>
 <tr class="odd">
@@ -2442,14 +2563,14 @@ ND<span id="FnR.F832460_21"></span><a href="#F832460_21" class="FnR">21</a></sup
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16a<br />
 St 2231<br />
-EI<span id="FnR.F832460_22"></span><a href="#F832460_22" class="FnR">22</a></sup> 39</td>
+EI<span id="FnR.F837982_21"></span><a href="#F837982_21" class="FnR">21</a></sup> 39</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Ingolstadt-Nord) über B 16a, EI 39, St 2231, Dieselstraße bis einschließlich Gutenbergstraße, 85098 Großmehring</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 16a<br />
 St 2231<br />
 EI 39</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Ingolstadt-Nord) über B 16a, EI 39, St 2231, Einsteinstraße und Gutenbergstraße bis Gutenbergstraße 11, 85098 Großmehring</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Ingolstadt-Nord) über B 16a, EI 39, St 2231, Einsteinstraße und Gutenbergstraße bis Gutenbergstraße 11, 85098 Großmehring</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 17</td>
@@ -2461,17 +2582,17 @@ EI 39</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Kempten-Leubas) über B 19, Kaufbeurer Straße und Dieselstraße bis Dieselstraße 18, 87437 Kempten</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Kempten-Leubas) über B 19, Kaufbeurer Straße und Dieselstraße bis Dieselstraße 18, 87437 Kempten</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Würzburg/Estenfeld) über B 19, Anschluss Gewerbegebiet Wachtelberg, Wachtelberg bis Wachtelberg 19, 97273 Kürnach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Würzburg/Estenfeld) über B 19, Anschluss Gewerbegebiet Wachtelberg, Wachtelberg bis Wachtelberg 19, 97273 Kürnach</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19<br />
 St 2260<br />
 WÜ 26</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Würzburg/Estenfeld) über B 19, St 2260, WÜ 26 und Industriepark bis Industriepark 7 – 11, 97273 Kürnach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Würzburg/Estenfeld) über B 19, St 2260, WÜ 26 und Industriepark bis Industriepark 7 – 11, 97273 Kürnach</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
@@ -2479,11 +2600,11 @@ WÜ 26</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Werneck) über B 19, Innerer Schafbrückenweg<span id="FnR.F832460_23"></span><a href="#F832460_23" class="FnR">23</a></sup> , Kesselhöhe<span id="FnR.F832460_24"></span><a href="#F832460_24" class="FnR">24</a></sup> und Nähe Theilheimer Weg<span id="FnR.F832460_25"></span><a href="#F832460_25" class="FnR">25</a></sup> bis Theilheimer Weg 22, 97440 Werneck-Eßleben</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Werneck) über B 19, Innerer Schafbrückenweg<span id="FnR.F837982_22"></span><a href="#F837982_22" class="FnR">22</a></sup> , Kesselhöhe<span id="FnR.F837982_23"></span><a href="#F837982_23" class="FnR">23</a></sup> und Nähe Theilheimer Weg<span id="FnR.F837982_24"></span><a href="#F837982_24" class="FnR">24</a></sup> bis Theilheimer Weg 22, 97440 Werneck-Eßleben</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 20</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Straubing) über B 20 AS Straubing-Ost und über Ittlinger Straße, SR<span id="FnR.F832460_26"></span><a href="#F832460_26" class="FnR">26</a></sup> 19, Borsigstraße und Schlesische Straße bis Schlesische Straße 225, 94315 Straubing</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Straubing) über B 20 AS Straubing-Ost und über Ittlinger Straße, SR<span id="FnR.F837982_25"></span><a href="#F837982_25" class="FnR">25</a></sup> 19, Borsigstraße und Schlesische Straße bis Schlesische Straße 225, 94315 Straubing</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 20</td>
@@ -2495,7 +2616,7 @@ WÜ 26</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 20<br />
-DGF<span id="FnR.F832460_27"></span><a href="#F832460_27" class="FnR">27</a></sup> 3</td>
+DGF<span id="FnR.F837982_26"></span><a href="#F837982_26" class="FnR">26</a></sup> 3</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Landau an der Isar) über B 20, DGF 3 und AS Wiesenweg bis Wiesenweg 10, 94405 Landau an der Isar</td>
 </tr>
 <tr class="even">
@@ -2521,7 +2642,7 @@ SR 19</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 22<br />
 B 505</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Pommersfelden) über B 505, B 22 und Gutenbergstraße bis Gutenbergstraße 24, 96050 Bamberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Pommersfelden) über B 505, B 22 und Gutenbergstraße bis Gutenbergstraße 24, 96050 Bamberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 25</td>
@@ -2537,13 +2658,13 @@ B 505</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 26</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Aschaffenburg-Ost) über B 26, Schönbornstraße, Weichertstraße und Auhofstraße bis Auhofstraße 25, 63741 Aschaffenburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Aschaffenburg-Ost) über B 26, Schönbornstraße, Weichertstraße und Auhofstraße bis Auhofstraße 25, 63741 Aschaffenburg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 26<br />
 B 469<br />
-AB<span id="FnR.F832460_28"></span><a href="#F832460_28" class="FnR">28</a></sup> 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Stockstadt) über B 469, B 26, AB 8, Am Trieb, Ostring und Nordring bis Nordring 1, 63762 Großostheim</td>
+AB<span id="FnR.F837982_27"></span><a href="#F837982_27" class="FnR">27</a></sup> 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Stockstadt) über B 469, B 26, AB 8, Am Trieb, Ostring und Nordring bis Nordring 1, 63762 Großostheim</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 26<br />
@@ -2595,7 +2716,7 @@ St 2209</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 85<br />
 B 299<br />
-AS<span id="FnR.F832460_29"></span><a href="#F832460_29" class="FnR">29</a></sup> 35<br />
+AS<span id="FnR.F837982_28"></span><a href="#F837982_28" class="FnR">28</a></sup> 35<br />
 St 2040</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Amberg-West) über B 299, B 85, Anschluss Maxhütte/ATZ/Gründerzentrum, AS 35, Europastraße, St 2040, Lohestraße, Industriestraße, Ludwig-Erhard-Straße bis Ludwig-Erhard-Straße 12, 92237 Sulzbach-Rosenberg</td>
 </tr>
@@ -2614,12 +2735,12 @@ SAD 14</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 173</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Naila/Selbitz) über B 173, Kronacher Straße und Am Kalkofen bis Am Kalkofen 4, 95119 Naila</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Naila/Selbitz) über B 173, Kronacher Straße und Am Kalkofen bis Am Kalkofen 4, 95119 Naila</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 173<br />
 St 2197</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Lichtenfels-Süd) über B 173, St 2197, Bamberger Straße, Reundorfer Straße bis auf Höhe der 1. Oder 2. Einmündung Rudolf-Diesel-Straße und einschließlich Rudolf-Diesel-Straße, 96215 Lichtenfels</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Lichtenfels-Süd) über B 173, St 2197, Bamberger Straße, Reundorfer Straße bis auf Höhe der 1. oder 2. Einmündung Rudolf-Diesel-Straße und einschließlich Rudolf-Diesel-Straße, 96215 Lichtenfels</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 279<br />
@@ -2633,7 +2754,7 @@ St 2292</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 286<br />
 St 2272<br />
-SW<span id="FnR.F832460_30"></span><a href="#F832460_30" class="FnR">30</a></sup> 3</td>
+SW<span id="FnR.F837982_29"></span><a href="#F837982_29" class="FnR">29</a></sup> 3</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Schweinfurt-Zentrum) über B 286, SW 3, St 2272, Industriestraße und Willi-Keß-Straße bis Willi-Keß-Straße 9, 97469 Gochsheim</td>
 </tr>
 <tr class="odd">
@@ -2648,7 +2769,7 @@ SW 3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 287<br />
-KG<span id="FnR.F832460_31"></span><a href="#F832460_31" class="FnR">31</a></sup> 37</td>
+KG<span id="FnR.F837982_30"></span><a href="#F837982_30" class="FnR">30</a></sup> 37</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hammelburg) über B 287, KG 37 und Frankenstraße bis Frankenstraße 7 – 9, 97762 Hammelburg</td>
 </tr>
 <tr class="even">
@@ -2660,13 +2781,13 @@ B 4</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 289<br />
 B 4<br />
 B 303<br />
-CO 13 neu<span id="FnR.F832460_32"></span><a href="#F832460_32" class="FnR">32</a></sup></td>
+CO 13 neu<span id="FnR.F837982_31"></span><a href="#F837982_31" class="FnR">31</a></sup></td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Untersiemau) über B 289, B 4 bis AS Niederfüllbach, B 303, CO 13 neu, Kreisverkehrsplatz Abzweig Friesendorfer Straße bis Friesendorfer Straße 4, 96237 Ebersdorf b. Coburg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 289<br />
 HO 43</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Rehau-Süd) über B 289, HO 43, Christian-Heinrich-Sandler-Straße bis Lamitzmühle 1, 95126 Schwarzenbach an der Saale</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Rehau-Süd) über B 289, HO 43, Christian-Heinrich-Sandler-Straße bis Lamitzmühle 1, 95126 Schwarzenbach an der Saale</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 299<br />
@@ -2675,14 +2796,14 @@ B 8</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 299<br />
-LA<span id="FnR.F832460_33"></span><a href="#F832460_33" class="FnR">33</a></sup> 26<br />
-LA<span id="FnR.F832460_34"></span><a href="#F832460_34" class="FnR">34</a></sup> 26</td>
+LA<span id="FnR.F837982_32"></span><a href="#F837982_32" class="FnR">32</a></sup> 26<br />
+LA<span id="FnR.F837982_33"></span><a href="#F837982_33" class="FnR">33</a></sup> 26</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Altdorf) über B 299, LA 26, LAs 26, Am Hascherkeller, Altdorfer Straße bis Altdorfer Straße 10, 84030 Landshut</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 299<br />
 St 2550<br />
-AÖ<span id="FnR.F832460_35"></span><a href="#F832460_35" class="FnR">35</a></sup> 35</td>
+AÖ<span id="FnR.F837982_34"></span><a href="#F837982_34" class="FnR">34</a></sup> 35</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 94 (AS Altötting) über AÖ 35, B 299, St 2550, Altöttinger Straße und Menninger Straße/Felix-Wankel-Straße bis Menninger Straße 1/Felix-Wankel-Straße 1, 84570 Weiding</td>
 </tr>
 <tr class="even">
@@ -2707,7 +2828,7 @@ St 2108</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 299</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Landshut-Nord) über B 299, Siemensstraße, Neidenburger Straße und Ohmstraße bis Ohmstraße 2, 84030 Landshut</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Landshut-Nord) über B 299, Siemensstraße, Neidenburger Straße und Ohmstraße bis Ohmstraße 2, 84030 Landshut</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 300</td>
@@ -2715,7 +2836,7 @@ St 2108</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 300</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Memmingen-Nord) über B 300, Europastraße, Teramostraße und Karatasstraße bis Karatasstraße 6, 87700 Memmingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Memmingen-Nord) über B 300, Europastraße, Teramostraße und Karatasstraße bis Karatasstraße 6, 87700 Memmingen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 300<br />
@@ -2725,433 +2846,436 @@ A 2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 300</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Dasing) über B 300, Abfahrt zum Kreisverkehr – Ausfahrt Neulwirth, Gemeindestraße, Gewerbepark Acht 300 und Carl-von-Linde-Straße bis Carl-von-Linde-Straße 5, 86551 Aichach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Dasing) über B 300, Abfahrt zum Kreisverkehr – Ausfahrt Neulwirth, Gemeindestraße, Gewerbepark Acht 300 und Carl-von-Linde-Straße bis Carl-von-Linde-Straße 5, 86551 Aichach</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 533</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Hengersberg) über B 533, St 2125 und Kunertstraße bis Kunertstraße 1, 94469 Deggendorf-Seebach</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AIC 2<br />
 St 2047</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 300 auf Freisinger Straße (AIC 2), Donauwörther Straße (St 2047), Hauptstraße (St 2047), Ziegeleistraße bis Ziegeleistraße 31, 86551 Aichach</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 301<br />
-St 2350<br />
-FS<span id="FnR.F832460_36"></span><a href="#F832460_36" class="FnR">36</a></sup> 13</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Freising-Ost) über B 301, St 2350, FS 13, rechts in Alfred-Kühne-Straße bis Alfred-Kühne-Straße 1 und 20, 85416 Langenbach, bzw. links in Am Logistikpark bis Am Logistikpark 1, 85416 Langenbach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 300 auf Freisinger Straße (AIC 2), Donauwörther Straße (St 2047), Hauptstraße (St 2047), Ziegeleistraße bis Ziegeleistraße 31, 86551 Aichach</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 301<br />
-</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von St 2584 (AS Hallbergmoos, Auffahrt B 301) über B 301 (Ismaninger Straße), Ludwigstraße in Lindberghstraße, 85399 Hallbergmoos und zurück auf Ludwigstraße in Richtung Westen</td>
+St 2350<br />
+FS<span id="FnR.F837982_35"></span><a href="#F837982_35" class="FnR">35</a></sup> 13</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Freising-Ost) über B 301, St 2350, FS 13, rechts in Alfred-Kühne-Straße bis Alfred-Kühne-Straße 1 und 20, 85416 Langenbach, bzw. links in Am Logistikpark bis Am Logistikpark 1, 85416 Langenbach</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 301<br />
+</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von St 2584 (AS Hallbergmoos, Auffahrt B 301) über B 301 (Ismaninger Straße), Ludwigstraße in Lindberghstraße, 85399 Hallbergmoos und zurück auf Ludwigstraße in Richtung Westen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303<br />
 CO 13 neu</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Ebersdorf b. Coburg) aus Fahrtrichtung Suhl über B 303, CO 13 neu, Kreisverkehrsplatz Abzweig Friesendorfer Straße bis Friesendorfer Straße 4, 96237 Ebersdorf b. Coburg (nur in beschriebener Fahrtrichtung)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303<br />
 CO 13 neu</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Friesendorfer Straße 4, 96237 Ebersdorf b. Coburg, Friesendorfer Straße bis Kreisverkehrsplatz Abzweig CO 13 neu, CO 13 neu, B 303 bis A 73 (AS Ebersdorf b. Coburg) in Fahrtrichtung Suhl (nur in beschriebener Fahrtrichtung)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303<br />
 CO 13 neu</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Ebersdorf b. Coburg) aus Fahrtrichtung Bamberg über B 303, CO 13 neu, Kreisverkehrsplatz Abzweig Friesendorfer Straße bis Friesendorfer Straße 4, 96237 Ebersdorf b. Coburg (nur in beschriebener Fahrtrichtung)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303<br />
 CO 13 neu</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Friesendorfer Straße 4, 96237 Ebersdorf b. Coburg, Friesendorfer Straße bis Kreisverkehrsplatz Abzweig CO 13 neu, CO 13 neu, B 303 bis A 73 (AS Ebersdorf b. Coburg) in Fahrtrichtung Bamberg (nur in beschriebener Fahrtrichtung)</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Marktredwitz-Nord) über Klepperstraße bis Klepperstraße 2, 95615 Marktredwitz</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Marktredwitz-Nord) über Klepperstraße bis Klepperstraße 2, 95615 Marktredwitz</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 303<br />
-WUN<span id="FnR.F832460_37"></span><a href="#F832460_37" class="FnR">37</a></sup> 8</td>
+WUN<span id="FnR.F837982_36"></span><a href="#F837982_36" class="FnR">36</a></sup> 8</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Marktredwitz-Nord) über B 303, WUN 8 und Gewerbering bis Gewerbering 8, 95659 Arzberg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 304</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS München-Ludwigsfeld) über B 304, Dachauer Straße bis Dachauer Straße 667, 80995 München</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 469<br />
-MIL<span id="FnR.F832460_38"></span><a href="#F832460_38" class="FnR">38</a></sup> 29</td>
+MIL<span id="FnR.F837982_37"></span><a href="#F837982_37" class="FnR">37</a></sup> 29</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Stockstadt) über B 469, AS Großwallstadt, MIL 29, Großostheimer Straße, Einsteinstraße und Industriering bis Industriering 1, 63868 Großwallstadt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 469<br />
 St 2441<br />
 St 2309</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 469 (Ausbauende bei Klingenberg-Trennfurt) über St 2441, St 2309 und Industriestraße bis Industriestraße 28, 63920 Großheubach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 469 (Ausbauende bei Klingenberg-Trennfurt) über St 2441, St 2309 und Industriestraße bis Industriestraße 28, 63920 Großheubach</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Dachau/Fürstenfeldbruck) über B 471, Fürstenfelder Straße, Neuriesstraße und Gadastraße bis Gadastraße 25f, 85232 Bergkirchen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471<br />
 St 2345<br />
-St 2045</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 (AS Dachau/Fürstenfeldbruck) über B 471, St 2345, St 2045, Fraunhoferstraße und Liebigstraße bis Liebigstraße 18, 82256 Fürstenfeldbruck</td>
+St 2054</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 (AS Dachau/Fürstenfeldbruck) über B 471, St 2345, St 2054, Fraunhoferstraße und Liebigstraße bis Liebigstraße 18, 82256 Fürstenfeldbruck</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Oberschleißheim) bis St 2063</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471<br />
 St 2063<br />
 St 2339</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreuzung B 471 mit St 2063 über St 2063 in Richtung Norden, dann auf St 2339 bis Einmündung Krautgartenstraße, weiter bis Krautgartenstraße 36, 85241 Hebertshausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471<br />
 St 2063</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreuzung der B 471 mit St 2063 über St 2063, Bajuwarenstraße und Dr.-Ernst-Zimmermann-Allee bis Dr.-Ernst-Zimmermann-Allee 5, 85757 Karlsfeld</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Garching Süd) über B 471, Zeppelinstraße und Dieselstraße bis Dieselstraße 12, 85748 Garching bei München</td>
-</tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Garching Süd) über B 471 und Zeppelinstraße bis Zeppelinstraße 39, 85748 Garching bei München</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 9 (AS Garching Süd) über B 471, Zeppelinstraße und Dieselstraße bis Dieselstraße 12, 85748 Garching bei München</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 471</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 9 (AS Garching Süd) über B 471 und Zeppelinstraße bis Zeppelinstraße 39, 85748 Garching bei München</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 505</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Pommersfelden) über B 505 bis AS Bamberg-Süd A 73</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 512<br />
 St 2110<br />
-PA<span id="FnR.F832460_39"></span><a href="#F832460_39" class="FnR">39</a></sup> 7</td>
+PA<span id="FnR.F837982_38"></span><a href="#F837982_38" class="FnR">38</a></sup> 7</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Pocking) über B 512, St 2110, PA 7 und Gewerbepark bis Gewerbepark 10, 94099 Ruhstorf an der Rott</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 512<br />
 St 2110<br />
 PA 7</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Pocking) über B 512, St 2110, PA 7 und Gewerbegebiet Hartham bis Hartham 5, 94152 Neuhaus am Inn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 578<br />
 St 2296</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 81 (AS Gerchsheim) über St 578, St 2296, Am Wengert und Röckertstraße bis Röckertstraße 17, 97271 Kleinrinderfeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 1066<br />
 AN 40</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Feuchtwangen-West) über St 1066, AN 40 (Rudolf-Diesel-Straße) und Landersfeld bis Landersfeld 103, 91555 Feuchtwangen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 1066</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Aurach) über St 1066 bis Steinauer Weg 7, 91589 Aurach</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2015<br />
 St 2513<br />
 MN23</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Bad Wörishofen) über St 2015, Mindelheimer Straße/Im Hartfeld (MN23), St 2513 und Jakob-Müller-Straße bis Jakob-Müller-Straße 1, 86825 Bad Wörishofen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2021</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Oberelchingen) über Hauptstraße, St 2021 und Gewerbestraße bis Nersinger Straße 28, 89275 Elchingen</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2021</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Oberelchingen) über Autobahnzubringer (G 548), Hauptstraße, St 2021, Weißinger Straße und Gewerbestraße bis Gewerbestraße 6a, 89275 Elchingen</td>
-</tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2021</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Bayern über St 2021 und Glockeraustraße bis Glockeraustraße 20, 89275 Elchingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Oberelchingen) über Autobahnzubringer (G 548), Hauptstraße, St 2021, Weißinger Straße und Gewerbestraße bis Gewerbestraße 6a, 89275 Elchingen</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2021</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Baden-Württemberg/Bayern über St 2021 und Glockeraustraße bis Glockeraustraße 20, 89275 Elchingen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2021</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Oberelchingen) über Autobahnzubringer (G 548), Hauptstraße, St 2021 und Glockeraustraße bis Glockeraustraße 20, 89275 Elchingen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2025<br />
 B 10</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Burgau) über St 2025, B 10, Augsburger Straße und Industriestraße bis Industriestraße 40, 89331 Burgau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2027</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Zusmarshausen) über St 2027, Gollenhoferstraße und Im Zusamtal bis Im Zusamtal 1, 86441 Zusmarshausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2027</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Mertingen) über St 2027 und Gewerbepark Ost bis Gewerbepark Ost 26, 86690 Mertingen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2031</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Altenstadt) über St 2031 und Memminger Straße bis Gewerbegebiet Memminger Straße, 89281 Altenstadt</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2031</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Altenstadt) über St 2031, Memminger Straße und Illertalstraße bis Illertalstraße 2, 89281 Altenstadt</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2031</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Altenstadt) über St 2031, Memminger Straße und Illertalstraße bis Illertalstraße 2, 89281 Altenstadt</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2032<br />
 A 5<br />
 A 1<br />
 A 2</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Adelsried) über St 2032, Kreisstraße A 5, Kreisstraße A 1, Kreisstraße A 2 und Zollerstraße bis Zollerstraße 7, 86850 Aretsried</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2035</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Augsburg-Ost) über St 2035 bis Unterkreuthweg 7, 86444 Affing/Mühlhausen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2043</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 16 (AS Neuburg-Zell) über St 2043, Grünauer Straße und Ruhrstraße bis Ruhrstraße 13, 86633 Neuburg an der Donau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 16 (AS Neuburg-Zell) über St 2043, Grünauer Straße und Ruhrstraße bis Ruhrstraße 13, 86633 Neuburg an der Donau</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2045</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Pfaffenhofen/Ilm) über St 2045 und Carl-Benz-Straße bis Carl-Benz-Straße 3, 85301 Schweitenkirchen</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2045</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A9 (AS Pfaffenhofen/Ilm) über St 2045 und Carl-Benz-Straße bis Carl-Benz-Straße 3, 85301 Schweitenkirchen</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2053<br />
 B 13</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS München-Neuherberg) über St 2053, B 13 und Ingolstädter Landstraße bis Ingolstädter Landstraße 1, 85764 Oberschleißheim</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2053</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Eching) über St 2053, Oskar-von-Miller-Straße und Dieselstraße bis Dieselstraße 37, 85386 Eching</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2053</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Eching) über St 2053, Oskar-von-Miller-Straße und Dieselstraße bis Dieselstraße 37, 85386 Eching</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2053</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Eching) über St 2053, Fraunhoferstraße, Dieselstraße, Oskar-von-Miller-Straße und Lilienthalstraße bis Lilienthalstraße 6, 85375 Neufahrn bei Freising</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2053</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Eching) über St 2053, Untere Hauptstraße, Fraunhoferstraße, Dieselstraße, Ludwig-Erhard-Straße, Zeppelinstraße bis Zeppelinstraße 3, 85375 Neufahrn bei Freising</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autobahnzubringer A 92</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Eching-Ost) über Autobahnzubringer, Dieselstraße, Ludwig-Erhard-Straße bis Ludwig-Erhard-Straße 12, 85375 Neufahrn b. Freising</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2054</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Sulzemoos) über St 2054, Ohmstraße bis Ohmstraße 8, 85254 Sulzemoos</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2054</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Allershausen) über St 2054 und Im Lekkerland bis Im Lekkerland 1, 85391 Allershausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2063</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Einmündung Robert-Bosch-Straße in 85221 Dachau bis Kreuzung mit der Schleißheimer Straße, 85221 Dachau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2074</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße, St 2074, Landshuter Straße, Hauptstraße, Industriestraße, DGF 16, Industriestraße und Rimbacher Straße bis Rimbacher Straße, Werk 2.8, 84180 Loiching</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2074<br />
 St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße, St 2074, Landshuter Straße, Hauptstraße und Gewerbepark bis Gewerbepark 8, 84183 Niederviehbach</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2074<br />
 St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, St 2074, Parallelast St 2074 und Werkstraßen bis Werk 2.2, 84130 Dingolfing</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2074<br />
 St 2111</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, St 2074 und Industriestraße bis Industriestraße 5, 84130 Dingolfing</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, St 2074 und Industriestraße bis Industriestraße 5, 84130 Dingolfing</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2080</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 94 (AS Forstinning) über St 2080 und Anzinger Straße bis Anzinger Straße 20, 85560 Ebersberg</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2082</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 94 (AS Feldkirchen-West) über Ottendichler Straße und Hofbräuallee bis Hofbräuallee 1, 81829 München</td>
-</tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2082</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS Kirchheim) über St 2082 und Eichendorffstraße bis Eichendorffstraße Postfrachtzentrum, 85609 Aschheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 94 (AS Feldkirchen-West) über Ottendichler Straße und Hofbräuallee bis Hofbräuallee 1, 81829 München</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2082</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS Kirchheim) über St 2082, Eichendorffstraße und Uhlandstraße, bis Uhlandstraße 15, 85609 Aschheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS Kirchheim) über St 2082 und Eichendorffstraße bis Eichendorffstraße Postfrachtzentrum 85609 Aschheim</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2082</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS Kirchheim) über St 2082, Eichendorffstraße und Uhlandstraße, bis Uhlandstraße 15, 85609 Aschheim</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2084<br />
-ED<span id="FnR.F832460_40"></span><a href="#F832460_40" class="FnR">40</a></sup> 5</td>
+ED<span id="FnR.F837982_39"></span><a href="#F837982_39" class="FnR">39</a></sup> 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Freising-Ost) über St 2084, ED 5 und Eichenstraße bis Eichenstraße 2, 85445 Oberding/Schwaig</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2095</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Bergen) über St 2095, Adelholzener Straße und St.-Primus-Straße bis
-St.-Primus-Straße 1-5, 83313 Siegsdorf</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2095</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Bergen) über St 2095, Adelholzener Straße und St.-Primus-Straße bis St.-Primus-Straße 1 – 5, 83313 Siegsdorf</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2095</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Bergen) über St 2095 und Adelholzener Straße bis Adelholzener Straße 74, 83313 Siegsdorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2107</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Daimlerstraße 2 in 84503 Altötting über Daimlerstraße, Burghauser Straße, St 2107 und Industrieparkstraße bis Industrieparkstraße 1, 84508 Burgkirchen an der Alz/Gendorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111 bis Tor 4.2.4 der Firma BMW oder Werkstraße bis Tor 4.3.2 oder Tor 1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Abfahrt BMW Werk 2.4, Tor 4 bis BMW Werk 2.4, Tor 4 (Karl-Dompert-Straße 9, 84130 Dingolfing)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße, Bayernwerkstraße und Laaberstraße bis Laaberstraße 7, 84130 Dingolfing</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße, Mengkofener Straße und Werkstraße bis Tor 1 – 3, 84130 Dingolfing</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße und den westlichen Ausfahrtsast zu Tor 2 und Werkstraße bis Tor 2, 84130 Dingolfing</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße und den westlichen Ausfahrtsast zu Tor 2 und Werkstraße bis Tor 2, 84130 Dingolfing</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111<br />
 DGF 13</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, DGF 13 und Tundinger Straße bis Gewerbegebiet Unterhollerau, 84164 Moosthenning</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing-Mitte) über St 2111, DGF 13 und Tundinger Straße bis Gewerbegebiet Unterhollerau, 84164 Moosthenning</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2111<br />
 St 2327<br />
 DGF 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing/Ost) über DGF 15, St 2327, DGF 15, St 2111 und Ludwig-Girnghuber-Straße bis Ludwig-Girnghuber-Straße 1, 84163 Marklkofen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2114</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Pilsting-Großköllnbach) über St 2114 und Industriegebiet Rossweide bis Rossweide 5, 94431 Pilsting</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Dingolfing/Ost) über DGF 15, St 2327, DGF 15, St 2111 und Ludwig-Girnghuber-Straße bis Ludwig-Girnghuber-Straße 1, 84163 Marklkofen</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2114</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Pilsting-Großköllnbach) über St 2114 und Industriegebiet Rossweide bis Rossweide 5, 94431 Pilsting</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2144<br />
 St 2230</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 an AS Abensberg (49) auf St 2144, St 2230, Am Hopfenbach, bis Am Hopfenbach 22, 93352 Rohr in Niederbayern</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2118<br />
 St 2618</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Passau-Mitte) über St 2118 und Sperrwies bis Sperrwies 1, Passau und weiter über St 2118 bis Irsham, dort links auf St 2618, sodann rechts bis Gurlarn 2, 94081 Fürstenzell</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2119</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 3 (AS Garham/Vilshofen) über St 2119 und Albersdorfer Industriepark bis Albersdorfer Industriepark 2, 94474 Vilshofen an der Donau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2145</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Neutraubling) über Walhallastraße, St 2145, Lerchenfeldstraße und Berliner Straße bis Werkszufahrt Berliner Straße 20, 93073 Neutraubling</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2125</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Hengersberg) über St 2125 und Passauer Straße bis Passauer Straße 118, 94577 Winzer</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2151</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Schwarzenfeld) über St 2151 und Industriestraße bis Industriestraße 11, 92431 Neunburg vorm Wald</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15<br />
 St 2177</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Hof-Süd) über B 15 (AS Hof-Moschendorf), St 2177, Hofer Straße, An den Mühlwiesen und Am Saaleschlößchen bis Am Saaleschlößchen 7, 95145 Oberkotzau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 15<br />
 St 2177</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Hof-Süd) über B 15 (AS Hof-Moschendorf), St 2177, Hofer Straße, Ziegeleistraße und Am Saaleschlößchen bis Am Saaleschlößchen 7, 95145 Oberkotzau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2181</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Bayreuth-Nord) über St 2181, Christian-Ritter-von-Langheinrich-Straße und Ritter-von-Eitzenberger-Straße bis Ritter-von-Eitzenberger-Straße 24, 95448 Bayreuth</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2194</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Münchberg-Nord) über St 2194, Helmbrechtser Straße und August-Horch-Straße bis August-Horch-Straße 2, 95213 Münchberg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2223<br />
-AN<span id="FnR.F832460_41"></span><a href="#F832460_41" class="FnR">41</a></sup> 12</td>
+AN<span id="FnR.F837982_40"></span><a href="#F837982_40" class="FnR">40</a></sup> 12</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Lichtenau) über St 2223, AN 12 und Bahnhofstraße bis Bahnhofstraße 9, 91623 Sachsen b. Ansbach</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2237</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Allersberg) über St 2237, Allersberger Straße, Norisstraße und Gildestraße bis Gildestraße 17, 91154 Roth</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2238<br />
-WEN<span id="FnR.F832460_42"></span><a href="#F832460_42" class="FnR">42</a></sup> 9</td>
+WEN<span id="FnR.F837982_41"></span><a href="#F837982_41" class="FnR">41</a></sup> 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Weiden-Süd) über St 2238, Süd-Ost-Tangente, WEN 9, Moosbürger Straße, Am Wörnzgraben bis Am Wörnzgraben 2, 92637 Weiden i. d. OPf.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2240<br />
 St 2236<br />
-NM<span id="FnR.F832460_43"></span><a href="#F832460_43" class="FnR">43</a></sup> 9</td>
+NM<span id="FnR.F837982_42"></span><a href="#F837982_42" class="FnR">42</a></sup> 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Alfeld) über St 2236, Kreisstraße NM 9, St 2240 und Am Meilenhofener Weg (über die nördliche AS der St 2240) bis Am Meilenhofener Weg 5, 92348 Berg bei Neumarkt i. d. Opf.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2240</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Altdorf/Leinburg) über St 2240, Im Erlet und Wacholderweg bis Wacholderweg 1, 90518 Altdorf</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2244</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 22/B 505 (AS Bamberg-Süd) über St 2244, Nordring, Siemensstraße bis Siemensstraße 19, 96129 Strullendorf</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2244</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 22/B 505 (AS Bamberg-Süd) über St 2244, Nordring, Siemensstraße bis Siemensstraße 19, 96129 Strullendorf</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2248</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Herrieden) über St 2248 bis Anschluss St 1066 (ehemals B 14)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2248</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Herrieden) über St 2248, Nürnberger Straße, Industriestraße und Rother Straße bis Rother Straße 1, 91567 Herrieden</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2250<br />
 AN 33</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Rothenburg ob der Tauber) über St 2250, AN 33 und Erlbacher Straße bis Erlbacher Straße 112, 91541 Rothenburg ob der Tauber</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2275<br />
 St 2426</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Haßfurt) und St 2426, St 2275 und Am Rödertor bis Am Rödertor 4 – 9, 97499 Donnersdorf</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2291</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Bad Kissingen/Oberthulba) über St 2291 (AS Gewerbegebiet Oberthulba/Albertshausen) und Häuserschlag bis Häuserschlag 1, 97688 Bad Kissingen</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2291</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Bad Kissingen/Oberthulba) über St 2291 (AS Gewerbegebiet Oberthulba/Albertshausen) und Häuserschlag bis Häuserschlag 1, 97688 Bad Kissingen</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2309<br />
 St 507</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Industriestraße 28, 63920 Großheubach über Industriestraße, St 2309, St 507 bis Kreisverkehr, 63927 Bürgstadt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2325<br />
 St 2074</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Wallersdorf Nord) über St 2325 (Richtung Wolfersdorf), Hans-Glas-Straße, St 2074 bis Hans-Glas-Straße 1, 94522 Wallersdorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2335<br />
 EI 43<br />
-IN<span id="FnR.F832460_44"></span><a href="#F832460_44" class="FnR">44</a></sup> 5<br />
+IN<span id="FnR.F837982_43"></span><a href="#F837982_43" class="FnR">43</a></sup> 5<br />
 IN 19<br />
 IN 20</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lenting) über St 2335, EI 43, IN 19, IN 20, IN 5, Ettinger Straße und Dr.-Ludwig-Kraus-Straße bis GVZ und Pascalstraße, Maria-Goeppert-Straße und Ettinger Straße bis Tor 10, 85057 Ingolstadt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2335<br />
 EI 18<br />
 EI 43</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lenting) über St 2335, EI 43, EI 18, Hepberger Straße, Ettinger Straße und Obere Marktstraße bis Obere Marktstraße 12, 85080 Gaimersheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lenting) über St 2335, EI 43, EI 18, Hepberger Straße, Ettinger Straße und Obere Marktstraße bis Obere Marktstraße 12, 85080 Gaimersheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2335<br />
 EI 9<br />
 EI 12<br />
@@ -3162,176 +3286,180 @@ IN 19<br />
 IN 20</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Lenting) über St 2335, EI 43, IN 19, IN 20, IN 5, Dr.-Ludwig-Kraus-Straße, IN 4, EI 12, EI 9 und Ingolstädter Straße bis Ingolstädter Straße 120, 85080 Gaimersheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2336</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Greding) über St 2336 bis Industriestraße 16 – 25, 91171 Greding</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2349</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Oberpfaffenhofen/Gilching-West) über St 2349 (Landsberger Straße), Claude-Dornier-Straße und Friedrichshafener Straße bis Friedrichshafener Straße 6a, 82205 Gilching</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2363</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Reischenhart) über St 2363 und Kufsteiner Straße bis Kufsteiner Straße 100, 83064 Raubling</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2368</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 995 (AS Oberhaching) über St 2368, Raiffeisenallee und Kolpingring, 82041 Oberhaching</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2368</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 995 (AS Oberhaching) über St 2368, Raiffeisenallee und Kolpingring, 82041 Oberhaching</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2419<br />
-NEA<span id="FnR.F832460_45"></span><a href="#F832460_45" class="FnR">45</a></sup> 49<br />
+NEA<span id="FnR.F837982_44"></span><a href="#F837982_44" class="FnR">44</a></sup> 49<br />
 B 13<br />
 St 2252</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Uffenheim-Langensteinach) über St 2419, NEA 49, B 13, St 2252 und Buchheimer Straße bis Buchheimer Straße 4, 91465 Ergersheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Uffenheim-Langensteinach) über St 2419, NEA 49, B 13, St 2252 und Buchheimer Straße bis Buchheimer Straße 4, 91465 Ergersheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2443</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 45 (AS Karlstein) über St 2443 bis Industriegebiet Süd, 63755 Alzenau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2580<br />
 ED 19</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Erding) über St 2580, ED 19 und Am Isarkanal bis Am Isarkanal, 85462 Eitting</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2580<br />
 St 2584<br />
 ED 5</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Erding) über St 2580, St 2584 und ED 5 und Eichenstraße bis Eichenstraße 2, 85445 Oberding/Schwaig</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2580</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Erding) über St 2580, Dachauer Straße und Am Kletthamer Feld bis Am Kletthamer Feld 17, 85435 Erding</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2580</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Erding) über St 2580, Dachauer Straße und Am Kletthamer Feld bis Am Kletthamer Feld 17, 85435 Erding</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2584</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Flughafen München (A 92) bis Flughafenstraße</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 2805<br />
 AB 25</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 45 (AS Alzenau-Mitte) über St 2805, AB 25, Seestraße, Westumgehung und Mühlweg bis Mühlweg 14, 63755 Alzenau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 3202<br />
 St 2305</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Hessen/Bayern über St 3202, St 2305, Industriestraße, Seestraße, Westumgehung und Mühlweg bis Mühlweg 14, 63755 Alzenau (nur in Fahrtrichtung Alzenau)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 3308<br />
 St 2443</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 45 (AS Kleinostheim) über St 3308, St 2443 bis Industriegebiet Süd, 63755 Alzenau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">St 3202<br />
 St 2305</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Mühlweg 14, 63755 Alzenau über Mühlweg, Westumgehung, Seestraße, St 2305, Spessartstraße, Laurentiusstraße und St 3202 bis LG Bayern/Hessen (nur in Fahrtrichtung LG)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Kleinaitingen/Graben) über Kreisstraße A 30, Zeppelinstraße, Amazonstraße bis Amazonstraße 13, 86836 Graben</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Kleinaitingen/Graben) über Kreisstraße A 30, Zeppelinstraße, Junkerstraße, Hermesstraße bis Hermesstraße 5, 86836 Graben</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Kleinaitingen/Graben) über Kreisstraße A 30, Dornierstraße, Hermesstraße bis Hermesstraße 5, 86836 Graben</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Schwabmünchen) über Kreisstraße A 30, Messerschmittstraße bis Messerschmittstraße 2, 86507 Kleinaitingen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AIC 25<br />
-As<span id="FnR.F832460_46"></span><a href="#F832460_46" class="FnR">46</a></sup> 3<br />
+As<span id="FnR.F837982_45"></span><a href="#F837982_45" class="FnR">45</a></sup> 3<br />
 As 25</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Friedberg) über AIC 25, As 25, As 3 und Derchinger Straße bis Derchinger Straße 125, 86165 Augsburg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AIC 25<br />
 As 25</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Friedberg) über AIC 25, As 25, AIC 25, Chippenham-Ring und Röntgenstraße bis Liebigstraße, 86316 Friedberg (Warenlager Segmüller Einrichtungshaus)</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">As 6</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Augsburg-Göggingen) über As 6 und Kurt-Bösch-Straße bis Kurt-Bösch-Straße 12, 86199 Augsburg</td>
-</tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">BA<span id="FnR.F832460_47"></span><a href="#F832460_47" class="FnR">47</a></sup> 1</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">As 6</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 17 (AS Augsburg-Göggingen) über As 6 und Kurt-Bösch-Straße bis Kurt-Bösch-Straße 12, 86199 Augsburg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">BA<span id="FnR.F837982_46"></span><a href="#F837982_46" class="FnR">46</a></sup> 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Zapfendorf) über BA 1, Scheßlitzer Straße bis Scheßlitzer Straße 2, 96199 Zapfendorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">DGF 16</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 92 (AS Dingolfing-West) über DGF 16 und DGF 16, Industriestraße bis Industriestraße 6, 84130 Dingolfing (BMW Werk 2.4, Tor 5)</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">DON 29<span id="FnR.F832460_48"></span><a href="#F832460_48" class="FnR">48</a></sup></td>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">DON 29<span id="FnR.F837982_47"></span><a href="#F837982_47" class="FnR">47</a></sup></td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Donauwörth-Nordheim, aus bzw. zurück in Fahrtrichtung Kreuz B 2/B 16 bei Asbach-Bäumenheim) über DON 29, Gewerbegebiet Neuteile bis Neuteile 3, 86682 Genderkingen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">ED 19</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Erding) über ED 19 und Oberfeld bis Oberfeld 6, 85462 Eitting</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">LA 10</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 92 (AS Wörth an der Isar) über LA 10 bis Luitpoldpark, 84100 Niederaichbach</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">LL<span id="FnR.F832460_49"></span><a href="#F832460_49" class="FnR">49</a></sup> 9</td>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">LL<span id="FnR.F837982_48"></span><a href="#F837982_48" class="FnR">48</a></sup> 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Landsberg am Lech-West) über Buchloer Straße, LL 9, Stadtwaldhof Straße und Iglinger Straße bis Franz-Kollmann-Straße, 86899 Landsberg</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">M<span id="FnR.F832460_50"></span><a href="#F832460_50" class="FnR">50</a></sup> 1</td>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">M<span id="FnR.F837982_49"></span><a href="#F837982_49" class="FnR">49</a></sup> 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 94 (AS Feldkirchen-Ost) über M 1 und Weißenfelder Straße bis Weißenfelder Straße 1, 85551 Kirchheim-Heimstetten</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">MM<span id="FnR.F832460_51"></span><a href="#F832460_51" class="FnR">51</a></sup> 30</td>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">MM<span id="FnR.F837982_50"></span><a href="#F837982_50" class="FnR">50</a></sup> 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 96 (AS Memmingen-Nord) über MM 30, Europastraße und Fraunhoferstraße bis Fraunhoferstraße 15, 87700 Memmingen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">N 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 AS Nürnberg-Königshof (Hafen Süd) über N 1 (Marthweg), Wiener Straße, Hamburger Straße, Koperstraße in Bremer Straße bis Bremer Straße 100, 90451 Nürnberg</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">N1</td>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">N 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Nürnberg-Königshof (Hafen Süd)) über N 1 (Marthweg), Wiener Straße, Hamburger Straße, Koperstraße, Triester Straße in Bremer Straße bis Bremer Straße 100, 90451 Nürnberg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">N 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Nürnberg-Königshof (Hafen Süd)) über N 1 (Marthweg), Wiener Straße, Hamburger Straße und Koblenzer Straße bis Koblenzer Straße 13, 90451 Nürnberg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">N 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 73 (AS Nürnberg-Königshof (Hafen Süd)) über N 1 (Marthweg), Wiener Straße und Preßburger Straße bis Preßburger Straße 7, 90451 Nürnberg</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NU<span id="FnR.F832460_52"></span><a href="#F832460_52" class="FnR">52</a></sup> 14<br />
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NU<span id="FnR.F837982_51"></span><a href="#F837982_51" class="FnR">51</a></sup> 14<br />
 NU 9</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Vöhringen) über NU 14 und NU 9 (Emershofer Straße) bis Emershofer Straße 10, 89269 Vöhringen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Vöhringen) über NU 14 und NU 9 (Emershofer Straße) bis Emershofer Straße 10, 89269 Vöhringen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NU 14</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 7 (AS Vöhringen) über NU 14 (Illerberger Straße) und Daimlerstraße bis Daimlerstraße 39, 89264 Weißenhorn</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">R 5</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Rosenhofer Straße, Neutraubling, über Schlossstraße, R 5, Römerstraße bis Römerstraße 3, 93096 Mintraching</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Rosenhofer Straße, Neutraubling, über Schlossstraße, R 5, Römerstraße bis Römerstraße 3, 93096 Mintraching</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">R 45</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 15n (AS Schierling-Süd) über R 45, Ludwig-Erhard-Straße bis Ludwig-Erhard-Straße 1, 84069 Schierling</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 15n (AS Schierling-Süd) über R 45, Ludwig-Erhard-Straße bis Ludwig-Erhard-Straße 1, 84069 Schierling</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">RH<span id="FnR.F832460_53"></span><a href="#F832460_53" class="FnR">53</a></sup> 35<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">RH<span id="FnR.F837982_52"></span><a href="#F837982_52" class="FnR">52</a></sup> 35<br />
 St 2237</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Allersberg) über RH 35, St 2237, Allersberger Straße, Norisstraße und Gildestraße bis Gildestraße 17, 91154 Roth</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Allersberg) über RH 35, St 2237, Allersberger Straße, Norisstraße und Gildestraße bis Gildestraße 17, 91154 Roth</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">WUN 12</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Höchstädt i. Fichtelgebirge) über WUN 12 und Bahnhofstraße bis Bahnhofstraße 48, 95186 Höchstädt i. Fichtelgebirge</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Höchstädt i. Fichtelgebirge) über WUN 12 und Bahnhofstraße bis Bahnhofstraße 48, 95186 Höchstädt i. Fichtelgebirge</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">WUN 14<span id="FnR.F832460_54"></span><a href="#F832460_54" class="FnR">54</a></sup></td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Wunsiedel/Rathaushütte), WUN 14 (bis Abschnitt 40, Station 7,5), Ortsstraße<span id="FnR.F832460_55"></span><a href="#F832460_55" class="FnR">55</a></sup> (20 m ab WUN 14) und Straße<span id="FnR.F832460_56"></span><a href="#F832460_56" class="FnR">56</a></sup> (50 m ab Ortsstraße) Marktredwitz bis Grundstückseinfahrt Logistikzentrum Fa. EDEKA in 95615 Marktredwitz</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">WUN 14<span id="FnR.F837982_53"></span><a href="#F837982_53" class="FnR">53</a></sup></td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 93 (AS Wunsiedel/Rathaushütte), WUN 14 (bis Abschnitt 40, Station 7,5), Ortsstraße<span id="FnR.F837982_54"></span><a href="#F837982_54" class="FnR">54</a></sup> (20 m ab WUN 14) und Straße<span id="FnR.F837982_55"></span><a href="#F837982_55" class="FnR">55</a></sup> (50 m ab Ortsstraße) Marktredwitz bis Grundstückseinfahrt Logistikzentrum Fa. EDEKA in 95615 Marktredwitz</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3339,11 +3467,11 @@ St 2237</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Neusäß) über Hirblinger Straße und Nürnberger Straße bis Güterverkehrszentrum Augsburg, Nürnberger Straße 4, 86156 Augsburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Neusäß) über Hirblinger Straße und Nürnberger Straße bis Güterverkehrszentrum Augsburg, Nürnberger Straße 4, 86156 Augsburg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 (AS Augsburg – Ost) über B2 (Mühlhauser Straße), Bürgermeister-Wegele-Straße, Mayrstraße, Ulstettstraße bis Ulstettstraße 9, 86167 Augsburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Augsburg – Ost) über B2 (Mühlhauser Straße), Bürgermeister-Wegele-Straße, Mayrstraße, Ulstettstraße bis Ulstettstraße 9, 86167 Augsburg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3371,11 +3499,11 @@ St 2237</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Gramschatzer Wald) über Kreuzstraße, Erbshausener Straße und Am Wiesenweg bis Am Wiesenweg 11, 97262 Hausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Gramschatzer Wald) über Kreuzstraße, Erbshausener Straße und Am Wiesenweg bis Am Wiesenweg 11, 97262 Hausen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Asbach-Bäumenheim) über Mertinger Straße und Fendtstraße bis Fendtstraße 1, 86663 Asbach-Bäumenheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 2 (AS Asbach-Bäumenheim) über Mertinger Straße und Fendtstraße bis Fendtstraße 1, 86663 Asbach-Bäumenheim</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3411,7 +3539,7 @@ St 2237</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Schweinfurt-Hafen) über Europa-Allee und Amsterdamstraße bis Amsterdamstraße 6, 97424 Schweinfurt</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 70 (AS Schweinfurt-Hafen) über Europa-Allee und Amsterdamstraße bis Amsterdamstraße 6, 97424 Schweinfurt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3423,7 +3551,7 @@ St 2237</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS München-Frankfurter Ring) auf Frankfurter Ring, Moosacher Straße, Riesenfeldstraße bis Riesenfeldstraße 87, 80809 München</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS München-Frankfurter Ring) auf Frankfurter Ring, Moosacher Straße, Riesenfeldstraße, bis Riesenfeldstraße 87, 80809 München</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3431,7 +3559,7 @@ St 2237</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 13 (AS Bernhardswinden/Brodswinden) in Richtung Osten über Robert-Bosch-Straße bis Robert-Bosch-Straße 3, 91522 Ansbach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 13 (AS Bernhardswinden/Brodswinden) in Richtung Osten über Robert-Bosch-Straße bis Robert-Bosch-Straße 3, 91522Ansbach</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3439,7 +3567,7 @@ St 2237</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A3 (AS Regensburg Ost) über Rathenaustraße und Kirchhoffstrasse bis Kirchhoffstrasse 8, 93055 Regensburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 3 (AS Regensburg Ost) über Rathenaustraße und Kirchhoffstraße bis Kirchhoffstraße 8, 93055 Regensburg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3447,7 +3575,7 @@ St 2237</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Bayreuth-Nord) über Bindlacher Allee, Bindlacher Straße, Weiherstraße, Riedingerstraße, Dr.-Hans-Frisch-Straße, Weiherstraße bis Weiherstraße 2a, 95448 Bayreuth (nur in beschriebener Fahrtrichtung)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Bayreuth-Nord) über Bindlacher Allee, Bindlacher Straße, Weiherstraße, Riedingerstraße, Dr.-Hans-Frisch-Straße, Weiherstraße bis Weiherstraße 2a, 95448 Bayreuth (nur in beschriebener Fahrtrichtung)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3471,25 +3599,25 @@ St 2237</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A6 (AS Nürnberg-Langwasser) über Gleiwitzer Straße, Am Tower bis Am Tower 10, 90475 Nürnberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Nürnberg-Langwasser) über Gleiwitzer Straße, Am Tower bis Am Tower 10, 90475 Nürnberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS München-Lochhausen) über Lochhausener Straße, Mühlangerstraße und Mälzereistraße bis Mälzereistraße 31, 81249 München</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 99 (AS München-Lochhausen) über Lochhausener Straße, Mühlangerstraße und Mälzereistraße bis Mälzereistraße 31, 81249 München</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td data-valign="top" data-charoff="50">Von A 9 (AS Garching Nord) über Dieselstraße bis Dieselstraße 12, 85748 Garching bei München</td>
+<td data-valign="top" data-charoff="50">Von A 9 (AS Garching Nord) über Dieselstraße bis Dieselstraße 12, 85748 Garching bei München</td>
 </tr>
 </tbody>
 </table>
 
 Nachgeordnetes Streckennetz Brandenburg:
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -3513,11 +3641,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515 Oranienburg, Hans-Grade-Straße bis Hausnummer 1 (Fuhrbetrieb Fromm GmbH)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515 Oranienburg, Hans-Grade-Straße bis Hausnummer 1 (Fuhrbetrieb Fromm GmbH)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515 Oranienburg, Flugpionierstraße 1 (Hermes)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515 Oranienburg, Flugpionierstraße 1 (Hermes)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -3536,65 +3664,79 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde 14979 Großbeeren: von Hauptstraße über Kreisverkehr (Berliner Straße) in Straße Am Lilograben bis Hausnummer 12</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde 14979 Großbeeren: 2. Abzweig Osdorfer Ring von Hauptstraße bis Osdorfer Ring, Hausnummer 10</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 40</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 101 (AS GVZ Großbeeren Süd) über Bahnhofstraße (L 40) bis Märkische Allee der Gemeinde 14979 Großbeeren</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">14974 Ludwigsfelde: von B 101 AS Mercedes-Benz über Kreisverkehr in Gottlieb-Daimler-Straße bis Hausnummer 34</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">14974 Ludwigsfelde: von Kreisverkehr Gottlieb-Daimler-Straße in August-Thyssen-Straße bis Hausnummer 1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">14974 Ludwigsfelde: von Zum Industriepark Südausfahrt Daimler bis Brandenburgische Straße 51, Einfahrt BLG</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">14974 Ludwigsfelde: von Kreisverkehr Gottlieb-Daimler-Straße in Nikolaus-Otto-Straße bis Industriepark 10/Daimler-Werk Tor Süd 4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Kommunalstraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Baruth/Mark (A 13) über K 6150, K 7225, Radeländer Weg bis 15837 Baruth, An der Birkenpfuhlheide 2</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 103 über Rapshagener Straße in 16928 Pritzwalk Ortsteil Falkenhagen, Fürststücken, Rolf-Hövelmann-Straße, Feldmarkt (Nordgetreide)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 38</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Freienbrink (A 10) über L 38 bis Eichenstraße (15537 Grünheide (Mark))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde 15537 Grünheide (Mark): von Eichenstraße/Schlehenstraße über Birkenstraße bis Hausnummer 4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Amt 14822 Brück: von A 9 (AS Brück) in Chausseestraße in Westfalenstraße in Mindener Straße, weiter rechts abbiegen in Gregor-Brück-Ring bis Hausnummer 13</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Betriebsgelände EDEKA MIOS (Dreilindener Weg 1, 14532 Kleinmachnow) über Stolper Weg zu AS Kleinmachnow (Richtung Süd)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Kleinmachnow (Richung Nord) über Stolper Weg in Dreilindener Weg (14532 Kleinmachnow) bis Hausnummer 1 (Betriebsgelände EDEKA MIOS)</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">B 1<br />
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1<br />
 Gemeindestraße</td>
-<td data-valign="top" data-charoff="50">von AS Berlin-Hellersdorf (BAB 10) über B1 Richtung Tasdorf bis Einfahrt Industriestraße (15370 Fredersdorf-Vogelsdorf), diese bis Industriestraße 13 (Hermes) und zurück</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Berlin-Hellersdorf (BAB 10) über B 1 Richtung Tasdorf bis Einfahrt Industriestraße (15370 Fredersdorf-Vogelsdorf), diese bis Industriestraße 13 (Hermes) und zurück</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1<br />
+Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Berlin-Hellersdorf (BAB 10) über B 1 Richtung Berlin bis Einfahrt Gewerbestraße (15366 Dahlwitz-Hoppegarten); Gewerbestraße bis Knotenpunkt Industriestraße; diese bis Grundstück Industriestraße 1 (UPS Access Point)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße 339<br />
+Gemeindestraße</td>
+<td data-valign="top" data-charoff="50">Landesstraße 339; Neuer Hönower Weg (15366 Dahlwitz-Hoppegarten) von B 1 bis Knotenpunkt Industriestraße; diese bis Grundstück Industriestraße 1 (UPS Access Point)</td>
 </tr>
 </tbody>
 </table>
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -3619,8 +3761,8 @@ Nachgeordnetes Streckennetz Bremen:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -3671,12 +3813,12 @@ Allerkai, Zum Allerhafen, Hemelinger Tunnel, Sebaldsbrücker Heerstraße, Herman
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Tauschplatz (zum Fahrer-Schichtwechsel) Allerkai 4 bis BLG Senator-Apelt-Straße 90:<br />
-Allerkai, Hermann-Funk-Straße, Hemelinger Autobahnzubringer, A 1 (AS 56 Arsten) (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-Apelt-Straße bis BLG (28197)</td>
+Allerkai, Hermann-Funk-Straße, Hemelinger Autobahnzubringer, A 1 (AS 56 Arsten) (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-Apelt-Straße bis BLG (28197)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Tauschplatz (zum Fahrer-Schichtwechsel) Allerkai 4 bis LAL2 Weser-Ems-Straße bis BLG Senator-Apelt-Straße 90:<br />
-Allerkai, Hemelinger Hafendamm, Weser-Ems-Straße, Walter-Jacobs-Straße, Europaallee, A 1 (AS 55 Bremen-Hemelingen), A 1 (AS 56 Arsten) (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-Apelt-Straße bis BLG (28197)</td>
+Allerkai, Hemelinger Hafendamm, Weser-Ems-Straße, Walter-Jacobs-Straße, Europaallee, A 1 (AS 55 Bremen-Hemelingen), A 1 (AS 56 Arsten) (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-Apelt-Straße bis BLG (28197)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
@@ -3692,15 +3834,23 @@ Allerkai, Hemelinger Hafendamm, Weser-Ems-Straße, Walter-Jacobs-Straße, Europa
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von E22/A1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen; Europaallee, Anton-Tucher-Straße bis Ludwig-von-Kapff-Straße 1 (Deutsche Post Paketzentrum Bremen Hemelingen)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von E 22/A 1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen; Europaallee, Anton-Tucher-Straße bis Ludwig-von-Kapff-Straße 1 (Deutsche Post Paketzentrum Bremen Hemelingen)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von E22/A1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen; Europaallee bis Friedrich-List-Str. 5</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von E 22/A 1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen; Europaallee bis Friedrich-List-Str. 5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hans-Bredow-Straße 62, Hans-Bredow-Straße, Osterholzer Heerstraße (28307), Oyterdamm (28876), A 27 AS Sebaldsbrück und zurück über Oyterdamm, Osterholzer Heerstraße, Hans-Bredow-Straße, Heinz-Kerneck-Straße, Hans-Bredow-Straße 62</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Autobahn A 1 AS 55 Bremen-Hemelingen (28309) in Richtung Bremen-Hemelingen, weiter auf Autobahnzubringer Hemelingen, Auffahrt Richtung Mahndorf/Arbergen/Fähre/Hemelingen, links abbiegen auf Autobahnzubringer Hemelingen, geradeaus weiter auf Zum Weserhafen Hemelingen, rechts abbiegen auf Hemelinger Hafendamm, links abbiegen und auf Hemelinger Hafendamm bleiben, rechts halten auf Weser-Ems-Straße, links abbiegen zu, Weser-Ems-Straße 2 – 4 (Robert-Bosch Automotive)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td data-valign="top" data-charoff="50">Hans-Bredow-Straße 62, Hans-Bredow-Straße, Osterholzer Heerstraße (28307), Oyterdamm (28876), A 27 AS Sebaldsbrück und zurück über Oyterdamm, Osterholzer Heerstraße, Hans-Bredow-Straße, Heinz-Kerneck-Straße, Hans-Bredow-Straße 62</td>
+<td data-valign="top" data-charoff="50">Weser-Ems-Straße 2 – 4 (Robert-Bosch Automotive), rechts abbiegen auf Weser-Ems-Straße, links abbiegen auf Hemelinger Hafendamm, rechts abbiegen, um auf Hemelinger Hafendamm zu bleiben in Richtung Autobahn A 1, rechts abbiegen und auf Autobahnzubringer Hemelingen fahren, rechts abbiegen auf Autobahn A 1 AS 55 Bremen-Hemelingen (28309) und auf A 1 auffahren.</td>
 </tr>
 </tbody>
 </table>
@@ -3709,9 +3859,9 @@ Nachgeordnetes Streckennetz im Hamburger Hafengebiet:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
+<col style="width: 19%" />
 <col style="width: 9%" />
-<col style="width: 73%" />
+<col style="width: 72%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -3725,90 +3875,93 @@ jeweils in beide Fahrtrichtungen</th>
 <tbody data-valign="top">
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Moldauhafen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rampenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Saalehafen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Veddeler Damm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Saalehafen bis Ellerholzbrücke</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Am Saalehafen bis Ellerholzbrücke</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Ellerholzbrücke</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Roßdamm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Köhlbrandbrücke</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Finkenwerder Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Köhlbrandbrücke bis An der Alten Süderelbe</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">4</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Köhlbrandbrücke bis An der Alten Süderelbe</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Finkenwerder Ring</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Seehafenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">12</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Seehafenstraße 12 bis Moorburger Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">12</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Seehafenstraße 12 bis Moorburger Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Moorburger Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Moorburger Bogen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Moorburger Straße bis Fürstenmoordamm</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Moorburger Straße bis Fürstenmoordamm</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">An der Alten Süderelbe</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Am Rosengarten/Neßdeich</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Am Rosengarten/Neßdeich</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Neßdeich</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Rosengarten/Finkenwerder Straße bis Neßkatenweg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Am Rosengarten/Finkenwerder Straße bis Neßkatenweg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Am Rosengarten</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 </tbody>
 </table>
 
+  
+  
+
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
+<col style="width: 19%" />
 <col style="width: 9%" />
-<col style="width: 73%" />
+<col style="width: 72%" />
 </colgroup>
 <thead data-valign="bottom">
-<tr class="header">
+<tr class="header" data-valign="middle">
 <th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Nebenstrecken</th>
 <th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">ab/bis<br />
 Haus-Nr.</th>
@@ -3819,187 +3972,190 @@ jeweils in beide Fahrtrichtungen</th>
 <tbody data-valign="top">
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">1. Hafenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">2. Hafenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Schuhmacherwerder</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tunnelstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Bahndamm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Prielstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Veddeler Marktplatz</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Peutestraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Dessauer Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Veddeler Damm bis Sachsenbrücke</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Veddeler Damm bis Sachsenbrücke</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Windhukkai</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Indiastraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">4</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Kamerunweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Ellerholzweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Neuhöfer Damm bis Ellerholzweg 8</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">8</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Neuhöfer Damm bis Ellerholzweg 8</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Neuhöfer Damm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Roßdamm bis Neuhöfer Brückenstraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Roßdamm bis Neuhöfer Brückenstraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Neuhöfer Brückenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">47</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Neuhöfer Damm bis Neuhöfer Brückenstraße 47</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">47</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Neuhöfer Damm bis Neuhöfer Brückenstraße 47</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Breslauer Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Travehafen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Roßweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Breslauer Straße bis Am Vulkanhafen</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Breslauer Straße bis Am Vulkanhafen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Vulkanhafen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">30</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">30</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Waltershofer Damm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Kurt-Eckelmann-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">1</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Altenwerder Hauptdeich</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Altenwerder Damm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">22</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Waltersdorfer Damm bis Altenwerder Damm 22</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">22</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Waltersdorfer Damm bis Altenwerder Damm 22</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Dradenaustraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Dradenauer Deichweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">3</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">3</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Genter Ufer</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Am Genter Ufer 1</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">1</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Am Genter Ufer 1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Antwerpenstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">3</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">3</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Köhlfleetdamm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">5</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">5</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Am Ballinkai</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">1</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Aluminiumstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Parkplatz Dradenau</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Finkenwerder Straße bis Parkplatz Dradenau</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Vollhöfner Weiden</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Dradenauer Deichweg bis Vollhöfner Weiden 19</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">19</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Dradenauer Deichweg bis Vollhöfner Weiden 19</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Finkenwerder Weg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Müggenburger Hauptdeich</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Wilhelm-Weber-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">6</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Konsul-Ritter-Straße bis Wilhelm-Weber-Straße 6</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">6</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Konsul-Ritter-Straße bis Wilhelm-Weber-Straße 6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Konsul-Ritter-Straße</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td data-valign="top" data-charoff="50">von Seehafenstraße bis Wilhelm-Weber-Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">von Seehafenstraße bis Wilhelm-Weber-Straße</td>
 </tr>
 </tbody>
 </table>
 
+  
+  
+
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
+<col style="width: 19%" />
 <col style="width: 9%" />
-<col style="width: 73%" />
+<col style="width: 72%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -4013,138 +4169,138 @@ jeweils in beide Fahrtrichtungen</th>
 <tbody data-valign="top">
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Andreas-Meyer-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Unterer Landweg bis Amandus-Stubbe-Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Unterer Landweg bis Amandus-Stubbe-Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Unterer Landweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Andreas-Meyer-Straße bis Halskestraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Andreas-Meyer-Straße bis Halskestraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Halskestraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">bis 67</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Unterer Landweg bis Halskestraße 67</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">bis 67</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Unterer Landweg bis Halskestraße 67</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Amandus-Stubbe-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rungedamm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Amandus-Stubbe-Straße bis Hans-Dunker-Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Amandus-Stubbe-Straße bis Hans-Dunker-Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Hans-Dunker-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Rungedamm bis Wilhelm-Iwan-Ring</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Rungedamm bis Wilhelm-Iwan-Ring</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Wilhelm-Iwan-Ring</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Georgswerder Bogen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Obergeorgswerder Hauptdeich</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Peutestraße bis Beim Schröderschen Hof</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Peutestraße bis Beim Schröderschen Hof</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Beim Schröderschen Hof</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Fürstenmoordamm</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Georg-Heyken-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Waltershofer Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Georg-Heyken-Straße bis Heykenaukamp</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Georg-Heyken-Straße bis Heykenaukamp</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Heykenaukamp</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Heykenauweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Moorfleeter Brücke</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gelbe Brücke</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Moorfleeter Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Billbrockdeich</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">bis 183</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Billbrookdeich 183</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">bis 183</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Billbrookdeich 183</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Bredowstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">14</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Bredowstraße 14</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">14</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Bredowstraße 14</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Pinkertweg</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">bis 12</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Pinkertweg 12</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">bis 12</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Pinkertweg 12</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Werner-Siemens-Straße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Borsigstraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">von Moorfleeter Straße bis Borsigstraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Borsigstraße</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Borsigbrücke</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">gesamt</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">gesamt</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Großmannstraße</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">114</td>
-<td data-valign="top" data-charoff="50">von Borsigbrücke bis Großmanstraße 114</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">114</td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">von Borsigbrücke bis Großmanstraße 114</td>
 </tr>
 </tbody>
 </table>
 
 Nachgeordnetes Streckennetz Hessen:
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -4214,7 +4370,7 @@ jeweils in beide Fahrtrichtungen, sofern nicht anders angegeben</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3176</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Hünfeld Schlitz/A 7 bis Anschluss Fraurombacher Straße, 36110 Schlitz (Fraurombach)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Hünfeld Schlitz/A 7 bis Anschluss Fraurombacher Straße, 36110 Schlitz (Fraurombach)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Fraurombacher Straße</td>
@@ -4288,7 +4444,7 @@ jeweils in beide Fahrtrichtungen, sofern nicht anders angegeben</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Marie-Curie-Straße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 44 bis Hausnummer 1 und 5, 64579 Gernsheim</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 44 bis Hausnummer 1 und 5,64579 Gernsheim</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Mönchhofallee</td>
@@ -4351,7 +4507,8 @@ Hanauer Landstraße)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Maintal-Bischofsheim/A 66 bis Anschluss L 3001 (Ernst-Heinkel-Straße)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3001 (Ernst-Heinkel-Straße)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3001<br />
+(Ernst-Heinkel-Straße)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 8 bis Anschluss Adam-Opel-Straße, 60314 Frankfurt am Main</td>
 </tr>
 <tr class="odd">
@@ -4424,7 +4581,8 @@ Justus-Liebig-Straße<br />
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">bis Hausnummer 26, 63450 Hanau</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3430 (Hanauer Straße)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3430<br />
+(Hanauer Straße)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 27 bis Anschluss Eschengrund, 36124 Eichenzell</td>
 </tr>
 <tr class="even">
@@ -4471,7 +4629,8 @@ Justus-Liebig-Straße<br />
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3236<br />
 (Marie-Curie-Straße)</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Kassel-Industriepark/A 49 bis Anschluss Falderbaumstraße, 34123 Kassel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Kassel-Industriepark/A 49 bis Anschluss Falderbaumstraße,<br />
+34123 Kassel</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Falderbaumstraße</td>
@@ -4550,12 +4709,12 @@ Robert-Bosch-Straße)</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8<br />
 (Ratswegkreisel,<br />
-Ratswegkreisel-<br />
-brücke)</td>
+Ratswegkreiselbrücke)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Frankfurt-Ost bis Anschluss K 818 (Hanauer Landstraße), 60314 Frankfurt</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 818 (Hanauer Landstraße)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 818<br />
+(Hanauer Landstraße)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Ratswegkreisel bis Anschluss Osthafenplatz, 60314 Frankfurt</td>
 </tr>
 <tr class="even">
@@ -4563,7 +4722,8 @@ brücke)</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 818 (Hanauer Landstraße) bis Ausfahrt im Kreisel zum Betriebsgelände der Firma Raab Karcher, 60314 Frankfurt</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3316 (Grifter Straße)<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3316<br />
+(Grifter Straße)<br />
 Lange Heideteile</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">aus Fahrtrichtung Süden in Fahrtrichtung Norden:<br />
 AS Baunatal-Süd/A 49 – L 3316 (Grifter Straße) bis Kreisel<br />
@@ -4580,7 +4740,8 @@ AS Baunatal-Süd/A 49 – Straßenverlauf Lange Heideteile bis Lange Heideteile 
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Hungener Straße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 457 bis Einfahrt zum Firmengelände „Wayfair“ (gegenüber Carl-Benz-Ring), 35423 Lich</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 457 bis Einfahrt zum Firmengelände „Wayfair“<br />
+(gegenüber Carl-Benz-Ring), 35423 Lich</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 3283</td>
@@ -4602,12 +4763,21 @@ Gutenbergstraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS Weiterstadt/A 5 – B 42 – Robert-Koch-Straße – Friedrich-Schäfer-Straße – Gutenbergstraße, bis Gutenbergstraße 18, 64331 Weiterstadt (nur in beschriebener Fahrtrichtung)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Gutenbergstraße<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gutenbergstraße<br />
 „Am Dornbusch“<br />
 Waldstraße<br />
 Dr. Otto-Röhm-Straße<br />
 B 42</td>
-<td data-valign="top" data-charoff="50">Vom Grundstück Gutenbergstraße 18, 64331 Weiterstadt auf Gutenbergstraße – „Am Dornbusch“ – Waldstraße – Dr. Otto-Röhm-Straße – B 42 – zur AS Weiterstadt/A 5 (nur in beschriebener Fahrtrichtung)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vom Grundstück Gutenbergstraße 18, 64331 Weiterstadt auf Gutenbergstraße – „Am Dornbusch“ – Waldstraße – Dr. Otto-Röhm-Straße – B 42 – zur AS Weiterstadt/A 5 (nur in beschriebener Fahrtrichtung)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 47<br />
+LG RP/HE</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 47 ab LG RP/HE bis Ausfahrt B 44 Ri Bürstadt – B 44 bis Abfahrt links Ri Hofheim/Bobstadt/Bü-Nord) – im Kreisel 2. Ausfahrt (Mannheimer Str.) – nächste Str. links einbiegen – 1. Str. rechts einbiegen, bis zur Biogasanlage 3 (Einfahrt Firmengelände Rhein-Neckar-Pilze GmbH), 68642 Bürstadt und gleiche Strecke zurück</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">L3290 (Niederkleiner Str.)</td>
+<td data-valign="top" data-charoff="50">Rheinstraße 34 – rechts L 3290 (Niederkleiner Str.) – Kreisel zur Auffahrt A49 – AS Stadtallendorf – und zurück.</td>
 </tr>
 </tbody>
 </table>
@@ -4616,8 +4786,8 @@ Nachgeordnetes Streckennetz Mecklenburg-Vorpommern:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -4701,7 +4871,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 35</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von NB<span id="FnR.F832460_57"></span><a href="#F832460_57" class="FnR">57</a></sup> 37, Usedomer Straße bis B 96, 17033 Neubrandenburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von NB<span id="FnR.F837982_56"></span><a href="#F837982_56" class="FnR">56</a></sup> 37, Usedomer Straße bis B 96, 17033 Neubrandenburg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 39</td>
@@ -4725,7 +4895,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 191</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Kavelstorf) bis LRO<span id="FnR.F832460_58"></span><a href="#F832460_58" class="FnR">58</a></sup> 19, 18196 Dummerstorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 19 (AS Kavelstorf) bis LRO<span id="FnR.F837982_57"></span><a href="#F837982_57" class="FnR">57</a></sup> 19, 18196 Dummerstorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 241</td>
@@ -4753,7 +4923,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NB 35</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Steinstraße, 17036 Neubrandenburg: von Fritscheshofer Straße, 17036 Neubrandenburg, bis Gneisstraße, 17036 Neubrandenburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Steinstraße, 17036 Neubrandenburg: von Fritscheshofer Straße, 17036 Neubrandenburg, bis Gneisstraße, 17036 Neubrandenburg)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NB 35</td>
@@ -4764,7 +4934,7 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 35, 17034 Neubrandenburg, bis Ihlenfelderstraße 152, 17034 Neubrandenburg</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NWM<span id="FnR.F832460_59"></span><a href="#F832460_59" class="FnR">59</a></sup> 34</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">NWM<span id="FnR.F837982_58"></span><a href="#F837982_58" class="FnR">58</a></sup> 34</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Osttangente, 23974 Hornstorf, bis Hauptstraße 1, 23974 Hornstorf</td>
 </tr>
 <tr class="even">
@@ -4781,7 +4951,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stadt Crivitz: Parchimer Straße von Abzweig B 321 bis Abzweig Gemeindestraße Gewerbeallee</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stadt Crivitz: Parchimer Straße von Abzweig B 321 bis Abzweig Gemeindestraße Gewerbeallee</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -4813,7 +4983,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde Dummerstorf: Am Weidenbruch, 18196 Dummerstorf: von Am Weidenbruch 2, 18196 Dummerstorf, bis L39</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde Dummerstorf: Am Weidenbruch, 18196 Dummerstorf: von Am Weidenbruch 2, 18196 Dummerstorf, bis L 39</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -4904,8 +5074,8 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Birkenallee, 17213 Malchow</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde Nossentiner Hütte, Dorfstraße: vom Abzweig L 20 (Dorfstraße) bis zur Hausnummer 7</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gemeinde Nossentiner Hütte, Dorfstraße: vom Abzweig L 20 (Dorfstraße) bis zur Hausnummer 7</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -4989,7 +5159,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südring, 18059 Rostock: von Erich-Schlesinger-Straße, 18059 Rostock, bis L 132 (Nobelstraße), 18059 Rostock</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südring, 18059 Rostock: von Erich-Schlesinger-Straße, 18059 Rostock, bis L 132 (Nobelstraße), 18059 Rostock</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -5069,7 +5239,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alter Wölzower Weg, 19243 Wittenburg: von L 04 bis Rudolf-Diesel-Straße, 19243 Wittenburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alter Wölzower Weg, 19243 Wittenburg: von L 04 bis Rudolf-Diesel-Straße, 19243 Wittenburg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -5077,11 +5247,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensallee, 17489 Greifswald: von Siemensallee 1, 17489 Greifswald, über L35 bis A 20 (AS Gützkow)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensallee, 17489 Greifswald: von Siemensallee 1, 17489 Greifswald, über L 35 bis A 20 (AS Gützkow)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bürgerseeweg, 17235 Neustrelitz: von Bürgerseeweg 27, 17235 Neustrelitz, über B198 bis B96</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bürgerseeweg, 17235 Neustrelitz: von Bürgerseeweg 27, 17235 Neustrelitz, über B 198 bis B 96</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -5089,29 +5259,29 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schwaaner Chaussee, 18209 Bad Doberan: von Schwaaner Chaussee 1, 18209 Bad Doberan über L13 bis A20 (AS Bad Doberan)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schwaaner Chaussee, 18209 Bad Doberan: von Schwaaner Chaussee 1, 18209 Bad Doberan über L 13 bis A 20 (AS Bad Doberan)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ziegeleiwiese, 18273 Güstrow: von Ziegeleiwiese 5, 18273 Güstrow über B103, L14 bis A19 (AS Glasewitz)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ziegeleiwiese, 18273 Güstrow: von Ziegeleiwiese 5, 18273 Güstrow über B 103, L 14 bis A 19 (AS Glasewitz)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zum Fährterminal, auch über Am Seehafen und Ost-West-Straße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zur großen Heide, 19372 Spornitz: von Zur großen Heide 4, 19372 Spornitz bis B 191</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td data-valign="top" data-charoff="50">Gemeinde 17039 Sponholz, Gewerbegebiet: vom Abzweig B 197 (Anklamer Straße) bis zur Hausnummer 8</td>
+<td data-valign="top" data-charoff="50">Südring 1, 19243 Wittenburg: von Südring 1, 19243 Wittenburg bis A 24 (AS Wittenburg)</td>
 </tr>
 </tbody>
 </table>
 
 Nachgeordnetes Streckennetz Niedersachsen:
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<table style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -5131,11 +5301,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 845</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lohne/Dinklage) über L 845, Dinklager Ring, Kreisverkehr, L 861 bis Daimlerstraße, 49413 Dinklage</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lohne/Dinklage) über L 845, Dinklager Ring, Kreisverkehr, L 861 bis Daimlerstraße, 49413 Dinklage</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 845</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Daimlerstraße, Lohne, über Langweger Straße, L 845 (Dinklager Straße) bis Brandstraße, 49393 Lohne</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Daimlerstraße, Lohne, über Langweger Straße, L 845 (Dinklager Straße) bis Brandstraße, 49393 Lohne</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 78</td>
@@ -5170,15 +5340,15 @@ L 851</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 68</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68, Abfahrt Achmer Penter Knapp, links auf Osnabrückerstraße, Achmerstraße, Verlängerung Langestraße, links auf Westerkappelnerstraße bis Robert-Bosch-Straße, 49565 Bramsche</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68, Abfahrt Achmer Penter Knapp, links auf Osnabrückerstraße, Achmerstraße, Verlängerung Langestraße, links auf Westerkappelnerstraße bis Robert-Bosch-Straße, 49565 Bramsche</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 68</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68 (Verlängerung Bramscher Straße), weiter auf Hansastraße, rechts auf Weserstraße und rechts auf Hafenstraße bis Elbestraße 1, 49090 Osnabrück</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68 (Verlängerung Bramscher Straße), weiter auf Hansastraße, rechts auf Weserstraße und rechts auf Hafenstraße bis Elbestraße 1, 49090 Osnabrück</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 68</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68, Fürstenauer Weg, Brückenstraße bis Betriebsgrundstück Fürstenauer Weg 68, 49090 Osnabrück</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Osnabrück-Nord) über B 68, Fürstenauer Weg, Brückenstraße bis Betriebsgrundstück Fürstenauer Weg 68, 49090 Osnabrück</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 68<br />
@@ -5227,7 +5397,7 @@ B 73</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 843<br />
 B 69</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Vechta) über L 843 (Vechtaer Straße), B 69, Oldenburger Straße, Buchholzstraße bis Buchholzstraße 42, 49377 Vechta</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Vechta) über L 843 (Vechtaer Straße), B 69, Oldenburger Straße, Buchholzstraße bis Buchholzstraße 42, 49377 Vechta</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 843<br />
@@ -5273,7 +5443,7 @@ B 72</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 522<br />
 L 190</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Hannover/Langenhagen) über B 522, Flughafenstraße und L 190 (Wagenzellerstraße) bis Rehkamp, 30853 Langenhagen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Hannover/Langenhagen) über B 522, Flughafenstraße und L 190 (Wagenzellerstraße) bis Rehkamp, 30853 Langenhagen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 214<br />
@@ -5313,6 +5483,15 @@ K 179</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Oyten) über Achimer Straße, An der Autobahn bis Lübkemannstraße 18, 28876 Oyten</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 167<br />
+K 2</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Oyten) über L 167, K 2 bis Zum Bahnhof, 28876 Oyten</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 167</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Oyten) über L 167, Marie-Curie-Straße bis Industriegebiet Oyten, 28876 Oyten</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 168<br />
@@ -5407,7 +5586,7 @@ B 6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 522</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Langenhagen) über B 522 und L  382 (Langenhagener Straße), L 380 (Hannoversche Straße) bis Hansastraße (Firma Schenker),<br />
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Langenhagen) über B 522 und L 382 (Langenhagener Straße), L 380 (Hannoversche Straße) bis Hansastraße (Firma Schenker),<br />
 Rückfahrt: von Hansastraße über L 380 (Hannoversche Straße), L 382 (Langenhagener Straße), K 326 (Vinnhorster Straße) und B 522 bis A 2 (AS Langenhagen)</td>
 </tr>
 <tr class="even">
@@ -5429,7 +5608,7 @@ B 441</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Dortmund über B 6 bis A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Berlin</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Dortmund über B 6 bis A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Berlin</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
@@ -5457,7 +5636,7 @@ B 441</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 75</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Peine/Ost) über K 75 KVP<span id="FnR.F832460_60"></span><a href="#F832460_60" class="FnR">60</a></sup> 2. Ausfahrt, Ostrandstraße, L 321 (Woltorfer Straße) und Heisenbergstraße bis Lehmkuhlenweg 81, 31224 Peine</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Peine/Ost) über K 75 KVP<span id="FnR.F837982_59"></span><a href="#F837982_59" class="FnR">59</a></sup> 2. Ausfahrt, Ostrandstraße, L 321 (Woltorfer Straße) und Heisenbergstraße bis Lehmkuhlenweg 81, 31224 Peine</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 75</td>
@@ -5507,21 +5686,30 @@ K 15</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Braunschweig-Hafen) bis Anschluss Hansestraße bis Christian-Pommer-Straße 37, 38112 Braunschweig</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 214</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Braunschweig) über Watenbüttel, B 214 bis Ruhmrischkamp, 38179 Schwülper</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 134</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Lehrte-Ost) über K 134 (Mielestraße), Ostring bis Everner Straße 45, 31275 Lehrte</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 83<br />
 B 65</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Bad Eilsen) über B 83, B 65 bis LG Niedersachsen/Nordrhein-Westfalen</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 442</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße, Peugeotstraße bis Daimlerstraße, 31867 Lauenau</td>
-</tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 442</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße, Peugeotstraße bis Daimlerstraße, 31867 Lauenau</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 442</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße, Magirusstraße, Büssingstraße bis Daimlerstraße, 31867 Lauenau</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 441<br />
+K 344</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 2 (AS Wunstorf) über B 441, K 344/Adolf-Oesterheld-Straße bis Adolf-Oesterheld-Straße 28, 31515 Wunstorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 403<br />
@@ -5603,6 +5791,14 @@ K 15</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover/Anderten) über B 65, Höversche Straße bis Anderter Straße 99, 30559 Hannover</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, Kommunale Entlastungsstraße, Borsigring, Egestorffstraße bis Egestorffstraße 12, 31319 Sehnde</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, Schnedebruch bis Schnedebruch 12, 31319 Sehnde</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 209</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Bad Fallingbostel) über B 209 (Deiler Weg/Von-Siemens-Straße) bis Hartemer Weg 11, 29683 Bad Fallingbostel</td>
 </tr>
@@ -5660,6 +5856,17 @@ B 82</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Laatzen) über B 443, B 3, L 589, L 484, B 64, KVP Allersheimer Straße und Bülte bis Werner-von-Siemens-Straße, 37603 Holzminden</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 443<br />
+B 6<br />
+K 516</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Laatzen) über B 443, B 6, Helperder Straße, K 516, Am Teinkamp bis Am Teinkamp 7, 31157 Sarstedt</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 443<br />
+B 6</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Laatzen) über B 443, B 6, Siemensstraße, Leibnizstraße, Heinrich-Goebel-Straße bis Heinrich-Goebel-Straße 23A, 31180 Giesen</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 492</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hildesheimer Börde) über L 492 bis In den sieben Äckern 1, 31162 Bad Salzdetfurth – Groß Düngen</td>
 </tr>
@@ -5685,7 +5892,7 @@ B 82</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 381</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 7 (AS Großburgwedel) über L 381, Berkhopstraße, Raiffeisenstraße bis Raiffeisenstraße 14, 30938 Burgwedel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 7 (AS Großburgwedel) über L 381, Berkhopstraße, Raiffeisenstraße bis Raiffeisenstraße 14, 30938 Burgwedel</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 112</td>
@@ -5744,7 +5951,7 @@ K 36</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 3<br />
 K 36<br />
 K 37</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Göttingen, Florenz-Sartorius-Straße über K 36, K 37, Kreisverkehr B 3 bis A 7 (AS Göttingen-Holtensen)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Göttingen, Florenz-Sartorius-Straße über K 36, K 37, Kreisverkehr B 3 bis A 7 (AS Göttingen-Holtensen)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 30</td>
@@ -5763,12 +5970,12 @@ K 142</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65<br />
 L 382</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) bis Kleiner Holzhägen 2, 30559 Hannover</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) bis Kleiner Holzhägen 2, 30559 Hannover</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65<br />
 L 382</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) in Lohweg und Owiedenfeldstraße, 30559 Hannover</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) in Lohweg und Owiedenfeldstraße, 30559 Hannover</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 3<br />
@@ -5835,247 +6042,256 @@ L 132</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Achim-Ost) über L 156 (Max-Planck-Straße), 28832 Achim</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 167</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Achim-Nord) über L 167, Marie-Curie-Straße bis Industriegebiet Oyten, 28876 Oyten</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 171</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Verden-Ost) über L 171 bis Max-Planck-Straße, 27283 Verden (Aller)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 215<br />
 B 440<br />
 B 75</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Verden-Nord) über B 215, B 440, B 75 bis Hermann-Schlüter-Straße, 27356 Rotenburg (Wümme)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 215<br />
 B 75</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Verden-Nord) über B 215, B 75, Ernst-Rinck-Straße bis Karl-Göx-Straße, 27356 Rotenburg (Wümme)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 215<br />
 B 75<br />
 B 71</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Verden-Nord) über B 215, B 75, B 71, Luhner Weg bis Bremer Straße 17, 27356 Rotenburg (Wümme)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Verden-Nord) über B 215, B 75, B 71, Luhner Weg bis Bremer Straße, 17 27356 Rotenburg (Wümme)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Bremerhaven-Süd) über B 6 bis LG Niedersachsen/Bremen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 149</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Schwanewede) über L 149, KVP bis Hördorfer Weg 33, 27711 Osterholz-Scharmbeck</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 158</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Niedersachsen/Bremen über L 158 (Uphuser Heerstraße) auf A 1 (AS Uphusen/Bremen-Mahndorf)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 437<br />
 B 212</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Stotel) über B 437, B 212 bis Straße Meyers Hellmer, 26919 Brake</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 437<br />
 B 212</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Stotel) über B 437, B 212, Havendorfer Chaussee bis Am Wesertunnel, 26954 Nordenham</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 437<br />
 B 212</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Stotel) über B 437, B 212, Weserstraße, Otto-Hahn-Straße bis Max-Planck-Straße, 26919 Brake</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 149</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 27 (AS Schwanewede) über L 149 in Lise-Meitner-Straße, 28790 Schwanewede (Brundorf)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 72<br />
 B 69<br />
 B 214<br />
 B 239</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Filsum) über B 72, B 69, Vechta, B 214 Richtung Wetschen bis B 239 LG Niedersachsen/Nordrhein-Westfalen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 127<br />
 K 295</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Neuenkruge) über K 127, K 295 bis Edekastraße 1, 26215 Wiefelstede</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 24</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Westerstede-West) über L 24 bis Zum Heerenberg 16, 26655 Westerstede (Moorburg)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Westerstede) über Ammerlandallee bis Westersteder Straße 50, 26655 Westerstede</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Westerstede) über Ammerlandallee, Oldenburger Straße bis Torsholter Hauptstraße 11, 26655 Westerstede</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Westerstede/West bis Leerer Straße, Vosskamp bis Zum Heerenberg 16, 26655 Westerstede</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Oldenburg-Osternburg) über Müllersweg, Gerhard-Stalling-Straße, Georg-Böltz-Straße bis August-Wilhelm-Kühnholz-Straße 14 – 20, 26135 Oldenburg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 831<br />
 B 401</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Oldenburg/Eversten bis Anschluss B 401, L 831, Eschstraße bis Eschstraße 18, 26169 Friesoythe</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 401<br />
 K 343</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Oldenburg/B 401) über B 401 zu Kreuzung B 72/B 401 (Sedelsberg), weiter über B 401 und K 343 bis Interkommunales Industriegebiet c-Port am Küstenkanal</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Oldenburg/Osternburg) über Müllersweg, Gerhard-Stalling-Straße, Georg-Bölts-Straße, August-Wilhelm-Kühnholz-Straße, 26135 Oldenburg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 828</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AK Oldenburg-Ost) über A 29 bis AK Oldenburg-Nord, über A 293 bis AD Oldenburg-West, über A 28 bis AS Oldenburg-Eversten und L 828 (Hauptstraße) bis Industriestraße 45, 26188 Edewecht</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 866</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AK Oldenburg-Ost) über A 29 bis AS Oldenburg-Hafen und L 866 (Holler Landstraße) bis Stedinger Straße, 26135 Oldenburg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 75</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Dreieck Delmenhorst bis Anschluss B 75 bis LG Bremen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 226<br />
 L 888</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Hude bis K 226, Kimmer Landstraße (L 888), Nutteler Straße, Stedinger Weg, Bareler Straße, Alter Mühlenweg, Welsburger Damm, Schütteweg bis Schütteweg 1 – 3, 27777 Ganderkesee</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 212<br />
 L 887</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Ganderkesee/West) über B 212 (Gruppenbührener Straße), L 887 (Oldenburger Straße), Westtangente, Dehlthuner Straße bis Bergedorfer Straße 34, 27777 Ganderkesee</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Ganderkesee/West) über B 212 (Gruppenbührener Straße), L 887 (Oldenburger Straße), Westtangente, Dehlthuner Straße bis Bergedorfer Straße 34, 27777 Ganderkesee</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 887</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Ganderkesee/Ost) über Almsloher Straße, L 887 (Oldenburger Straße), Westtangente, Dehlthuner Straße bis Bergedorfer Straße 34, 27777 Ganderkesee</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 70<br />
 B 436</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Leer-Ost) über B 436, B 70 (Papenburger Straße), Südumgehung und Osseweg bis Ostermeedlandsweg 72 – 74, 26789 Leer</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 70<br />
 B 436</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Leer-Ost) über B 436, B 70 (Papenburger Straße) und Südumgehung bis Sägemühlenstraße 49, 26789 Leer</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 436<br />
 L 821</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Leer-Ost) über B 436 und L 821 (Maiburger Straße) bis Maiburger Straße 64, 26789 Leer</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 436</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Leer-Ost bis Anschluss B 436, Wehrden bis Wehrden 4, 26835 Hesel</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 72<br />
 B 436</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 bis Anschluss Filsum bis Anschluss B 72, B 436, Wehrden bis Wehrden 4, 26835 Hesel</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 815<br />
 L 831<br />
 K 137</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Neuenkruge) über K 137 (Haarenstrother Straße), L 815 (Oldenburger Straße), L 831 (Mühlenstraße), Reihdamm, Edewechter Straße, Melmweg und Burgfelder Straße bis Steinfeld 40, 26160 Bad Zwischenahn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 72<br />
 B 401<br />
 K 343</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 28 (AS Filsum) über B 72 bis Kreuzung B 72/B 401, weiter über B 401 und K 343 bis Interkommunales Industriegebiet c-Port am Küstenkanal</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 437<br />
 B 212</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreuzung B 437/B 212 über B 437, A 29 (AS Varel-Bockhorn), A 29 (AS Varel-Obenstrohe), Oldenburger Straße Richtung Neuenweg, Erwin-Hilbrink-Straße bis Aeropark 3, 26316 Varel</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 815</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 (AS Zetel) bis L 815 (Blauhander Straße und Oldenburger Damm) in Höhe Tankstelle rechts in Bahnhofstraße 13, 26452 Sande</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 847<br />
 L 871</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 (AS Großenkneten) über L 871 und L 847 bis Auf´m Halskamp 10, 49681 Garrel</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 211<br />
 B 212<br />
 B 437</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 bis Anschlusskreuz Oldenburg/Nord bis Anschluss B 211, B 212 bis Kreuzung B 212/B 437 und zurück</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 866</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 (AS Oldenburg-Hafen) bis L 866, Werrastraße bis Fulda Straße 6, 36135 Oldenburg</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 213<br />
 B 72<br />
 L 102</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 bis Anschluss Alhorn bis Anschluss B 213, B 72, B 213, L 102, Zuckerstraße, Industriestraße bis Schützenstraße, 49770 Herzlake</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 40</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Schüttorf) über L 40 bis Emslandstraße 28 (Industriegebiet Schüttorf), 48465 Schüttorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 30 (Schüttorf/Nord) über Euregiostraße bis Industriestraße 16, 48465 Schüttorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Emslandstraße 28, Schüttorf über Emslandstraße bis Emslandstraße 8, 48465 Schüttorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 26</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Gildehaus) über K 26 (Baumwollstraße), Amsterdamer Straße, Luxemburger Straße, Kopenhagener Straße bis Stockholmer Straße 40, 48455 Bad Bentheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 26</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 bis Anschluss Gildehaus bis Anschluss Baumwollstraße (K 26), Kreisverkehrsplatz 1. Ausfahrt, Holter Diek, Luxemburger Straße, Stockholmer Straße, Wiener Straße bis Wiener Straße 33, 48455 Bad Bentheim und zurück</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Gesmold) über Westerhausener Straße bis Im Gewerbepark 10, 49326 Melle</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 70</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Rheine-Nord) über B 70 bis LG Niedersachsen/Nordrhein-Westfalen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 70</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 bis Anschluss Rheine/Nord bis Anschluss B 70 bis LG Nordrhein-Westfalen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 91</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Melle-Ost) über L 91, Nachtigallenstraße, Maschweg, Anton-Schlecker-Straße nach 49324 Melle</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Melle-Ost) über Riemsloher Straße, Nachtigallenstraße bis Herrenteich 78, Melle</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 30 (AS Hasbergen-Gaste) bis Anschluss Rheiner Landstraße bis Averdiekstraße 26, 49078 Osnabrück</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 402<br />
 B 213</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 31 (AS Meppen-Nord) über B 402 bis B 213</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 402</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 31 (AS Meppen-Nord) über B 402 bis BG Deutschland/Niederlande</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 402<br />
+B 213</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 31 (AS Meppen-Nord) über B 402 bis B 213</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 210</td>
@@ -6183,299 +6399,304 @@ B 70</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 401/B 70 über B 70, Zum Hafen, Industriestraße bis Industriestraße 16, 26892 Dörpen</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 401<br />
+B 70</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 401/B 70 über B 70, Zum Hafen, Industriestraße bis Industriestraße 16, 26892 Dörpen</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65<br />
 B 218</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 33 bis Anschluss B 65, B 218 bis Venner Esch, 49179 Ostercappeln</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 33 (AS Osnabrück-Fledder) über Hannoversche Straße, Narupstraße, Karmanstraße bis VW-Werk, 49084 Osnabrück</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 33 (AS Osnabrück-Fledder) über Hannoversche Straße, Am Huxmühlenbach bis Hettlicher Masch 7, 49084 Osnabrück</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 33 (AS Dissen-Süd) über Versmolder Straße, Südring, Industriestraße, Am Hasenkamp bis Kampweg 7, 49201 Dissen am Teutoburger Wald</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 188<br />
 B 3</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 37 (AS Beinhorn) über B 3, B 188, Schafstallweg bis Straße Am Schlachtacker 50, 31311 Uetze</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 37 über B 6, Hermesallee, Karlsruher Straße bis Ulmer Straße 1, 30880 Laatzen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 618</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Salzgitter/Thiede) über L 618 (Eisenhüttenstraße) bis Heinrich-Büssing-Straße, 38239 Salzgitter-Watenstedt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Salzgitter-Lichtenberg/Ost) über K 1 bis K 30 (Theodor-Heuss-Straße), Salzgitter</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Salzgitter-Lichtenberg/West) über K 6, K 40 und K 1 bis K 30 (Theodor-Heuss-Straße), 38228 Salzgitter</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 79<br />
 K 11<br />
 K 42</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Braunschweig/Rautheim) über K 79 (Rautheimer Straße), K 11 (Helmstedter Straße), K 42 (Erzberg) bis Triftstraße, 38126 Braunschweig (Rautheim)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 79<br />
 K 11<br />
 K 42</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Braunschweig/Rautheim) bis Anschluss K 79 (Rautheimer Straße), K 11 (Helmstedter Straße), K 42 (Erzberg) bis Boltenberg 6, 38126 Braunschweig</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 114</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Sandkamp) über K 114 bis VW-Werk, 38440 Wolfsburg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 30</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Salzgitter-Watenstedt) über K 30 bis nach 38239 Watenstedt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 248<br />
 L 295</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Wolfsburg) über B 248, L 295, Heinenkamp bis Peter-Hurst-Straße 1, 38444 Wolfsburg (Hattdorf)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 295<br />
 L 294</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Wolfsburg) über L 295, L 294 bis Lehmkuhlenfeld, 38444 Wolfsburg/Hattdorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 39<br />
 L 618</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Salzgitter-Lebenstedt/Nord) über K 39 (Industriestraße Nord) bis L 618, Salzgitter</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 404<br />
 K 46</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Handorf) über B 404, K 46 bis Daimlerstraße 14, 21357 Bardowick</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 404</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 bis Anschluss Handorf bis Anschluss B 404 bis LG Schleswig-Holstein</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Seevetal/Maschen) über Winsener Straße, Unner de Bult, Maschener Straße bis Werkstraße 1, 21218 Seevetal OT Hittfeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 84</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AS Winsen-Ost) über K 84, Benzstraße, Opelstraße bis Opelstraße 5, 21423 Winsen (Luhe)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 (AD Maschen) bis AK Maschen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 39 bis Anschluss B 4, B 209 bis Am Alten Werk 56/58, 21406 Melbeck</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 211<br />
 B 212</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 293 auf B 211, B 212, Weserstraße bis Otto-Hahn-Straße, 26919 Brake</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 212<br />
 B 211</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 293 (AS Kreuz Oldenburg-Nord) über B 211 bis Kreuzung B 211/B 212, 26919 Brake</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 280 (AS Bunde/West) über Neuschanzer Straße bis Straße Bunde-West, 26831 Bunde</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
 L 383<br />
 K 102</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Kaltenweide) über L 190 bis Mellendorf, L 310 (Hartmannshof), L 383 (Wedemarkstraße – Bissendorfer Straße – Lindenstraße) und Wennebostel bis Am Krähenberg, 30900 Wedemark</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 380<br />
-L 382</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Engelbostel) bis Anschluss L 380, L 382, Schwabenstraße bis Münchner Straße 39, 30855 Langenhagen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Kaltenweide) über L 190 bis Mellendorf, L 310 (Hartmannshof), L 383 (Wedemarkstraße – Bissendorfer Straße – Lindenstraße) und Wennebostel bis Am Krähenberg, 30900 Wedemark</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 380<br />
+L 382</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Engelbostel) bis Anschluss L 380, L 382, Schwabenstraße bis Münchner Straße 39, 30855 Langenhagen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
 L 310<br />
 L 383<br />
 K 325<br />
 K 361</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Krähenberg 3, Wennebostel über L 383 (Lindenstraße – Bissendorfer Straße – Wedemarkstraße), L 310 (Hartmannshof), L 190 (Kaltenweider Straße, Langenhagener Straße), K 361 (Walsroder Straße) und K 325 (Reuterdamm) bis Milchstraße 1, 30916 Isernhagen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
-</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße) und L 190 bis Münchner Straße 46 oder Rehkamp 15, 30853 Langenhagen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Krähenberg 3, Wennebostel über L 383 (Lindenstraße – Bissendorfer Straße – Wedemarkstraße), L 310 (Hartmannshof), L 190 (Kaltenweider Straße, Langenhagener Straße), K 361 (Walsroder Straße) und K 325 (Reuterdamm) bis Milchstraße 1, 30916 Isernhagen</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
+</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße) und L 190 bis Münchner Straße 46 oder Rehkamp 15, 30853 Langenhagen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße), L 190 und Münchner Straße bis Kemptner Straße, 30855 Langenhagen</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße), Flughafenstraße, Evershorster Straße, Benkendorffstraße, Nordstraße bis Heinz-Peter-Piper-Straße 8, 30855 Langenhagen</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße), Flughafenstraße, Evershorster Straße, Benkendorffstraße, Nordstraße bis Heinz-Peter-Piper-Straße 8, 30855 Langenhagen</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
 K 325</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) bis Wagenzeller Straße, L 190 (Flughafenstraße), K 325 (Am Pferdemarkt) rechts bis Hanseatenstraße, 30853 Langenhagen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190<br />
 K 325</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Hannover-Flughafen) bis L 190 (Flughafenstraße), K 325 (Am Pferdemarkt) rechts bis Hanseatenstraße, 30853 Langenhagen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 380</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 (AS Engelbostel) über L 380 (Schulenburger Landstraße) und Hansastraße bis Stelinger Straße</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 190</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 bis Anschluss Hannover/Flughafen bis Anschluss L 190 (Wagenzeller Straße), Flughafenstraße, Everhorster Straße, Benkendorffstraße, Nordstraße bis Frachhof, 30855 Langenhagen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 352 bis Anschluss Hannover/Flughafen bis Anschluss L 190 (Wagenzeller Straße), Flughafenstraße, Everhorster Straße, Benkendorffstraße, Nordstraße bis Frachhof, 30855 Langenhagen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße, Schmalbachstraße, Porschestraße bis KT-Werk, 38112 Braunschweig</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße, Schmalbachstraße, Porschestraße bis KT-Werk, 38112 Braunschweig</td>
-</tr>
-<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Benzstraße und Hansestraße bis Gifhorner Straße, 38112 Braunschweig</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Benzstraße und Hansestraße bis Christian-Pommer-Straße, 38112 Braunschweig</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 26</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über K 26 (Hansestraße) bis Hansestraße 60, 38112 Braunschweig</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AK Braunschweig-Ölper) über A 392/AS Braunschweig-Hamburger Straße, Hamburger Straße bis VW-Werk, Braunschweig</td>
-</tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße bis VW-Werk Braunschweig, 38112 Braunschweig</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AK Braunschweig-Ölper) über A 392/AS Braunschweig-Hamburger Straße, Hamburger Straße bis VW-Werk, Braunschweig</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße bis VW-Werk Braunschweig, 38112 Braunschweig</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 36 (AD Vienenburg) über B 6 bis LG Niedersachsen/Sachsen-Anhalt</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 213</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 213 über Haselünner Straße, Ulanenstraße bis Friedrich-Ebert-Straße 128 – 130, 49811 Lingen (Ems)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 29 (AS Ahlhorn) über Cloppenburger Straße bis Lether Gewerbestraße gegebenenfalls Zeppelinring, 26197 Großenkneten (Ahlhorn)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65<br />
 B 3</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 65 über B 3, Weidetorkreisel (umrunden), B 3 bis A 37 und zurück</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Sarstedt, Helperder Straße 1 über B 6, Straße der Nationen und L 393 (Lissabonner Allee, Kronsbergstraße) bis Karlsruher Straße 14, 30880 Laatzen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6<br />
 B 65</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Sarstedt, Helperder Straße 1 über B 6 und B 65 (Südschnellweg, Frankfurter Allee) bis Göttinger Chaussee 83, 30459 Hannover/Oberricklingen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 516</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Sarstedt, Helperder Straße 1 über K 516 (Heiseder Straße) und K 260 (Hildesheimer Straße) bis Hildesheimer Straße 413, 30519 Hannover/Wülfel</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 213<br />
 L 55</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 213 über Boschstraße (Herzlake), L 55 (Holter Straße), KVP, Siemensstraße, L 55 bis B 213</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 213<br />
 L 55</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 213 über L 55 (Holter Straße, Herzlake), KVP, Siemensstraße, Löninger Straße bis B 213</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 218<br />
 K 165<br />
 L 77</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 218 über K 165, L 77 bis Robert-Bosch-Straße 4, 49565 Bramsche (Achmer)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 401<br />
 K 343</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreuzung B 72/B 401 (Sedelsberg) über B 401 und K 343 bis Interkommunalen Industriegebiet c-Port am Küstenkanal</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreuzung B 72/B 401 (Sedelsberg) über B 401 und K 343 bis Interkommunalen Industriegebiet c-Port am Küstenkanal</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 437<br />
 B 212<br />
 K 188</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 437 über B 212, Kreisstraße 188 (Lange Straße/Martin-Pauls-Straße) bis Werftstraße, 26954 Nordenham</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Bremen/Niedersachsen über Theodor-Barth-Straße bis Straße In den Ellern, 28832 Achim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 71<br />
 B 75</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Bremer Straße 17, 27356 Rotenburg (Wümme) über Luhner Weg, B 71, B 75, Ernst-Rinck-Straße bis Karl-Göx-Straße, 27356 Rotenburg (Wümme)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Bremen/Niedersachsen über Lilienthaler Allee, Dr.-Sasse-Straße bis Dr.-Sasse-Straße 31, 28865 Lilienthal</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 22</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Nordrhein-Westfalen über K 22, Grüner Weg bis Grüner Weg 4, 31603 Diepenau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Nordrhein-Westfalen bis Anschluss Lüchtringer Weg bis Dr.-Stiebel-Straße 33, 37603 Holzminden</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 435<br />
 B 238<br />
 B 83</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Nordrhein-Westfalen bis L 435 (Extertaler Straße), B 238, B 83 bis A 2 (AS Bad Eilsen)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 11, Autohof Apen/Remels, Ochsenkopfweg, Rudolf-Diesel-Straße, 26670 Uplengen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Melle, Spenger Straße 49 Richtung Melle-Bruchmühlen, Kreisverkehr, Spengerstraße, Osnabrücker Straße bis LG Niedersachsen/Nordrhein-Westfalen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kompletter Heinrich-Nordhoff-Ring, 30826 Garbsen</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 31 (AS Emden-West), Niedersachsenstraße, im Kreisverkehr 2. Ausfahrt, Niedersachsenstraße, rechts Heinrich-Nordhoff-Straße, links Eingang Industriepark; Im Industriepark Dieselstraße, Daimlerstraße, Wankelstraße, 26723 Emden</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 31 (AS Emden-West), Niedersachsenstraße, im Kreisverkehr 2. Ausfahrt, Niedersachsenstraße, rechts Heinrich-Nordhoff-Straße, links Eingang Industriepark; Im Industriepark Dieselstraße, Daimlerstraße, Wankelstraße, 26723 Emden</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 114<br />
 K 115</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Wolfsburg, VW-Werk bis K 114 (Nordstraße), K 115 (Tappenbecker Landstraße), Hafenstraße, Westrampe bis Bremerslust 1, 38442 Wolfsburg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Wolfsburg, VW-Werk bis K 114 (Nordstraße), K 115 (Tappenbecker Landstraße), Hafenstraße, Westrampe bis Bremerslust 1, 38442 Wolfsburg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">K 114</td>
-<td data-valign="top" data-charoff="50">von Wolfsburg, VW-Werk bis K 114 (Nordstraße), Weyhäuser Weg, Westrampe bis Bremerslust 1, 38442 Wolfsburg</td>
+<td data-valign="top" data-charoff="50">von Wolfsburg, VW-Werk bis K 114 (Nordstraße), Weyhäuser Weg, Westrampe bis Bremerslust 1, 38442 Wolfsburg</td>
 </tr>
 </tbody>
 </table>
@@ -6484,8 +6705,8 @@ Nachgeordnetes Streckennetz Nordrhein-Westfalen:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -6521,15 +6742,15 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heisenbergstraße von L 496 bis Röntgenstraße, 50169 Kerpen Rhein-Erft-Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heisenbergstraße von L 496 bis Röntgenstraße, 50169 Kerpen (Rhein-Erft-Kreis)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Röntgenstraße von Heisenbergstraße bis Röntgenstraße 32/34, 50169 Kerpen Rhein-Erft-Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Röntgenstraße von Heisenbergstraße bis Röntgenstraße 32/34, 50169 Kerpen (Rhein-Erft-Kreis)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 183</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 183 (Bonnstraße) von L 496 (Holzstraße), Frechen, bis Abzweig AS B 59/L 183 (Bonnstraße), 50259 Pulheim (Rhein-Erft-Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 183 (Bonnstraße) von L 496 (Holzstraße), Frechen, bis Abzweig AS B 59/L 183 (Bonnstraße), 50259 Pulheim (Rhein-Erft-Kreis)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 59</td>
@@ -6537,7 +6758,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Donatusstraße, von L 183 (Bonnstraße) bis Donatusstraße 150, 50259 Pulheim (Rhein-Erft-Kreis</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Donatusstraße, von L 183 (Bonnstraße) bis Donatusstraße 150, 50259 Pulheim (Rhein-Erft-Kreis)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6565,11 +6786,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 597</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 597 (Zum Habichtswald) von A 30 AS Lotte [13] bis K 81 (Industriestraße), 49492 Westerkappeln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 597 (Zum Habichtswald) von A 30 AS Lotte [13] bis K 81 (Industriestraße), 49492 Westerkappeln</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Industriestraße) von L 597 (Zum Habichtswald) bis Industriestraße 30, 49492 Westernkappeln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Industriestraße) von L 597 (Zum Habichtswald) bis Industriestraße 30, 49492 Westernkappeln</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 597</td>
@@ -6581,7 +6802,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heinrich-Steinmann-Straße von Frachtzentrum Flughafen bis L 84 (Kennedystraße) AS Flughafen, 51147 Köln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heinrich-Steinmann-Straße von Frachtzentrum Flughafen bis L 84 (Kennedystraße) AS Flughafen, 51147 Köln</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 84</td>
@@ -6601,7 +6822,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 von LG Niedersachsen/Nordrhein-Westfalen bis Abzweig B 482, Kreis Minden-Lübbecke</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 von LG Niedersachsen/Nordrhein-Westfalen bis Abzweig B 482, Kreis Minden-Lübbecke</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 482</td>
@@ -6633,7 +6854,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Huckarder Straße, von Königsbergstraße bis Abzweig L 609 (Huckarder Straße, 44147 Dortmund</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Huckarder Straße, von Königsbergstraße bis Abzweig L 609 (Huckarder Straße, 44147 Dortmund</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 609</td>
@@ -6641,7 +6862,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mallinckrodtstraße, Dortmund, von L 609 (Huckarder Straße) bis A 45 AS Dortmund-Hafen [4]</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mallinckrodtstraße, Dortmund, von L 609 (Huckarder Straße) bis A 45 AS Dortmund-Hafen [4]</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6661,7 +6882,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 5</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 5 von Thomas-Dachser-Straße bis Abzweig L 712n (Ostwestfalenstraße), 32107 Bad Salzuflen (Kreis Lippe)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 5 von Thomas-Dachser-Straße bis Abzweig L 712n (Ostwestfalenstraße), 32107 Bad Salzuflen (Kreis Lippe)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 712n</td>
@@ -6673,7 +6894,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 586</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 586 (Beckumer Straße – Stromberger Straße) von (Kellinghauser Straße) L 793 bis Abzweig Auf dem Tigge, 59302 Beckum (Kreis Warendorf)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 586 (Beckumer Straße – Stromberger Straße) von (Kellinghauser Straße) L 793 bis Abzweig Auf dem Tigge, 59302 Beckum (Kreis Warendorf)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6693,11 +6914,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gottfried-Schenker-Straße 1 bis Abzweig L 571 (Oerlingerstraße), 33758 Schloss Holte-Stukenbrock (Kreis Gütersloh)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gottfried-Schenker-Straße 1 bis Abzweig L 571 (Oerlingerstraße), 33758 Schloss Holte-Stukenbrock (Kreis Gütersloh)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 751</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 751 von Gottfried-Schenker-Straße bis A 33 AS Schloss Holte-Stukenbrock [22] (Kreis Gütersloh)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 751 von Gottfried-Schenker-Straße bis A 33 AS Schloss Holte-Stukenbrock [22] (Kreis Gütersloh)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6745,15 +6966,15 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Toulouser Allee von B 1 (Heinrich-Erhardt-Straße) bis Knoten Einfahrt P Hochschule Düsseldorf, 40476 Düsseldorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Toulouser Allee von B 1 (Heinrich-Erhardt-Straße) bis Knoten Einfahrt P Hochschule Düsseldorf, 40476 Düsseldorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Düsseldorfer Straße) von Heerdterbuschstraße bis Übergang L 137 (Burgunder Straße), 41460 Neuss</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Düsseldorfer Straße) von Heerdterbuschstraße bis Übergang L 137 (Burgunder Straße), 41460 Neuss</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Burgunder Straße), Neuss, bis Übergang L 137 (Kevelaerer Straße), 40549 Düsseldorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Burgunder Straße), Neuss, bis Übergang L 137 (Kevelaerer Straße), 40549 Düsseldorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
@@ -6761,7 +6982,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Düsseldorfer Straße – Willy-Brandt-Ring) von Heerdterbuschstraße bis Abzweig Floßhafenstraße, 41460 Neuss</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Düsseldorfer Straße – Willy-Brandt-Ring) von Heerdterbuschstraße bis Abzweig Floßhafenstraße, 41460 Neuss</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6769,7 +6990,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Josef-Kardinal-Frings-Brücke) von Übergang L 137 (Willy-Brandt-Ring)/Abzweig Stresemannallee, Neuss, bis Übergang B 326 (Südring)/Abzweig Völklinger Straße, 40219 Düsseldorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Josef-Kardinal-Frings-Brücke) von Übergang L 137 (Willy-Brandt-Ring)/Abzweig Stresemannallee, Neuss, bis Übergang B 326 (Südring)/Abzweig Völklinger Straße, 40219 Düsseldorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 326</td>
@@ -6793,7 +7014,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 353</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 353 (Berghauser Straße/Winkelsweg) von A 59 AS Richrath [24] bis L 403 (Schneiderstraße), 40764 Langenfeld (Kreis Mettmann)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 353 (Berghauser Straße/Winkelsweg) von A 59 AS Richrath [24] bis L 403 (Schneiderstraße), 40764 Langenfeld (Kreis Mettmann)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -6953,7 +7174,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 575</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 575 (Legdener Straße) von A 31 AS Legden/Ahaus [32] bis Abzweig L 570 (Schumacherring)/Übergang L 570 (Adenauerring), 48683 Ahaus (Kreis Borken)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 575 (Legdener Straße) von A 31 AS Legden/Ahaus [32] bis Abzweig L 570 (Schumacherring)/Übergang L 570 (Adenauerring), 48683 Ahaus (Kreis Borken)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 570</td>
@@ -7020,1348 +7241,1364 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hoferweg 10 bis K 3 (Geilenkirchener Straße – Am Hanbusch – Birgdener Straße), 52538 Gangelt (Kreis Heinsberg)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 3</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 3 (Geilenkirchener Straße – Am Hanbusch – Birgdener Straße) von Hoferweg bis Abzweig L 47 (Karl-Arnold-Straße), 52511 Geilenkirchen-Gillrath (Kreis Heinsberg)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 von A 46 AS Heinsberg [4] bis A 44 AS Aldenhoven [6], 52457 Aldenhoven</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 47</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 47 (Karl-Arnold-Straße) von K 3 (Birgdener Straße) bis Abzweig B 56, 52511 Geilenkirchen (Kreis Heinsberg)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 47 (Karl-Arnold-Straße) von B 56 bis K 3 (Birgdener Straße), 52511 Geilenkirchen</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 von L 47 (Karl-Arnold-Straße) bis A 46 AS Heinsberg [4] im Kreis Heinsberg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K3</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 3 (Birgdener Straße – Am Hanbusch – Geilenkirchener Straße) von L 47 (Karl-Arnold-Straße) bis Hoferweg, 52538 Gangelt</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hoferweg von K 3 (Geilenkirchener Straße) bis Hoferweg 10, 52538 Gangelt</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rather Straße 51 von Daimler-Werk bis Abzweig B 1 (Heinrich-Erhardt-Straße), 40476 Düsseldorf</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Heinrich-Erhardt-Straße) von L 56 (Ulmenstraße) bis Abzweig B 1 (Nördlicher Zubringer), 40468 Düsseldorf</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Nördlicher Zubringer – Grashof Straße – Heinrich-Erhardt-Straße – Johannstraße) von A 52 (Übergang A 52/B 1) bis B 7 (Uerdinger Straße), 40468 Düsseldorf</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Nördlicher Zubringer) von B 1 (Heinrich-Erhardt-Straße) bis A 52 (Ausbauende), 40468 Düsseldorf-Mörsenbroich</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 (Brüsseler Straße) von Übergang A 52 AS Büderich [14] bis Übergang B 1 (Heinrich-Erhardt-Straße)/L 56 (Ulmenstraße), 40468 Düsseldorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 56</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 56 (Ulmenstraße) von B 1 (Heinrich-Erhardt-Straße) bis Ulmenstraße 275, 40468 Düsseldorf-Unterrath</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Gladbecker Straße) von A 42 AK/AS Essen-Nord [13] bis Vogelheimer Straße, 45326 Essen</td>
-</tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 64 (Vogelheimer Straße) von B 224 (Gladbecker Straße) bis Abzweig Hafenstraße, 45356 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße (L 64) von Vogelheimer Straße bis Hafenstraße 70, 45356 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Daniel-Eckhardt-Straße, von Abzweig B 224 (Gladbecker Straße) bis Übergang Am Stadthafen, 45356 Essen-Vogelheim</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Stadthafen, von Daniel-Eckhardt-Straße bis Abzweig Westuferstraße, 45356 Essen-Bergeborbeck</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westuferstraße, von Abzweig Am Stadthafen bis Westuferstraße 7, 45356 Essen-Bergeborbeck</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Daniel-Eckhardt-Straße von Abzweig Hausnummer 19 bis Hausnummer 7, 45356 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von A 44 AS Alsdorf [5b] bis Abzweig K 10 (Mariadorfer Straße), 52249 Eschweiler (Städteregion Aachen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 10</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 10 (Mariadorfer Straße) von L 240 bis Mariadorfer Straße 1, 52249 Eschweiler (Städteregion Aachen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Hahn-Straße 5 bis Abzweig Alfred-Nobel-Straße, 59423 Unna (Kreis Unna)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alfred-Nobel-Straße, von Otto-Hahn-Straße bis Abzweig Max-Planck-Straße, 59423 Unna (Kreis Unna)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Max-Planck-Straße, von Alfred-Nobel-Straße bis Abzweig L 679 (KV), 59423 Unna (Kreis Unna)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 679</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 679 von Max-Planck-Straße über B 233 bis A 44 AS Unna-Ost [53] (Nord)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von A 44 AS Mönchengladbach-Ost [21] bis Abzweig K 6 (Krefelder Straße), 41066 Mönchengladbach-Neuwerk</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 6</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 6 (Krefelder Straße) von B 57 bis Krefelder Straße 845, 41066 Mönchengladbach-Neuwerk</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 390</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 390 von B 57/K 6 (Krefelder Straße) bis A 52 AS Mönchengladbach-Neuwerk [9], 41066 Mönchengladbach-Neuwerk</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 370</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 370 (Stadtwaldstraße) von A 61 AS Mönchengladbach-Rheydt [12] bis Abzweig Erkelenzer Straße, 41179 Mönchengladbach-Rheindahlen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Erkelenzer Straße, von L 370 (Stadtwaldstraße) bis Erkelenzer Straße 50, 41179 Mönchengladbach-Rheindahlen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße 13 bis Abzweig K 23 (Altenseelbacher Weg), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 23</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Altenseelbacher Weg) von Benzstraße bis Abzweig L 722 (Kölner Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Kölner Straße) von K 23 (Altenseelbacher Weg) bis Abzweig L 531 (Frankfurter Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 531</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 531 (Kölner Straße) von L 531 (Frankfurter Straße) bis Abzweig L 722 (Wildener Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Wildener Straße) von L 531 (Kölner Straße), 57290 Neunkirchen, bis Übergang L 722 (Freier Grunder Straße), 57234 Wilnsdorf (Kreis Siegen-Wittgenstein)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Freier Grunder Straße) von Übergang L 722 (Wildener Straße), 57234 Wilnsdorf bis A 45 AS Wilnsdorf [23]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brauckstraße 51 bis Abzweig Brauckstraße, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brauckstraße von L 660 (Dortmunder Straße) bis Kreisverkehr Friedrich-Ebert-Straße, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Friedrich-Ebert-Straße von Kreisverkehr Brauckstraße bis Friedrich-Ebert-Straße 87, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 660</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 660 (Dortmunder Straße) von Brauckstraße bis A 448 AS Witten-Annen [45]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 660</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 660 (Dortmunder Straße) von A 45 AS Witten-Annen [45] bis Abzweig Salinger Feld, 58454 Witten</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16c, 58454 Witten</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Waldheimstraße 8 bis Abzweig B 237 (Kölner Straße), 58566 Kierspe (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 237</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 237 (Kölner Straße) von Waldheimstraße bis Abzweig B 54 (Volmestraße), 58566 Kierspe (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Volmestraße) von B 237 (Kölner Straße), Kierspe, bis A 45 AS Meinerzhagen [16]/L 539, 58540 Meinerzhagen (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rudolf-Diesel-Straße, ab Abzweig Robert-Bosch-Straße bis Abzweig K 42 (Rhynerner Straße), 59199 Bönen (Kreis Unna)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 42</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 42 (Rhynerner Straße) von Rudolf-Diesel-Straße bis Abzweig L 665 (Petkumer Straße)/A 2 AS Bönen [17] (Süd), 59199 Bönen (Kreis Unna)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 665</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 665 (Petkumer Straße) von K 42 (Rhynerner Straße) bis A 2 AS Bönen [17] (Nord), 59199 Bönen (Kreis Unna)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Derner Straße – Bornstraße) von Feineisenstraße/Bayrische Straße bis Abzweig Eisenstraße, 44329 Dortmund</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Eisenstraße, von L 684 (Bornstraße) bis Eisenstraße 149, 44145 Stadt Dortmund</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Feineisenstraße 9 bis Abzweig L 684 (Derner Straße), 44339 Dortmund</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Derner Straße) von Feineisenstraße bis Übergang L 657 (Walther-Kohlmann-Straße), 44329 Dortmund</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 657</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 657 (Walther-Kohlmann-Straße) ab Übergang L 684 (Derner Straße) bis Abzweig Kemminghauser Straße, 44329 Dortmund</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Walther-Kohlmann-Straße) von Kemminghauser Straße bis Abzweig B 236, 44329 Dortmund</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 von L 684 (Walther-Kohlmann-Straße), Dortmund, bis A 2 AS Dortmund-Nordost [13]</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 221</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 221 von A 61 AS Kaldenkirchen [2], Nettetal, bis A 40 AS Straelen [2], 47669 Straelen (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Deller Weg von B 221 bis Abzweig Am Hotschgraf, 41334 Nettetal-Leuth (Kreis Viersen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hotschgraf, von Deller Weg bis Am Hotschgraf 21, 41334 Nettetal-Leuth (Kreis Viersen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Herrenpfad-Süd 34 bis Abzweig An der Landwehr, 41334 Nettetal-Kaldenkirchen (Kreis Viersen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Landwehr, von Herrenpfad-Süd bis Abzweig B 221 (Leuther Straße)/A 61 AS Kaldenkirchen [2], Nettetal-Kaldenkirchen (Kreis Viersen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Marie-Curie-Straße, von Marie-Curie-Straße 3 bis Abzweig L 566 (Steinfurter Straße), 48599 Gronau (Kreis Borken)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 566</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 566 (Steinfurter Straße) von Marie-Curie-Straße bis Abzweig B 54, 48599 Gronau (Kreis Borken)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 von L 566 (Steinfurter Straße) über A 31 AS Gronau/Ochtrup [30] bis A 1 AK Münster Nord [77]</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Pamplonastraße, von Pamplonastraße 1 (Firma Hartmann International) bis Abzweig L 755 (Borchener Straße), 33106 Paderborn</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 755</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 755 (Borchener Straße) von Abzweig Pamplonastraße bis A 33 AS Paderborn-Mönkeloh [28], 33106 Paderborn</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carl-Benz-Ring bis Abzweig L 263 (An der Patria/Otto-Hahn-Allee), 50374 Erftstadt (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 263</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 263 (An der Patria) von Carl-Benz-Ring/Otto-Hahn-Allee bis Abzweig B 265 (Erper Straße), 50374 Erftstadt (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 265</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 265 (Erper Straße) von L 263 (An der Patria) bis A 1/A 61 AS Erftstadt [108]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Aachener Straße, von Aachener Straße 1 – 5 bis Abzweig B 56 (Römerstraße – Jülicher Straße), 52382 Niederzier-Krauthausen (Kreis Düren)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 (Jülicher Straße) von Aachener Straße, Niederzier-Krauthausen, bis A 4 AS Düren [7]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ossenbruch bis Abzweig Dechant-Sprünken-Straße, 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dechant-Sprünken-Straße, von Ossenbruch bis Abzweig K 16 (Weseler Straße), 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 16 (Weseler Straße) von Dechant-Sprünken-Straße bis Abzweig B 220 (‘s Heerenberger Straße), 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 220</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 220 (‘s Heerenberger Straße) von K 16 (Weseler Straße) bis A 3 AS Emmerich [3]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Essener Straße) von A 2 AS Essen/Gladbeck [5] bis A 52 AS Gelsenkirchen-Buer-West [42]</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 777</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 777 (Kanal Straße) von A 30/B 611 AS Gohfeld [31] bis Abzweig L 772 (Edinghausener Straße), 32545 Bad Oeynhausen (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mindener Straße von L 772 (Edinghauser Straße) bis Übergang L 546 (Vlothoer Straße), 32545 Bad Oeynhausen (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 546</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 546 (Vlothoer Straße) von Mindener Straße bis A 30 AS Bad-Oeynhausen-Ost [34]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Scharnhölzstraße, von Scharnhölzstraße 340, Bottrop, über Beisenstraße bis A 2 AS Gladbeck-Ellinghorst [4]</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Gewerbepark, von Scharnhölzstraße bis Abzweig B 224 (Braukstraße – Essener Straße), 46240 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Weidkamp, von Weidkamp 230 bis Abzweig K 13 (Weidkamp), 45356 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 13</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 13 (Weidkamp) von Weidkamp bis Abzweig L 631 (Bottroper Straße), 45356 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 631</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 631 (Bottroper Straße) von K 13 (Weidkamp), Essen, über L 631 (Borbecker Straße) bis A 42 AS Bottrop Süd [12], 46242 Bottrop</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 631</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 631 (Essener Straße – Freiherr-vom-Stein-Straße – Friedrich-Ebert-Straße – Hans-Sachs-Straße – Kirchhellener Straße), von A 42 AS Bottrop Süd [12] bis A 2 AS Bottrop [3], 46236 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 445</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 445 (Essener Straße) von L 631 (Essener Straße) bis Abzweig Am Rhein-Herne-Kanal, 46236 Bottrop</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Friedrich-Ebert-Straße von Abzweig L 631 (Friedrich-Ebert-Straße) bis Übergang Bahnhofstraße, 46236 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße von Übergang Friedrich-Ebert-Straße bis Abzweig Gohrweide, 46238 Bottrop</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gohrweide von Abzweig Bahnhofstraße bis Gohrweide 27, 46238 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hauptbahnhof, von L 631 (Essener Straße) bis Übergang Spitzwegstraße, 46242 Bottrop</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Spitzwegstraße, von Am Hauptbahnhof bis Übergang Bahnhofstraße, 46242 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße, von Übergang Spitzwegstraße bis Abzweig Friedrich-Ebert-Straße/Bahnhofstraße, 46238 Bottrop</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Rhein-Herne-Kanal von L 445 (Essener Straße) bis Am Rhein-Herne-Kanal 5, 46242 Bottrop</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ruhrglasstraße, von Ruhrglasstraße 72 bis Abzweig Carnaperhof, 45329 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carnaperhof, von Ruhrglasstraße bis Abzweig L 641 (Arenbergstraße), 45329 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 641</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 641 (Arenbergstraße) von Carnaperhof bis Abzweig B 224 (Braukstraße), 45329 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Braukstraße – Gladbecker Straße) von L 641 (Arenbergstraße) bis A 42 AK/AS Essen-Nord [13]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Essener Straße) von A 2 AS Essen/Gladbeck [5] bis A 52 AS Gelsenkirchen-Buer-West [42]</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veldener Straße, von Veldener Straße 121 bis Abzweig Fritz-Erler-Straße, 52349 Düren (Kreis Düren)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fritz-Erler-Straße, von Veldener Straße über Eisenbahnstraße bis Abzweig B 56 (Schoellerstraße), 52349 Düren (Kreis Düren)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 (Schoellerstraße) von Eisenbahnstraße bis A 4 AS Düren [6], 52351 Düren (Kreis Düren)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Deutscher Ring, von Deutscher Ring 30 bis Abzweig B 7 (Varresbecker Straße), 42327 Wuppertal-Varresbeck</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 (Varresbecker Straße) von Deutscher Ring bis Abzweig Nützenberger Straße, 42115 Wuppertal-Varresbeck</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nützenberger Straße, von Varresbecker Straße bis A 46 AS Wuppertal-Varresbeck [32], 42115 Wuppertal-Varresbeck</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vogelsanger Weg, von Vogelsanger Weg 155 bis Abzweig B 1 (Nördlicher Zubringer), 40470 Düsseldorf-Mörsenbroich</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 (Ostring – Quernheimer Straße – Niedringshauser Straße – Berliner Straße – Herforder Straße – Bremer Straße – Neuer Weg) von A 30 AS Kirchlengern [29] bis L 770 (Osnabrücker Straße), 32339 Espelkamp</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 770</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 770 (Osnabrücker Straße) von B 239 (Neuer Weg) bis L 771 (Diepenauer Straße), 32369 Rahden</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 771</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 771 (Diepenauer Straße) von L 770 (Osnabrücker Straße) bis Landesgrenze Niedersachsen, 32369 Rahden</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 (Mindener Straße – Lindenstraße) von B 239 (Berliner Straße) bis K 56 (Isenstedter Straße), 32312 Lübbecke</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 56</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 56 (Isenstedter Straße – Stukendamm – Gehlenbecker Straße – Isenstedter Straße) von B 65 (Lindenstraße) bis L 918 (Isenstedter Straße), 32339 Espelkamp</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 918</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 918 (Isenstedter Straße) von K 56 (Isenstedter Straße) bis K 81 (Isenstedter Straße), 32339 Espelkamp</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Isenstedter Straße) von L 918 (Isenstedter Straße) bis Brandenburger Ring, 32339 Espelkamp</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brandenburger Ring von K 81 (Isenstedter Straße) bis Brandenburger Ring 2-4, 32339 Espelkamp</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Isenstedter Straße) von Brandenburger Ring bis Übergang L 918 (Beuthener Straße), 32339 Espelkamp (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 918</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 918 (Isenstedter Straße) von Übergang K 81 (Isenstedter Straße) bis Übergang K 56 (Isenstedter Straße), 32339 Espelkamp (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 56</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 56 (Isenstedter Straße – Gehlenbecker Straße – Stukendamm – Isenstedter Straße) von Übergang L 918 (Isenstedter Straße) bis Abzweig B 65 (Lindenstraße), 32312 Lübbecke (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 (Lindenstraße) von K 56 (Isenstedter Straße) bis B 239 (Berliner Straße), 32312 Lübbecke (Kreis Minden-Lübbecke)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 (Berliner Straße) von B 65 (Lindenstraße) bis A 30 AS Kirchlengen [29], 32278 Kirchlengen (Kreis Herford)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Phönixstraße, von Phönixstraße 20 über Zur Tomberger Mühle bis Abzweig K 24 (Roitzheimer Straße/Palmersheimer Straße), 53881 Euskirchen (Kreis Euskirchen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 24</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 24 (Roitzheimer Straße/Palmersheimer Straße) von Zur Tomberger Mühle bis Abzweig L 210, 53879 Euskirchen (Kreis Euskirchen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 210</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 210 von K 24 (Roitzheimer Straße/Palmersheimer Straße) bis Abzweig L 182, 53879 Euskirchen (Kreis Euskirchen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 182</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 182 von L 210 über L 192 bis Abzweig L 281, 53879 Euskirchen (Kreis Euskirchen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Silberberg von L 182 bis Am Silberberg 3, 53881 Euskirchen (Kreis Euskirchen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 281</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 281 von L 192 bis Abzweig L 118 (Herseler Straße – Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 118</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 118 (Roisdorfer Straße) von L 281 bis A 555 AS Bornheim [5b], Rhein-Sieg-Kreis</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 62 (Hüttentalstraße) von LG Rheinland-Pfalz/NRW im Kreis Siegen-Wittgenstein bis Abzweig AS Siegen-Rinsenau (B 62 – L 531), 57072 Siegen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 62 von B 62 (Hüttentalstraße) bis A 45 AS Siegen [21], 57072 Siegen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lise-Meitner-Straße, von Lise-Meitner-Straße 3 bis Übergang Von-Siemens-Straße, 48691 Vreden (Kreis Borken)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von-Siemens-Straße, von Übergang Lise-Meitner-Straße bis Abzweig K 24 (Winterswyker Straße), 48691 Vreden (Kreis Borken)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 24</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 24 (Winterswyker Straße) von Von-Siemens-Straße bis Abzweig L 608 (Ringstraße), 48691 Vreden (Kreis Borken)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 608</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 608 (Ringstraße) von Winterswyker Straße bis Abzweig B 70, 48691 Vreden (Kreis Borken)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 525</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 525 von A 31 AS Gescher/Coesfeld [3] bis Abzweig B 474, 48653 Coesfeld (Kreis Coesfeld)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 474</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 474 von Abzweig B 525 bis A 43 AS Dülmen [3], 48249 Dülmen (Kreis Coesfeld)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 884</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 884 (Kappenberger Damm) von A 1 AS Münster-Hiltrup [79a] bis Abzweig Kreisverkehr Kopenhagener Straße, 48163 Münster-Hiltrup</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kopenhagener Straße, von Kreisverkehr L 884 (Kappenberger Damm) bis Abzweig Kreisverkehr L 885 (Wiedaustraße), 48163 Münster-Hiltrup</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 885</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 885 (Wiedaustraße) von Kreisverkehr Kopenhagener Straße bis Übergang Kreisverkehr L 885 (Amelsbürener Straße), 48163 Münster-Hiltrup</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 885</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 885 (Amelsbürener Straße) von Kreisverkehr L 885 (Wiedaustraße) bis Abzweig Kreisverkehr K 11 (Hansastraße), 48165 Münster-Hiltrup</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Hansastraße) von Kreisverkehr L 885 (Amelsbürener Straße) bis Abzweig Fuggestraße (Hansestraße 6), 48165 Münster-Hiltrup</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße 119 (K 17) bis Übergang K 17 (Johannes-Rau-Straße), 59067 Hamm</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 17 (Johannes-Rau-Straße) ab Übergang K 17 (Hafenstraße) bis Kreisverkehr (KV) K 17 (Johannes-Rau-Straße)/L 881 (Zum Torksfeld), 59077 Hamm</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 17 (Johannes-Rau-Straße) ab KV K 17/L 881 bis Abzweig L 736 (Dortmunder Straße), 59077 Hamm</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 736</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dortmunder Straße, ab Abzweig K 17 (Johannes-Rau-Straße) bis Abzweig A 1 AS Hamm/Bergkamen [81], 59077 Hamm</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 18</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 18 von A 57 AS Dormagen [25] (südliche Zufahrt) bis Alte Heerstraße 1 (Chempark Tor 14), 41540 Dormagen (Rhein-Kreis-Neuss)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Heerstraße, von Alte Heerstraße 1 (Chempark Tor 14) bis A 57 AS Dormagen [25] (nördliche Zufahrt), 41540 Dormagen (Rhein-Kreis-Neuss)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hegestück (K 16) von Hegestück 30 bis Abzweig K 16 (Am Großen Steich), 58640 Iserlohn (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 16 (Am Großen Teich) von K 16 (Hegestück) bis Abzweig L 680 (Sümmerner Straße), 58540 Iserlohn (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 680</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 680 (Sümmerner Straße) von K 16 (Am Großen Teich) bis Abzweig B 233 (Baarstraße – Barendorfer Straße), 58540 Iserlohn (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Baarstraße – Barendorfer Straße) von L 680 (Sümmerner Straße) bis Abzweig B 233 (Seilerstraße), 59636 Iserlohn (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Seilerstraße) von B 233 (Baarstraße), Iserlohn bis A 46 AS Iserlohn-Seilersee [48]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Barendorfer Straße – Kalthofer Straße) von L 680 (Simmerner Straße) bis Abzweig Kreisverkehr B 233 (Drüpplingser Straße)/In der Helle, 58640 Iserlohn (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Drüpplingser Straße) von Kreisverkehr B 233 (Kalthofer Straße)/In der Helle in Iserlohn bis Abzweig Kreisverkehr B 233 (Gruländer Straße)/B 515 (Provinzialstraße), 58708 Menden (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Unnaer Straße) von Kreisverkehr B 233 (Gruländer Straße)/B 515 (Provinzialstraße), Menden, bis Abzweig B 233 (BAB Zubringer A 44), 59427 Unna (Kreis Unna)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (BAB Zubringer A 46) von B 233 (Unnaer Straße) bis Abzweig A 44 AS Unna-Ost [53], Kreis Unna</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 288</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 288 (Berliner Straße) von A 57 AS Krefeld- Zentrum [13] bis Abzweig Floßstraße, 47829 Krefeld-Uerdingen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Floßstraße, von B 288 (Berliner Straße) bis Abzweig L 443 (Düsseldorfer Straße), 47809 Krefeld-Uerdingen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Düsseldorfer Straße) von Floßstraße bis Abzweig Hafenstraße, 47809 Krefeld-Linn</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße, von L 443 (Düsseldorfer Straße) bis Abzweig Westpreußenstraße, 47809 Krefeld-Linn</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westpreußenstraße, von Hafenstraße bis Abzweig Märkische Straße, 47809 Krefeld-Linn</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Märkische Straße, von Westpreußenstraße bis Märkische Straße 10, 47809 Krefeld-Linn</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Düsseldorfer Straße) von Hafenstraße bis Übergang L 137 (Mündelheimer Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Mündelheimer Straße) von Übergang L 443 (Düsseldorfer Straße) bis Abzweig B 57 (Linner Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 (Linner Straße) von L 137 (Mündelheimer Straße) bis Abzweig B 288 (Berliner Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 288</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 288 (Berliner Straße) von Linner Straße bis A 57 AS Krefeld-Zentrum [13], Krefeld (Rückweg)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 239</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 239 (Blyth-Valley-Ring) von A 52 AS Ratingen-Tiefenbroich [24] bis Abzweig K 2 (Jägerhofstraße), 40878 Ratingen (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 2 (Jägerhofstraße) von L 239 (Blyth-Valley-Ring) bis Abzweig K 2 (Am Roten Kreuz), 40880 Ratingen (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 2 (Am Roten Kreuz) von K 2 (Jägerhofstraße) bis Abzweig Harkortstraße, 40880 Ratingen (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Harkortstraße, von K 2 (Am Roten Kreuz) bis Harkortstraße 60, 40880 Ratingen (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Kölner Straße) von A 52 AS Breitscheid [25] bis Abzweig K 19 (Lintorfer Weg), 40885 Ratingen-Breitscheid (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 19 (Lintorfer Weg) von B 1 (Kölner Straße) bis Übergang K 19 (Breitscheider Weg), 40885 Ratingen-Lintfort (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 19</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 19 (Breitscheider Weg) von Übergang K 19 (Lintorfer Weg) bis Breitscheider Weg 117, 40885 Ratingen-Lintfort (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vömmelbach, von Vömmelbach 6 bis Abzweig Ohler Weg, 58553 Halver (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ohler Weg, von Vömmelbach bis Abzweig L 892 (Heerstraße), 58553 Halver (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 892</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 892 (Heerstraße) von Ohler Weg bis Abzweig B 54 (Volmestraße), 58553 Halver (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Volmestraße) von L 892 (Heerstraße) bis Abzweig B 229 (Talstraße), 58553 Halver (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 229</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 229 (Talstraße) von B 54 (Volmestraße) bis Abzweig L 561 (Herscheider Landstraße), 58511 Lüdenscheid (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 229</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 229 (Bräuckenstraße) von L 561 (Herscheider Landstraße) bis Abzweig L 691 (Werdohler Landstraße), 58513 Lüdenscheid (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 691</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 691 (Werdohler Landstraße) von B 229 (Bräuckenstraße) bis Abzweig L 655 (Brunscheider Straße), 58511 Lüdenscheid (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 655</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 655 (Brunscheider Straße) von L 691 (Werdohler Landstraße) bis A 45 AS Lüdenscheid [14], 58513 Lüdenscheid (Märkischer Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 561</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 561 (Herscheider Landstraße) von B 229 (Talstraße – Bräuckenstraße) über KV L 694/L 696 bis A 45 AS Lüdenscheid-Süd [15], 58511 Lüdenscheid (Märkischer Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 9 von A 57 AS Goch [3] bis A 40 AS Kerken [6] im Kreis Kleve</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 491</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 491 von B 9 bis Abzweig L 361 (Walbecker Dyck), 47623 Kevelaer (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 361</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 361 (Walbecker Dyck) von L 491 bis An der Klus 46, 47608 Geldern (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Beisenstraße von A 2 AS Gladbeck-Ellinghorst [4] bis Abzweig L 511 (Bottroper Straße), 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 511</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 511 (Bottroper Straße) von Beisenstraße bis LKW-Zufahrt Firma Rockwool, 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 4 (Rockwoolstraße) von L 511 (Bottroper Straße) bis Rockwoolstraße 37 (LKW-Zufahrt Firma Rockwool), 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Robert-Bosch-Straße von Robert-Bosch-Straße 1 bis Abzweig Alexander-Bell-Straße, 53332 Bornheim (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alexander-Bell-Straße von L 183 bis L 118 (Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 183</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 183 von Alexander-Bell-Straße bis Abzweig L 118 (Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 546</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 546 von A 30 AS Bruchmühlen [26] bis LG Niedersachsen (Kreis Herford)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von A 33 AS Paderborn-Schloß Neuhaus [25] bis Abzweig B 64/B 61/K 9, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von B 64/B 61/K 9 bis A 2 AS Rheda-Wiedenbrück [23], 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von A 2 AS Rheda-Wiedenbrück [23] bis Abzweig K13/Schomäckerstraße, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schomäckerstraße von B 64 bis Abzweig Am Hanewinkel, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hanewinkel von Schomäckerstraße bis Übergang Paul-Rippert-Straße, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Paul-Rippert-Straße von Am Hanewinkel bis Paul-Rippert-Straße 2 – 8, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 61</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 61 (Bielefelder Straße) von Holunderstraße bis Abzweig B 64, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Holunderstraße, von B 61 (Bielefelder Straße) bis Abzweig Pilgerpatt, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Pilgerpatt, von Holunderstraße bis Pilgerpatt 10, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 9</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 9 (Am Postdamm) von B 64 bis Abzweig K 3 (Kapellenstraße), 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kupferstraße, von K 9 (Am Postdamm) bis Kupferstraße 40, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 3</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 3 (Kapellenstraße) von Am Postdamm bis Stahlstraße, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stahlstraße, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 476</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 476 von A 33 AS Borgholzhausen [15] bis Abzweig Stockheimer Straße, 33775 Versmold (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stockheimer Straße, von B 476 bis Abzweig Bockhorster Landweg, 33775 Versmold (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bockhorster Landweg, von Stockheimer Straße bis Bockhorster Landweg 31, 33775 Versmold (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ravenna-Park, von Ravenna-Park 1 (Höhe Patthorster Straße) bis Abzweig KVP L 756, 33790 Halle/Westfalen (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 756</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 756 über zwei KVP bis A 33 AS Künsebeck [17], 33790 Halle/Westfalen (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 568</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 568 von B 64 bis Abzweig In der Mark (Werkszufahrt), 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">In der Mark vom Abzweig L 568 (Gütersloher Straße) bis Werkstor, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gutenbergstraße, von Gutenbergstraße 9 bis Abzweig K 54 (Robert-Bosch-Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 54 (Robert-Bosch-Straße) von Gutenbergstraße bis Abzweig K 53 (Reckenfelder Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 53</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 53 (Reckenfelder Straße – Lerchenfeld – Taubenstraße – Silberweg) von K 54 bis Abzweig L 583 (Neuenkirchener Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 583</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 583 (Neuenkirchener Straße – Emsdettener Straße) von Abzweig K 53 bis Abzweig B 70, 48485 Neuenkirchen (Kreis Steinfurt)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 von Abzweig B 70 über A 31 AS Gronau/Ochtrup [30] bis BG Deutschland/Niederlande</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Obere Stahlindustrie, von Obere Stahlindustrie 6 bis Abzweig Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße, 44793 Bochum</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heusnerstraße von Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße bis A 448 AS Bochum-Stahlhausen [2], 44793 Bochum</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Dorn, von Am Dorn 2 bis Abzweig L 550, 48308 Senden (Kreis Coesfeld)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 550</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 550 von Am Dorn bis A 43 AS Senden [3], 48308 Senden (Kreis Coesfeld)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Karl-Benz-Straße von Karl-Benz-Straße 4 bis Abzweig L 353 (Berghauser Straße), 40764 Langenfeld (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 31</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 31 (An der Rheinberger Heide) von An der Rheinberger Heide 11 bis Übergang Bahnhofstraße, 47495 Rheinberg (Kreis Wesel)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 31</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße, von Übergang K 31 (An der Rheinberger Heide) bis A 57 AS Rheinberg [7], 47495 Rheinberg (Kreis Wesel)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 von A 3 AS Mettmann [18] bis Übergang L 156 (Düsseldorfer Straße), 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 156</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 156 (Düsseldorfer Straße) von Übergang B 7 bis Abzweig Hubertusstraße/L 156 (Berliner Straße, 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Düsseldorfer Straße von Hubertusstraße/L 156 (Berliner Straße) über Am Kolben – Ringstraße – Talstraße – Bahnstraße – Bergstraße – Elberfelder Straße (K 37) bis Abzweig Zur Gau, 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zur Gau von Abzweig Elberfelder Straße (K 37) bis Abzweig Gold-Zack-Straße, 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gold-Zack-Straße von Abzweig Zur Gau bis Abzweig Im Uhlenwinkel, 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Uhlenwinkel von Abzweig Gold-Zack-Straße bis Im Uhlenwinkel 1, 40822 Mettmann (Kreis Mettmann)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Bielefelder Straße) von A 33 AS Steinhagen [18] bis Abzweig Borsigstraße, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Borsigstraße von L 778 (Bielefelder Straße) bis Ausbauende, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dieselstraße von Borsigstraße bis Ausbauende, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Bielefelder Straße/Woerdener Straße/Brockhagener Straße) von A 33 AS Steinhagen [18] bis Kreuzung mit L 782, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 782</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 782 (Gütersloher Straße) von L 778 (Brockhagener Straße) bis Abzweig Michaelisstraße, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Michaelisstraße von L 782 (Gütersloher Straße) bis Zufahrt Michaelisstraße 3, 33803 Steinhagen (Kreis Gütersloh)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 235</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 235 (Hebewerkstraße) von A 2 AS Henrichenburg [11] bis Abzweig L 628 (Suderwicher Straße), 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 628</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 628 (Suderwicher Straße) von B 235 (Hebewerkstraße) bis Abzweig K 28 (Wartburgstraße), 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 28</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 28 (Wartburgstraße) von L 628 (Suderwicher Straße) bis Wartburgstraße 278, 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schützenstraße, von B 224 bis Kreisverkehr L 615 (Wilhelmstraße)/In der Dorfheide, 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 615</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 615 (Schützenstraße) von Kreisverkehr L 615 (Wilhelmstraße)/In der Dorfheide bis Abzweig Bottroper Straße, 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bottroper Straße, von L 615 (Schützenstraße) bis Abzweig Buschfortweg, 45964 Gladbeck (Kreis Recklinghausen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 4 (Emil-Zimmermann-Allee) von A 2 AS Gelsenkirchen-Buer [6] bis Abzweig K 5 (Adenauerstraße), 45897 Gelsenkirchen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 5</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 5 (Adenauerallee) von K 4 (Emil-Zimmermann-Allee) bis Abzweig Emscherstraße, 45891 Gelsenkirchen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Willy-Brandt-Allee) von K 5 (Adenauerallee) bis Abzweig Emscherstraße, 45891 Gelsenkirchen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emscherstraße, von K 5 (Adenauerallee) bis Abzweig K 11 (Willy-Brandt-Allee), 45891 Gelsenkirchen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ulrichstraße von Emscherstraße bis Ulrichstraße 7, 45891 Gelsenkirchen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 481</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Schifffahrter Damm) von A 1 AS Greven [76], Greven (Kreis Steinfurt), bis Abzweig Hessenweg, 48157 Münster</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenweg von B 481 (Schifffahrter Damm) bis Abzweig Hessenbusch, Münster</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenbusch von Hessenweg bis Abzweig Köstendeel, 48157 Münster</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Köstendeel von Hessenbusch bis Abzweig Hessenbusch, 48157 Münster</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenbusch von Köstendeel bis Hessenbusch 194, 48157 Münster</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 1 von A 1 AS Flughafen Münster/Osnabrück [75] bis Kreisverkehr Otto-Lilienthal-Straße/K 1, 48268 Greven (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Lilienthal-Straße von Kreisverkehr Otto-Lilienthal-Straße/K 1 bis Otto-Lilienthal-Straße 22, 48268 Greven (Kreis Steinfurt)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 121</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 121 (Hauptstraße) von A 560 AS Niederpleis [4] bis Abzweig L 333 (Frankfurter Straße), 53721 Siegburg (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 333</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 333 (Frankfurter Straße) von L 121 (Hauptstraße) bis Abzweig Wilhelm-Ostwald-Straße, 53721 Siegburg (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wilhelm-Ostwald-Straße von L 333 (Frankfurter Straße) bis Wilhelm-Ostwald-Straße 10, 53721 Siegburg (Rhein-Sieg-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von A 44 AS Alsdorf [5b] bis Abzweig L 47 (Hoengener Straße), 52477 Alsdorf (Städteregion Aachen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 47</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 47 (Hoengener Straße) von L 240 bis Abzweig Thomas-Dachser-Straße, 52477 Alsdorf (Städteregion Aachen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Thomas-Dachser-Straße, von L 47 (Hoengener Straße) bis Thomas-Dachser-Straße 1, 52477 Alsdorf (Städteregion Aachen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Groppendiek, von Groppendiek 5 bis Abzweig Kochs Kämpe, 33014 Bad Driburg (Kreis Höxter)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kochs Kämpe, von Groppendiek bis Abzweig L 954 (Südenfeldmark), 33014 Bad Driburg (Kreis Höxter)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 954</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 954 (Südenfeldmark) von Kochs Kämpe bis Auffahrt B 64, 33014 Bad Driburg (Kreis Höxter)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 252</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 252 von B 64, Brakel, bis A 44 AS Warburg [65], Kreis Höxter</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von B 252 bei Brakel bis A 33 AS Paderborn-Zentrum [27], Paderborn</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 (Salzkottener Straße) an Auffahrt A 33 AS Paderborn-Zentrum [27], 33106 Paderborn</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 828</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 828 von B 64 bis Abzweig Industriestraße, 33184 Altenbeken (Kreis Paderborn)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von L 828 bis Industriestraße 26, 33184 Altenbeken (Kreis Paderborn)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Helbingstraße, von A 40 AS Essen Zentrum [23] bis Übergang Bernestraße, 45128 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bernestraße, von Helbingstraße bis Übergang L 448 Schützenbahn, 45127 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 191</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 191 (Gerlingstraße) von Gerlingstraße 55 bis Abzweig L 448 (Schützenbahn), 45127 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 448</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 448 (Schützenbahn) von L 191 (Gerlingstraße) bis Übergang L 448 (Gildehofstraße), 45127 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 448</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 448 (Gildehofstraße) von L 448 (Schützenbahn) bis A 40 AS Essen Zentrum [23], Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schönscheidtstraße, von A 40 AS Essen-Frillendorf [26] bis Abzweig K 14 (Hubertstraße), 45307 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 14</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 14 (Hubertstraße) von Schönscheidtstraße bis Abzweig L 20 (Ernestinenstraße), 45307 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 18</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 18 (Joachimstraße) von Joachimstraße 112 bis Abzweig Bonifaciusstraße, 45307 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bonifaciusstraße, von K 18 (Joachimstraße) bis Abzweig Langemarckstraße, 45309 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Langemarckstraße, von Bonifaciusstraße bis Abzweig L 20 (Ernestinenstraße), 45309 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 20</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 20 (Ernestinenstraße) von Langemarckstraße bis Abzweig L 20 (Frillendorfer Straße), 45139 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 20</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 20 (Frillendorfer Straße) von L 20 (Ernestinenstraße) bis Abzweig L 191 (Am Zehnthof), 45139 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 191</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 191 (Am Zehnthof) von L 20 (Frillendorfer Straße) bis Abzweig L 643 (Krayer Straße), 45307 Essen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 643</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 643 (Krayer Straße) von L 191 (Am Zehnthof) bis A 40 AS Essen-Kray [27] 45307 Essen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Oerschbachstraße – Am Dammsteg, von A 46 AS Düsseldorf-Holthausen [25] bis Abzweig Halbuschstraße, 40589 Düsseldorf-Holthausen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Halbuschstraße, von Oerschbachstraße – Am Dammsteg bis Halbuschstraße 200, 40591 Düsseldorf-Holthausen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">David-Hansemann-Straße 1 bis L 225 (Friedrich-Ebert-Straße), 52531 Übach-Palenberg (Kreis Heinsberg)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 225</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 225 (Friedrich-Ebert-Straße) von David-Hansemann-Straße bis B 57, 52531 Übach-Palenberg (Kreis Heinsberg)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von L 225 (Friedrich-Ebert-Straße) bis L 240/B 57, 52499 Baesweiler (Städteregion Aachen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von L 240/B57 bis B 57/L 240/Kloshaus, 52499 Baesweiler (Städteregion Aachen)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von B 57/L 240/Kloshaus bis A 44 AS Alsdorf [5b], 52477 Alsdorf (Städteregion Aachen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fuggerstraße, von Fuggerstraße 19 bis Abzweig L 787 (Verler Straße), 33689 Bielefeld</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 787</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 787 (Verler Straße) von Fuggerstraße bis Abzweig L 756 (Paderborner Straße), 33689 Bielefeld</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 756</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 756 (Paderborner Straße) von L 787 (Verler Straße) bis A 2 AS Bielefeld-Süd [26]</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 13</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 13 (Freiherr-vom-Stein-Straße) von Freiherr-vom-Stein-Straße 131 bis Abzweig L 445 (Aktienstraße), 45473 Mülheim-Winkhausen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 445</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 445 (Aktienstraße) von K 13 (Freiherr-vom-Stein-Straße) bis A 40 AS Mülheim-Winkhausen [18], 45473 Mülheim-Winkhausen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 2 (Heronger Feld) von A 40 AS Straelen-Herongen [1b] bis Abzweig Niederdorfer Straße, 47638 Straelen-Herongen (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Niederdorfer Straße, von L 2 (Heronger Feld) bis Abzweig Feilingstraße, 47638 Straelen-Herongen (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veilingstraße, von Niederdorfer Straße bis Veilingstraße 1a, 47683 Straelen-Herongen (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carl-Kühne-Straße, von A 40 AS Straelen-Herongen [1b] bis Übergang Veilingstraße, 47638 Straelen-Herongen (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veilingstraße, von Carl-Kühne-Straße bis Veilingstraße 1a, 47638 Straelen-Herongen (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße, von A1 AS Köln-Niehl [100] bis 1. Abfahrt Edsel-Ford-Straße, 50769 Köln-Merkenich</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Edsel-Ford-Straße (1. Abfahrt), von Industriestraße bis Zufahrt Ford Tor 51, 50769 Köln-Merkenich</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Edsel-Ford-Straße, von Anlieferung Ford Tor 51 bis Robert-Bosch-Straße – Merianstraße, 50769 Köln-Merkenich</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Merianstraße, von Edsel-Ford-Straße bis Industriestraße, 50769 Köln-Merkenich</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße, von Merianstraße bis A 1 AS Köln-Niehl [100], 50735 Köln-Merkenich</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Untergath) von A 57 AS Krefeld-Oppum [14] bis Abzweig L 443 (Hafelstraße)/Griesbacher Straße, 47809 Krefeld-Oppum</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Untergath, von L 443 (Untergath)/Griesbacher Straße bis Abzweig B 57 (Dießemer Straße), 47809 Krefeld</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 (Untergath) von B 57 (Dießemer Straße) bis Abzweig Bäkerpfad, 47809 Krefeld</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bäkerpfad, von B 57 (Untergath) bis Bäkerpfad 25, 47805 Krefeld</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Untergath, von B 57 (Untergath) bis Alte Untergath 10, 47805 Krefeld</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 473</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 473 (Charlottering) von A 57 AS Krefeld-Gartenstadt [12] bis Abzweig L 137 (Duisburger Straße), 47829 Krefeld-Gartenstadt</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Duisburger Straße) von L 473 (Charlottering) bis Duisburger Straße 318, 47829 Krefeld-Uerdingen</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 von A 2 AS Dortmund-Nordost [13] bis Abzweig B 54 (Dortmunder Straße), 44532 Lünen</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Dortmunder Straße) von B 236 bis Abzweig An der Wethmarheide, 44536 Lünen (Kreis Unna)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Wethmarheide von B 54 (Dortmunder Straße) bis An der Wethmarheide 21, 44536 Lünen (Kreis Unna)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 von A 2 AS Herford/Bad Salzuflen [29] bis Abzweig Planckstraße, 32052 Herford (Kreis Herford)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Planckstraße von B 239 bis Abzweig Lilienthalstraße, 32052 Herford (Kreis Herford)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lilienthalstraße von Planckstraße bis Lilienthalstraße 13, 32052 Herford (Kreis Herford)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 220</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 220 von A 3 AS Emmerich [3] bis Grenzübergang Deutschland/Niederlande, Kreis Kleve</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 90</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 90 (Netterdensche Straße) von A3 AS Emmerich-Ost [3b] bis Abzweig L 90 (Weseler Straße), 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 90</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 90 (Weseler Straße) von L 90 (Netterdensche Straße) bis Abzweig L 7 (Reeser Straße), 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 7</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 7 (Reeser Straße) von L 90 (Weseler Straße) bis Abzweig Hafenstraße, 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße von L 7 (Reeser Straße) bis Abzweig Industriestraße, 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße – Von-Gimborn-Straße von Hafenstraße bis Von-Gimborn-Straße 4, 46446 Emmerich (Kreis Kleve)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schildgesstraße 71 – 163 bis Abzweig K 7 (Bergerstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 7</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 7 (Bergerstraße) von Schildgesstraße bis Abzweig L 194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 194</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 194 (Kölnstraße) von K 7 (Bergerstraße) bis Abzweig B 51, Brühl (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 51</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 51 von L 194 (Kölnstraße) bis Übergang A 553 AS Brühl-Nord, 50321 Brühl (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 150</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 150 (Kerkrader Straße) von A 555 AS Köln-Godorf [4] bis Abzweig L 194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zufahrt Schmitz Cargobull Tor 2 bis Abzweig L874 (Kreisverkehr), 48341 Altenberge (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 874</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 874 von Zufahrt Schmitz Cargobull Tor 2 (Kreisverkehr) bis Abzweig B 54, 48341 Altenberge (Kreis Steinfurt)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westring von Westring 3 bis Abzweig Bahnhofstraße, 48356 Nordwalde (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße – Industriestraße bis Kreisverkehr Industriestraße/L555, 48356 Nordwalde (Kreis Steinfurt)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 555</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 555 von Abzweig Kreisverkehr Industriestraße/L555 bis Abzweig B 54, 48356 Nordwalde (Kreis Steinfurt)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Osttangente von Osttangente 7 über Kreisverkehr L 163/Osttangente bis A 61 AS Weilerswist [25] (Zufahrt West)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 163</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 163 von Kreisverkehr L 163/Osttangente bis Abzweig A 61 AS Weilerswist [25] (Zufahrt Ost), 53919 Weilerswist (Kreis Euskirchen)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lierenfelderstraße von Lierenfelderstraße 31 bis Übergang Fichtenstraße, 40231 Düsseldorf-Lierenfeld</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B8 (Danziger Straße), 40489 Düsseldorf, von A 524 Kreuz Duisburg-Süd [2] bis A 44 AS Düsseldorf-Stockum [30], 40474 Düsseldorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fichtenstraße von Übergang Lierenfelderstraße bis Abzweig B 8 (Werdener Straße), 40233 Düsseldorf-Flingern-Süd</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 8 (Danziger Straße) von A 44 AS Düsseldorf Stockum [30] bis B 1 (Johannstraße)/B 7 (Uerdinger Straße), 40474 Düsseldorf</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Gladbecker Straße) von A 42 AK/AS Essen-Nord [13] bis Vogelheimer Straße, 45326 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 64 (Vogelheimer Straße) von B 224 (Gladbecker Straße) bis Abzweig Hafenstraße, 45356 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße (L 64) von Vogelheimer Straße bis Hafenstraße 70, 45356 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Daniel-Eckhardt-Straße, von Abzweig B 224 (Gladbecker Straße) bis Übergang Am Stadthafen, 45356 Essen-Vogelheim</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Stadthafen, von Daniel-Eckhardt-Straße bis Abzweig Westuferstraße, 45356 Essen-Bergeborbeck</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westuferstraße, von Abzweig Am Stadthafen bis Westuferstraße 7, 45356 Essen-Bergeborbeck</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Daniel-Eckhardt-Straße von Abzweig Hausnummer 19 bis Hausnummer 7, 45356 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von A 44 AS Alsdorf [5b] bis Abzweig K 10 (Mariadorfer Straße), 52249 Eschweiler (Städteregion Aachen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 10</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 10 (Mariadorfer Straße) von L 240 bis Mariadorfer Straße 1, 52249 Eschweiler (Städteregion Aachen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Hahn-Straße 5 bis Abzweig Alfred-Nobel-Straße, 59423 Unna (Kreis Unna)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alfred-Nobel-Straße, von Otto-Hahn-Straße bis Abzweig Max-Planck-Straße, 59423 Unna (Kreis Unna)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Max-Planck-Straße, von Alfred-Nobel-Straße bis Abzweig L 679 (KV), 59423 Unna (Kreis Unna)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 679</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 679 von Max-Planck-Straße über B 233 bis A 44 AS Unna-Ost [53] (Nord)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von A 44 AS Mönchengladbach-Ost [21] bis Abzweig K 6 (Krefelder Straße), 41066 Mönchengladbach-Neuwerk</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 6</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 6 (Krefelder Straße) von B 57 bis Krefelder Straße 845, 41066 Mönchengladbach-Neuwerk</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 390</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 390 von B 57/K 6 (Krefelder Straße) bis A 52 AS Mönchengladbach-Neuwerk [9], 41066 Mönchengladbach-Neuwerk</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 370</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 370 (Stadtwaldstraße) von A 61 AS Mönchengladbach-Rheydt [12] bis Abzweig Erkelenzer Straße, 41179 Mönchengladbach-Rheindahlen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Erkelenzer Straße, von L 370 (Stadtwaldstraße) bis Erkelenzer Straße 50, 41179 Mönchengladbach-Rheindahlen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Benzstraße 13 bis Abzweig K 23 (Altenseelbacher Weg), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 23</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Altenseelbacher Weg) von Benzstraße bis Abzweig L 722 (Kölner Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Kölner Straße) von K 23 (Altenseelbacher Weg) bis Abzweig L 531 (Frankfurter Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 531</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 531 (Kölner Straße) von L 531 (Frankfurter Straße) bis Abzweig L 722 (Wildener Straße), 57290 Neunkirchen (Kreis Siegen-Wittgenstein)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Wildener Straße) von L 531 (Kölner Straße), 57290 Neunkirchen, bis Übergang L 722 (Freier Grunder Straße), 57234 Wilnsdorf (Kreis Siegen-Wittgenstein)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 722</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 722 (Freier Grunder Straße) von Übergang L 722 (Wildener Straße), 57234 Wilnsdorf bis A 45 AS Wilnsdorf [23]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brauckstraße 51 bis Abzweig Brauckstraße, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brauckstraße von L 660 (Dortmunder Straße) bis Kreisverkehr Friedrich-Ebert-Straße, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Friedrich-Ebert-Straße von Kreisverkehr Brauckstraße bis Friedrich-Ebert-Straße 87, 58454 Witten (Ennepe-Ruhr-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 660</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 660 (Dortmunder Straße) von Brauckstraße bis A 448 AS Witten-Annen [45]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 660</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 660 (Dortmunder Straße) von A 45 AS Witten-Annen [45] bis Abzweig Salinger Feld, 58454 Witten</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16c, 58454 Witten</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Waldheimstraße 8 bis Abzweig B 237 (Kölner Straße), 58566 Kierspe (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 237</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 237 (Kölner Straße) von Waldheimstraße bis Abzweig B 54 (Volmestraße), 58566 Kierspe (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Volmestraße) von B 237 (Kölner Straße), Kierspe, bis A 45 AS Meinerzhagen [16]/L 539, 58540 Meinerzhagen (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rudolf-Diesel-Straße, ab Abzweig Robert-Bosch-Straße bis Abzweig K 42 (Rhynerner Straße), 59199 Bönen (Kreis Unna)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 42</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 42 (Rhynerner Straße) von Rudolf-Diesel-Straße bis Abzweig Edisonstraße, 59199 Bönen (Kreis Unna)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 42 (Rhynerner Straße) von Rudolf-Diesel-Straße bis Abzweig L 665 (Petkumer Straße)/A 2 AS Bönen [17] (Süd), 59199 Bönen (Kreis Unna)</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 665</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 665 (Petkumer Straße) von K 42 (Rhynerner Straße) bis A 2 AS Bönen [17] (Nord), 59199 Bönen (Kreis Unna)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Derner Straße – Bornstraße) von Feineisenstraße/Bayrische Straße bis Abzweig Eisenstraße, 44329 Dortmund</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Eisenstraße, von L 684 (Bornstraße) bis Eisenstraße 149, 44145 Stadt Dortmund</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Feineisenstraße 9 bis Abzweig L 684 (Derner Straße), 44339 Dortmund</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Derner Straße) von Feineisenstraße bis Übergang L 657 (Walther-Kohlmann-Straße), 44329 Dortmund</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 657</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 657 (Walther-Kohlmann-Straße) ab Übergang L 684 (Derner Straße) bis Abzweig Kemminghauser Straße, 44329 Dortmund</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 684</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 684 (Walther-Kohlmann-Straße) von Kemminghauser Straße bis Abzweig B 236, 44329 Dortmund</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 von L 684 (Walther-Kohlmann-Straße), Dortmund, bis A 2 AS Dortmund-Nordost [13]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 221</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 221 von A 61 AS Kaldenkirchen [2], Nettetal, bis A 40 AS Straelen [2], 47669 Straelen (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Deller Weg von B 221 bis Abzweig Am Hotschgraf, 41334 Nettetal-Leuth (Kreis Viersen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hotschgraf, von Deller Weg bis Am Hotschgraf 21, 41334 Nettetal-Leuth (Kreis Viersen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Herrenpfad-Süd 34 bis Abzweig An der Landwehr, 41334 Nettetal-Kaldenkirchen (Kreis Viersen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Landwehr, von Herrenpfad-Süd bis Abzweig B 221 (Leuther Straße)/A 61 AS Kaldenkirchen [2], Nettetal-Kaldenkirchen (Kreis Viersen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Marie-Curie-Straße, von Marie-Curie-Straße 3 bis Abzweig L 566 (Steinfurter Straße), 48599 Gronau (Kreis Borken)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 566</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 566 (Steinfurter Straße) von Marie-Curie-Straße bis Abzweig B 54, 48599 Gronau (Kreis Borken)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 von L 566 (Steinfurter Straße) über A 31 AS Gronau/Ochtrup [30] bis A 1 AK Münster Nord [77]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Pamplonastraße, von Pamplonastraße 1 (Firma Hartmann International) bis Abzweig L 755 (Borchener Straße), 33106 Paderborn</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 755</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 755 (Borchener Straße) von Abzweig Pamplonastraße bis A 33 AS Paderborn-Mönkeloh [28], 33106 Paderborn</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carl-Benz-Ring bis Abzweig L 263 (An der Patria/Otto-Hahn-Allee), 50374 Erftstadt (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 263</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 263 (An der Patria) von Carl-Benz-Ring/Otto-Hahn-Allee bis Abzweig B 265 (Erper Straße), 50374 Erftstadt (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 265</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 265 (Erper Straße) von L 263 (An der Patria) bis A 1/A 61 AS Erftstadt [108]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Aachener Straße, von Aachener Straße 1 – 5 bis Abzweig B 56 (Römerstraße – Jülicher Straße), 52382 Niederzier-Krauthausen (Kreis Düren)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 (Jülicher Straße) von Aachener Straße, Niederzier-Krauthausen, bis A 4 AS Düren [7]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ossenbruch bis Abzweig Dechant-Sprünken-Straße, 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dechant-Sprünken-Straße, von Ossenbruch bis Abzweig K 16 (Weseler Straße), 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 16 (Weseler Straße) von Dechant-Sprünken-Straße bis Abzweig B 220 (‘s Heerenberger Straße), 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 220</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 220 (‘s Heerenberger Straße) von K 16 (Weseler Straße) bis A 3 AS Emmerich [3]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Essener Straße) von A 2 AS Essen/Gladbeck [5] bis A 52 AS Gelsenkirchen-Buer-West [42]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 777</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 777 (Kanal Straße) von A 30/B 611 AS Gohfeld [31] bis Abzweig L 772 (Edinghausener Straße), 32545 Bad Oeynhausen (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mindener Straße von L 772 (Edinghauser Straße) bis Übergang L 546 (Vlothoer Straße), 32545 Bad Oeynhausen (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 546</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 546 (Vlothoer Straße) von Mindener Straße bis A 30 AS Bad-Oeynhausen-Ost [34]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Scharnhölzstraße, von Scharnhölzstraße 340, Bottrop, über Beisenstraße bis A 2 AS Gladbeck-Ellinghorst [4]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Gewerbepark, von Scharnhölzstraße bis Abzweig B 224 (Braukstraße – Essener Straße), 46240 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Weidkamp, von Weidkamp 230 bis Abzweig K 13 (Weidkamp), 45356 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 13</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 13 (Weidkamp) von Weidkamp bis Abzweig L 631 (Bottroper Straße), 45356 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 631</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 631 (Bottroper Straße) von K 13 (Weidkamp), Essen, über L 631 (Borbecker Straße) bis A 42 AS Bottrop Süd [12], 46242 Bottrop</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 631</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 631 (Essener Straße – Freiherr-vom-Stein-Straße – Friedrich-Ebert-Straße – Hans-Sachs-Straße-Kirchhellener Straße), von A 42 AS Bottrop Süd [12] bis A 2 AS Bottrop [3], 46236 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 445</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 445 (Essener Straße) von L 631 (Essener Straße) bis Abzweig Am Rhein-Herne-Kanal, 46236 Bottrop</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Friedrich-Ebert-Straße von Abzweig L 631 (Friedrich-Ebert-Straße) bis Übergang Bahnhofstraße, 46236 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße von Übergang Friedrich-Ebert-Straße bis Abzweig Gohrweide, 46238 Bottrop</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gohrweide von Abzweig Bahnhofstraße bis Gohrweide 27, 46238 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hauptbahnhof, von L 631 (Essener Straße) bis Übergang Spitzwegstraße, 46242 Bottrop</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Spitzwegstraße, von Am Hauptbahnhof bis Übergang Bahnhofstraße, 46242 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße, von Übergang Spitzwegstraße bis Abzweig Friedrich-Ebert-Straße/Bahnhofstraße, 46238 Bottrop</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Rhein-Herne-Kanal von L 445 (Essener Straße) bis Am Rhein-Herne-Kanal 5, 46242 Bottrop</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ruhrglasstraße, von Ruhrglasstraße 72 bis Abzweig Carnaperhof, 45329 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carnaperhof, von Ruhrglasstraße bis Abzweig L 641 (Arenbergstraße), 45329 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 641</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 641 (Arenbergstraße) von Carnaperhof bis Abzweig B 224 (Braukstraße), 45329 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Braukstraße – Gladbecker Straße) von L 641 (Arenbergstraße) bis A 42 AK/AS Essen-Nord [13]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 224</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 224 (Essener Straße) von A 2 AS Essen/Gladbeck [5] bis A 52 AS Gelsenkirchen-Buer-West [42]</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veldener Straße, von Veldener Straße 121 bis Abzweig Fritz-Erler-Straße, 52349 Düren (Kreis Düren)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fritz-Erler-Straße, von Veldener Straße über Eisenbahnstraße bis Abzweig B 56 (Schoellerstraße), 52349 Düren (Kreis Düren)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 (Schoellerstraße) von Eisenbahnstraße bis A 4 AS Düren [6], 52351 Düren (Kreis Düren)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Deutscher Ring, von Deutscher Ring 30 bis Abzweig B 7 (Varresbecker Straße), 42327 Wuppertal-Varresbeck</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 (Varresbecker Straße) von Deutscher Ring bis Abzweig Nützenberger Straße, 42115 Wuppertal-Varresbeck</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nützenberger Straße, von Varresbecker Straße bis A 46 AS Wuppertal-Varresbeck [32], 42115 Wuppertal-Varresbeck</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vogelsanger Weg, von Vogelsanger Weg 155 bis Abzweig B 1 (Nördlicher Zubringer), 40470 Düsseldorf-Mörsenbroich</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 (Ostring – Quernheimer Straße – Niedringshauser Straße – Berliner Straße – Herforder Straße – Bremer Straße – Neuer Weg) von A 30 AS Kirchlengern [29] bis L 770 (Osnabrücker Straße), 32339 Espelkamp</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 770</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 770 (Osnabrücker Straße) von B 239 (Neuer Weg) bis L 771 (Diepenauer Straße), 32369 Rahden</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 771</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 771 (Diepenauer Straße) von L 770 (Osnabrücker Straße) bis Landesgrenze Niedersachsen, 32369 Rahden</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 (Mindener Straße – Lindenstraße) von B 239 (Berliner Straße) bis K 56 (Isenstedter Straße), 32312 Lübbecke</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 56 (Isenstedter Straße – Stukendamm – Gehlenbecker Straße – Isenstedter Straße) von B 65 (Lindenstraße) bis L 918 (Isenstedter Straße), 32339 Espelkamp</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 918</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 918 (Isenstedter Straße) von K 56 (Isenstedter Straße) bis K 81 (Isenstedter Straße), 32339 Espelkamp</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Isenstedter Straße) von L 918 (Isenstedter Straße) bis Brandenburger Ring, 32339 Espelkamp</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brandenburger Ring von K 81 (Isenstedter Straße) bis Brandenburger Ring 2 – 4, 32339 Espelkamp</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Isenstedter Straße) von Brandenburger Ring bis Übergang L 918 (Beuthener Straße), 32339 Espelkamp (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 918</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 918 (Isenstedter Straße) von Übergang K 81 (Isenstedter Straße) bis Übergang K 56 (Isenstedter Straße), 32339 Espelkamp (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 56 (Isenstedter Straße – Gehlenbecker Straße – Stukendamm – Isenstedter Straße) von Übergang L 918 (Isenstedter Straße) bis Abzweig B 65 (Lindenstraße), 32312 Lübbecke (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 65</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 65 (Lindenstraße) von K 56 (Isenstedter Straße) bis B 239 (Berliner Straße), 32312 Lübbecke (Kreis Minden-Lübbecke)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 (Berliner Straße) von B 65 (Lindenstraße) bis A 30 AS Kirchlengen [29], 32278 Kirchlengen (Kreis Herford)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Phönixstraße, von Phönixstraße 20 über Zur Tomberger Mühle bis Abzweig K 24 (Roitzheimer Straße/Palmersheimer Straße), 53881 Euskirchen (Kreis Euskirchen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 24</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 24 (Roitzheimer Straße/Palmersheimer Straße) von Zur Tomberger Mühle bis Abzweig L 210, 53879 Euskirchen (Kreis Euskirchen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 210</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 210 von K 24 (Roitzheimer Straße/Palmersheimer Straße) bis Abzweig L 182, 53879 Euskirchen (Kreis Euskirchen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 182</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 182 von L 210 über L 192 bis Abzweig L 281, 53879 Euskirchen (Kreis Euskirchen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Silberberg von L 182 bis Am Silberberg 3, 53881 Euskirchen (Kreis Euskirchen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 281</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 281 von L 192 bis Abzweig L 118 (Herseler Straße – Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 118</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 118 (Roisdorfer Straße) von L 281 bis A 555 AS Bornheim [5b], Rhein-Sieg-Kreis</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 62 (Hüttentalstraße) von LG Rheinland-Pfalz/NRW im Kreis Siegen-Wittgenstein bis Abzweig AS Siegen-Rinsenau (B 62 – L 531), 57072 Siegen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 62</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 62 von B 62 (Hüttentalstraße) bis A 45 AS Siegen [21], 57072 Siegen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lise-Meitner-Straße, von Lise-Meitner-Straße 3 bis Übergang Von-Siemens-Straße, 48691 Vreden (Kreis Borken)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von-Siemens-Straße, von Übergang Lise-Meitner-Straße bis Abzweig K 24 (Winterswyker Straße), 48691 Vreden (Kreis Borken)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 24</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 24 (Winterswyker Straße) von Von-Siemens-Straße bis Abzweig L 608 (Ringstraße), 48691 Vreden (Kreis Borken)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 608</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 608 (Ringstraße) von Winterswyker Straße bis Abzweig B 70, 48691 Vreden (Kreis Borken)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 525</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 525 von A 31 AS Gescher/Coesfeld [3] bis Abzweig B 474, 48653 Coesfeld (Kreis Coesfeld)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 474</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 474 von Abzweig B 525 bis A 43 AS Dülmen [3], 48249 Dülmen (Kreis Coesfeld)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 884</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 884 (Kappenberger Damm) von A 1 AS Münster-Hiltrup [79a] bis Abzweig Kreisverkehr Kopenhagener Straße, 48163 Münster-Hiltrup</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kopenhagener Straße, von Kreisverkehr L 884 (Kappenberger Damm) bis Abzweig Kreisverkehr L 885 (Wiedaustraße), 48163 Münster-Hiltrup</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 885</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 885 (Wiedaustraße) von Kreisverkehr Kopenhagener Straße bis Übergang Kreisverkehr L 885 (Amelsbürener Straße), 48163 Münster-Hiltrup</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 885</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 885 (Amelsbürener Straße) von Kreisverkehr L 885 (Wiedaustraße) bis Abzweig Kreisverkehr K 11 (Hansastraße), 48165 Münster-Hiltrup</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Hansastraße) von Kreisverkehr L 885 (Amelsbürener Straße) bis Abzweig Fuggestraße (Hansestraße 6), 48165 Münster-Hiltrup</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße 119 (K 17) bis Übergang K 17 (Johannes-Rau-Straße), 59067 Hamm</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 17 (Johannes-Rau-Straße) ab Übergang K 17 (Hafenstraße) bis Kreisverkehr (KV) K 17 (Johannes-Rau-Straße)/L 881 (Zum Torksfeld), 59077 Hamm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 17</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 17 (Johannes-Rau-Straße) ab KV K 17/L 881 bis Abzweig L 736 (Dortmunder Straße), 59077 Hamm</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 736</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dortmunder Straße, ab Abzweig K 17 (Johannes-Rau-Straße) bis Abzweig A 1 AS Hamm/Bergkamen [81], 59077 Hamm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 18</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 18 von A 57 AS Dormagen [25] (südliche Zufahrt) bis Alte Heerstraße 1 (Chempark Tor 14), 41540 Dormagen (Rhein-Kreis-Neuss)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Heerstraße, von Alte Heerstraße 1 (Chempark Tor 14) bis A 57 AS Dormagen [25] (nördliche Zufahrt), 41540 Dormagen (Rhein-Kreis-Neuss)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hegestück (K 16) von Hegestück 30 bis Abzweig K 16 (Am Großen Steich), 58640 Iserlohn (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 16</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 16 (Am Großen Teich) von K 16 (Hegestück) bis Abzweig L 680 (Sümmerner Straße), 58540 Iserlohn (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 680</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 680 (Sümmerner Straße) von K 16 (Am Großen Teich) bis Abzweig B 233 (Baarstraße – Barendorfer Straße), 58540 Iserlohn (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Baarstraße – Barendorfer Straße) von L 680 (Sümmerner Straße) bis Abzweig B 233 (Seilerstraße), 59636 Iserlohn (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Seilerstraße) von B 233 (Baarstraße), Iserlohn bis A 46 AS Iserlohn-Seilersee [48]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Barendorfer Straße – Kalthofer Straße) von L 680 (Simmerner Straße) bis Abzweig Kreisverkehr B 233 (Drüpplingser Straße)/In der Helle, 58640 Iserlohn (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Drüpplingser Straße) von Kreisverkehr B 233 (Kalthofer Straße)/In der Helle in Iserlohn bis Abzweig Kreisverkehr B 233 (Gruländer Straße)/B 515 (Provinzialstraße), 58708 Menden (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Unnaer Straße) von Kreisverkehr B 233 (Gruländer Straße)/B 515 (Provinzialstraße), Menden, bis Abzweig B 233 (BAB Zubringer A 44), 59427 Unna (Kreis Unna)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (BAB Zubringer A 46) von B 233 (Unnaer Straße) bis Abzweig A 44 AS Unna-Ost [53], Kreis Unna</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 288</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 288 (Berliner Straße) von A 57 AS Krefeld- Zentrum [13] bis Abzweig Floßstraße, 47829 Krefeld-Uerdingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Floßstraße, von B 288 (Berliner Straße) bis Abzweig L 443 (Düsseldorfer Straße), 47809 Krefeld-Uerdingen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Düsseldorfer Straße) von Floßstraße bis Abzweig Hafenstraße, 47809 Krefeld-Linn</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße, von L 443 (Düsseldorfer Straße) bis Abzweig Westpreußenstraße, 47809 Krefeld-Linn</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westpreußenstraße, von Hafenstraße bis Abzweig Märkische Straße, 47809 Krefeld-Linn</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Märkische Straße, von Westpreußenstraße bis Märkische Straße 10, 47809 Krefeld-Linn</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Düsseldorfer Straße) von Hafenstraße bis Übergang L 137 (Mündelheimer Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Mündelheimer Straße) von Übergang L 443 (Düsseldorfer Straße) bis Abzweig B 57 (Linner Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 (Linner Straße) von L 137 (Mündelheimer Straße) bis Abzweig B 288 (Berliner Straße), 47829 Krefeld-Uerdingen (Rückweg)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 288</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 288 (Berliner Straße) von Linner Straße bis A 57 AS Krefeld-Zentrum [13], Krefeld (Rückweg)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 239</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 239 (Blyth-Valley-Ring) von A 52 AS Ratingen-Tiefenbroich [24] bis Abzweig K 2 (Jägerhofstraße), 40878 Ratingen (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 2</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 2 (Jägerhofstraße) von L 239 (Blyth-Valley-Ring) bis Abzweig K 2 (Am Roten Kreuz), 40880 Ratingen (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 2</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 2 (Am Roten Kreuz) von K 2 (Jägerhofstraße) bis Abzweig Harkortstraße, 40880 Ratingen (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Harkortstraße, von K 2 (Am Roten Kreuz) bis Harkortstraße 60, 40880 Ratingen (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Kölner Straße) von A 52 AS Breitscheid [25] bis Abzweig K 19 (Lintorfer Weg), 40885 Ratingen-Breitscheid (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 19</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 19 (Lintorfer Weg) von B 1 (Kölner Straße) bis Übergang K 19 (Breitscheider Weg), 40885 Ratingen-Lintfort (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 19</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 19 (Breitscheider Weg) von Übergang K 19 (Lintorfer Weg) bis Breitscheider Weg 117, 40885 Ratingen-Lintfort (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vömmelbach, von Vömmelbach 6 bis Abzweig Ohler Weg, 58553 Halver (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ohler Weg, von Vömmelbach bis Abzweig L 892 (Heerstraße), 58553 Halver (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 892</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 892 (Heerstraße) von Ohler Weg bis Abzweig B 54 (Volmestraße), 58553 Halver (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Volmestraße) von L 892 (Heerstraße) bis Abzweig B 229 (Talstraße), 58553 Halver (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 229</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 229 (Talstraße) von B 54 (Volmestraße) bis Abzweig L 561 (Herscheider Landstraße), 58511 Lüdenscheid (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 229</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 229 (Bräuckenstraße) von L 561 (Herscheider Landstraße) bis Abzweig L 691 (Werdohler Landstraße), 58513 Lüdenscheid (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 691</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 691 (Werdohler Landstraße) von B 229 (Bräuckenstraße) bis Abzweig L 655 (Brunscheider Straße), 58511 Lüdenscheid (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 655</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 655 (Brunscheider Straße) von L 691 (Werdohler Landstraße) bis A 45 AS Lüdenscheid [14], 58513 Lüdenscheid (Märkischer Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 561</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 561 (Herscheider Landstraße) von B 229 (Talstraße – Bräuckenstraße) über KV L 694/L 696 bis A 45 AS Lüdenscheid-Süd [15], 58511 Lüdenscheid (Märkischer Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 9 von A 57 AS Goch [3] bis A 40 AS Kerken [6] im Kreis Kleve</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 491</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 491 von B 9 bis Abzweig L 361 (Walbecker Dyck), 47623 Kevelaer (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 361</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 361 (Walbecker Dyck) von L 491 bis An der Klus 46, 47608 Geldern (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Beisenstraße von A 2 AS Gladbeck-Ellinghorst [4] bis Abzweig L 511 (Bottroper Straße), 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 511</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 511 (Bottroper Straße) von Beisenstraße bis LKW-Zufahrt Firma Rockwool, 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 4</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 4 (Rockwoolstraße) von L 511 (Bottroper Straße) bis Rockwoolstraße 37 (LKW-Zufahrt Firma Rockwool), 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Robert-Bosch-Straße von Robert-Bosch-Straße 1 bis Abzweig Alexander-Bell-Straße, 53332 Bornheim (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alexander-Bell-Straße von L 183 bis L 118 (Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 183</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 183 von Alexander-Bell-Straße bis Abzweig L 118 (Roisdorfer Straße), 53332 Bornheim (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 546</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 546 von A 30 AS Bruchmühlen [26] bis LG Niedersachsen (Kreis Herford)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von A 33 AS Paderborn-Schloß Neuhaus [25] bis Abzweig B 64/B 61/K 9, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von B 64/B 61/K 9 bis A 2 AS Rheda-Wiedenbrück [23], 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von A 2 AS Rheda-Wiedenbrück [23] bis Abzweig K13/Schomäckerstraße, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schomäckerstraße von B 64 bis Abzweig Am Hanewinkel, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Hanewinkel von Schomäckerstraße bis Übergang Paul-Rippert-Straße, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Paul-Rippert-Straße von Am Hanewinkel bis Paul-Rippert-Straße 2 – 8, 33442 Herzebrock-Clarholz (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 61</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 61 (Bielefelder Straße) von Holunderstraße bis Abzweig B 64, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Holunderstraße, von B 61 (Bielefelder Straße) bis Abzweig Pilgerpatt, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Pilgerpatt, von Holunderstraße bis Pilgerpatt 10, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 9</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 9 (Am Postdamm) von B 64 bis Abzweig K 3 (Kapellenstraße), 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kupferstraße, von K 9 (Am Postdamm) bis Kupferstraße 40, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 3</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 3 (Kapellenstraße) von Am Postdamm bis Stahlstraße, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stahlstraße, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 476</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 476 von A 33 AS Borgholzhausen [15] bis Abzweig Stockheimer Straße, 33775 Versmold (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Stockheimer Straße, von B 476 bis Abzweig Bockhorster Landweg, 33775 Versmold (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bockhorster Landweg, von Stockheimer Straße bis Bockhorster Landweg 31, 33775 Versmold (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ravenna-Park, von Ravenna-Park 1 (Höhe Patthorster Straße) bis Abzweig KVP L 756, 33790 Halle/Westfalen (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 756</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 756 über zwei KVP bis A 33 AS Künsebeck [17], 33790 Halle/Westfalen (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 568</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 568 von B 64 bis Abzweig In der Mark (Werkszufahrt), 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">In der Mark vom Abzweig L 568 (Gütersloher Str.) bis Werkstor, 33378 Rheda-Wiedenbrück (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gutenbergstraße, von Gutenbergstraße 9 bis Abzweig K 54 (Robert-Bosch-Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 54 (Robert-Bosch-Straße) von Gutenbergstraße bis Abzweig K 53 (Reckenfelder Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 53</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 53 (Reckenfelder Straße – Lerchenfeld – Taubenstraße – Silberweg) von K 54 bis Abzweig L 583 (Neuenkirchener Straße), 48282 Emsdetten (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 583</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 583 (Neuenkirchener Straße – Emsdettener Straße) von Abzweig K 53 bis Abzweig B 70, 48485 Neuenkirchen (Kreis Steinfurt)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 von Abzweig B 70 über A 31 AS Gronau/Ochtrup [30] bis BG Deutschland/Niederlande</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Obere Stahlindustrie, von Obere Stahlindustrie 6 bis Abzweig Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße, 44793 Bochum</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heusnerstraße von Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße bis A 448 AS Bochum-Stahlhausen [2], 44793 Bochum</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Dorn, von Am Dorn 2 bis Abzweig L 550, 48308 Senden (Kreis Coesfeld)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 550</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 550 von Am Dorn bis A 43 AS Senden [3], 48308 Senden (Kreis Coesfeld)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Karl-Benz-Straße von Karl-Benz-Straße 4 bis Abzweig L 353 (Berghauser Straße), 40764 Langenfeld (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 31</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 31 (An der Rheinberger Heide) von An der Rheinberger Heide 11 bis Übergang Bahnhofstraße, 47495 Rheinberg (Kreis Wesel)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 31</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße, von Übergang K 31 (An der Rheinberger Heide) bis A 57 AS Rheinberg [7], 47495 Rheinberg (Kreis Wesel)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 von A 3 AS Mettmann [18] bis Übergang L 156 (Düsseldorfer Straße), 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 156</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 156 (Düsseldorfer Straße) von Übergang B 7 bis Abzweig Hubertusstraße/L 156 (Berliner Straße), 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Düsseldorfer Straße von Hubertusstraße/L 156 (Berliner Straße) über Am Kolben – Ringstraße – Talstraße – Bahnstraße – Bergstraße – Elberfelder Straße (K 37) bis Abzweig Zur Gau, 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zur Gau von Abzweig Elberfelder Straße (K 37) bis Abzweig Gold-Zack-Straße, 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gold-Zack-Straße von Abzweig Zur Gau bis Abzweig Im Uhlenwinkel, 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Uhlenwinkel von Abzweig Gold-Zack-Straße bis Im Uhlenwinkel 1, 40822 Mettmann (Kreis Mettmann)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Bielefelder Straße) von A 33 AS Steinhagen [18] bis Abzweig Borsigstraße, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Borsigstraße von L 778 (Bielefelder Straße) bis Ausbauende, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dieselstraße von Borsigstraße bis Ausbauende, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Bielefelder Straße/Woerdener Straße/Brockhagener Straße) von A 33 AS Steinhagen [18] bis Kreuzung mit L 782, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 782</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 782 (Gütersloher Straße) von L 778 (Brockhagener Straße) bis Abzweig Michaelisstraße, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Michaelisstraße von L 782 (Gütersloher Straße) bis Zufahrt Michaelisstraße 3, 33803 Steinhagen (Kreis Gütersloh)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 235</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 235 (Hebewerkstraße) von A 2 AS Henrichenburg [11] bis Abzweig L 628 (Suderwicher Straße), 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 628</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 628 (Suderwicher Straße) von B 235 (Hebewerkstraße) bis Abzweig K 28 (Wartburgstraße), 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 28</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 28 (Wartburgstraße) von L 628 (Suderwicher Straße) bis Wartburgstraße 278, 44577 Castrop-Rauxel (Kreis Recklinghausen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schützenstraße, von B 224 bis Kreisverkehr L 615 (Wilhelmstraße)/In der Dorfheide, 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 615</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 615 (Schützenstraße) von Kreisverkehr L 615 (Wilhelmstraße)/In der Dorfheide bis Abzweig Bottroper Straße, 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bottroper Straße, von L 615 (Schützenstraße) bis Abzweig Buschfortweg, 45964 Gladbeck (Kreis Recklinghausen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 4</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 4 (Emil-Zimmermann-Allee) von A 2 AS Gelsenkirchen-Buer [6] bis Abzweig K 5 (Adenauerstraße), 45897 Gelsenkirchen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 5</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 5 (Adenauerallee) von K 4 (Emil-Zimmermann-Allee) bis Abzweig Emscherstraße, 45891 Gelsenkirchen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Willy-Brandt-Allee) von K 5 (Adenauerallee) bis Abzweig Emscherstraße, 45891 Gelsenkirchen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emscherstraße, von K 5 (Adenauerallee) bis Abzweig K 11 (Willy-Brandt-Allee), 45891 Gelsenkirchen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ulrichstraße von Emscherstraße bis Ulrichstraße 7, 45891 Gelsenkirchen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 481</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Schifffahrter Damm) von A 1 AS Greven [76], Greven (Kreis Steinfurt), bis Abzweig Hessenweg, 48157 Münster</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenweg von B 481 (Schifffahrter Damm) bis Abzweig Hessenbusch, Münster</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenbusch von Hessenweg bis Abzweig Köstendeel, 48157 Münster</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Köstendeel von Hessenbusch bis Abzweig Hessenbusch, 48157 Münster</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hessenbusch von Köstendeel bis Hessenbusch 194, 48157 Münster</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 1 von A 1 AS Flughafen Münster/Osnabrück [75] bis Kreisverkehr Otto-Lilienthal-Straße/K 1, 48268 Greven (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Lilienthal-Straße von Kreisverkehr Otto-Lilienthal-Straße/K 1 bis Otto-Lilienthal-Straße 22, 48268 Greven (Kreis Steinfurt)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 121</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 121 (Hauptstraße) von A 560 AS Niederpleis [4] bis Abzweig L 333 (Frankfurter Straße), 53721 Siegburg (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 333</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 333 (Frankfurter Straße) von L 121 (Hauptstraße) bis Abzweig Wilhelm-Ostwald-Straße, 53721 Siegburg (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wilhelm-Ostwald-Straße von L 333 (Frankfurter Straße) bis Wilhelm-Ostwald-Straße 10, 53721 Siegburg (Rhein-Sieg-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von A 44 AS Alsdorf [5b] bis Abzweig L 47 (Hoengener Straße), 52477 Alsdorf (Städteregion Aachen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 47</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 47 (Hoengener Straße) von L 240 bis Abzweig Thomas-Dachser-Straße, 52477 Alsdorf (Städteregion Aachen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Thomas-Dachser-Straße, von L 47 (Hoengener Straße) bis Thomas-Dachser-Straße 1, 52477 Alsdorf (Städteregion Aachen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Groppendiek, von Groppendiek 5 bis Abzweig Kochs Kämpe, 33014 Bad Driburg (Kreis Höxter)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kochs Kämpe, von Groppendiek bis Abzweig L 954 (Südenfeldmark), 33014 Bad Driburg (Kreis Höxter)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 954</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 954 (Südenfeldmark) von Kochs Kämpe bis Auffahrt B 64, 33014 Bad Driburg (Kreis Höxter)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 252</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 252 von B 64, Brakel, bis A 44 AS Warburg [65], Kreis Höxter</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 von B 252 bei Brakel bis A 33 AS Paderborn-Zentrum [27], Paderborn</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 64</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 64 (Salzkottener Straße) an Auffahrt A 33 AS Paderborn-Zentrum [27], 33106 Paderborn</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 828</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 828 von B 64 bis Abzweig Industriestraße, 33184 Altenbeken (Kreis Paderborn)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von L 828 bis Industriestraße 26, 33184 Altenbeken (Kreis Paderborn)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Helbingstraße, von A 40 AS Essen Zentrum [23] bis Übergang Bernestraße, 45128 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bernestraße, von Helbingstraße bis Übergang L 448 Schützenbahn, 45127 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 191</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 191 (Gerlingstraße) von Gerlingstraße 55 bis Abzweig L 448 (Schützenbahn), 45127 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 448</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 448 (Schützenbahn) von L 191 (Gerlingstraße) bis Übergang L 448 (Gildehofstraße), 45127 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 448</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 448 (Gildehofstraße) von L 448 (Schützenbahn) bis A 40 AS Essen Zentrum [23], Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schönscheidtstraße, von A 40 AS Essen-Frillendorf [26] bis Abzweig K 14 (Hubertstraße), 45307 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 14</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 14 (Hubertstraße) von Schönscheidtstraße bis Abzweig L 20 (Ernestinenstraße), 45307 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 18</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 18 (Joachimstraße) von Joachimstraße 112 bis Abzweig Bonifaciusstraße, 45307 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bonifaciusstraße, von K 18 (Joachimstraße) bis Abzweig Langemarckstraße, 45309 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Langemarckstraße, von Bonifaciusstraße bis Abzweig L 20 (Ernestinenstraße), 45309 Essens</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 20</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 20 (Ernestinenstraße) von Langemarckstraße bis Abzweig L 20 (Frillendorfer Straße), 45139 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 20</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 20 (Frillendorfer Straße) von L 20 (Ernestinenstraße) bis Abzweig L 191 (Am Zehnthof), 45139 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 191</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 191 (Am Zehnthof) von L 20 (Frillendorfer Straße) bis Abzweig L 643 (Krayer Straße), 45307 Essen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 643</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 643 (Krayer Straße) von L 191 (Am Zehnthof) bis A 40 AS Essen-Kray [27] 45307 Essen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Oerschbachstraße – Am Dammsteg, von A 46 AS Düsseldorf-Holthausen [25] bis Abzweig Halbuschstraße, 40589 Düsseldorf-Holthausen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Halbbuschstraße, von Oerschbachstraße – Am Dammsteg bis Halbuschstraße 200, 40591 Düsseldorf-Holthausen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">David-Hansemann-Straße 1 bis L 225 (Friedrich-Ebert-Straße), 52531 Übach-Palenberg (Kreis Heinsberg)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 225</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 225 (Friedrich-Ebert-Straße) von David-Hansemann-Straße bis B 57, 52531 Übach-Palenberg (Kreis Heinsberg)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von L 225 (Friedrich-Ebert-Straße) bis L 240/B 57, 52499 Baesweiler (Städteregion Aachen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von L 240/B57 bis B 57/L 240/Kloshaus, 52499 Baesweiler (Städteregion Aachen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 240</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 240 von B 57/L 240/Kloshaus bis A 44 AS Alsdorf [5b], 52477 Alsdorf (Städteregion Aachen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fuggerstraße, von Fuggerstraße 19 bis Abzweig L 787 (Verler Straße), 33689 Bielefeld</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 787</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 787 (Verler Straße) von Fuggerstraße bis Abzweig L 756 (Paderborner Straße), 33689 Bielefeld</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 756</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 756 (Paderborner Straße) von L 787 (Verler Straße) bis A 2 AS Bielefeld-Süd [26]</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 13</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 13 (Freiherr-vom-Stein-Straße) von Freiherr-vom-Stein-Straße 131 bis Abzweig L 445 (Aktienstraße), 45473 Mülheim-Winkhausen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 445</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 445 (Aktienstraße) von K 13 (Freiherr-vom-Stein-Straße) bis A 40 AS Mülheim-Winkhausen [18], 45473 Mülheim-Winkhausen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 2</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 2 (Heronger Feld) von A 40 AS Straelen-Herongen [1b] bis Abzweig Niederdorfer Straße, 47638 Straelen-Herongen (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Niederdorfer Straße, von L 2 (Heronger Feld) bis Abzweig Feilingstraße, 47638 Straelen-Herongen (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veilingstraße, von Niederdorfer Straße bis Veilingstraße 1a, 47683 Straelen-Herongen (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Carl-Kühne-Straße, von A 40 AS Straelen-Herongen [1b] bis Übergang Veilingstraße, 47638 Straelen-Herongen (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Veilingstraße, von Carl-Kühne-Straße bis Veilingstraße 1a, 47638 Straelen-Herongen (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße, von A1 AS Köln-Niehl [100] bis 1. Abfahrt Edsel-Ford-Straße, 50769 Köln-Merkenich</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Edsel-Ford-Straße (1. Abfahrt), von Industriestraße bis Zufahrt Ford Tor 51, 50769 Köln-Merkenich</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Edsel-Ford-Straße, von Anlieferung Ford Tor 51 bis Robert-Bosch-Straße – Merianstraße, 50769 Köln-Merkenich</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Merianstraße, von Edsel-Ford-Straße bis Industriestraße, 50769 Köln-Merkenich</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße, von Merianstraße bis A 1 AS Köln-Niehl [100], 50735 Köln-Merkenich</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 443</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 443 (Untergath) von A 57 AS Krefeld-Oppum [14] bis Abzweig L 443 (Hafelstraße)/Griesbacher Straße, 47809 Krefeld-Oppum</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Untergath, von L 443 (Untergath)/Griesbacher Straße bis Abzweig B 57 (Dießemer Straße), 47809 Krefeld</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 (Untergath) von B 57 (Dießemer Straße) bis Abzweig Bäkerpfad, 47809 Krefeld</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bäkerpfad, von B 57 (Untergath) bis Bäkerpfad 25, 47805 Krefeld</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Untergath, von B 57 (Untergath) bis Alte Untergath 10, 47805 Krefeld</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 473</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 473 (Charlottering) von A 57 AS Krefeld-Gartenstadt [12] bis Abzweig L 137 (Duisburger Straße), 47829 Krefeld-Gartenstadt</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Duisburger Straße) von L 473 (Charlottering) bis Duisburger Straße 318, 47829 Krefeld-Uerdingen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 von A 2 AS Dortmund-Nordost [13] bis Abzweig B 54 (Dortmunder Straße), 44532 Lünen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Dortmunder Straße) von B 236 bis Abzweig An der Wethmarheide, 44536 Lünen (Kreis Unna)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Wethmarheide von B 54 (Dortmunder Straße) bis An der Wethmarheide 21, 44536 Lünen (Kreis Unna)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 von A 2 AS Herford/Bad Salzuflen [29] bis Abzweig Planckstraße, 32052 Herford (Kreis Herford)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Planckstraße von B 239 bis Abzweig Lilienthalstraße, 32052 Herford (Kreis Herford)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lilienthalstraße von Planckstraße bis Lilienthalstraße 13, 32052 Herford (Kreis Herford)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 220</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 220 von A 3 AS Emmerich [3] bis Grenzübergang Deutschland/Niederlande, Kreis Kleve</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 90</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 90 (Netterdensche Straße) von A3 AS Emmerich-Ost [3b] bis Abzweig L 90 (Weseler Straße), 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 90</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 90 (Weseler Straße) von L 90 (Netterdensche Straße) bis Abzweig L 7 (Reeser Straße), 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 7 (Reeser Straße) von L 90 (Weseler Straße) bis Abzweig Hafenstraße, 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hafenstraße von L 7 (Reeser Straße) bis Abzweig Industriestraße, 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße – Von-Gimborn-Straße von Hafenstraße bis Von-Gimborn-Straße 4, 46446 Emmerich (Kreis Kleve)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schildgesstraße 71 – 163 bis Abzweig K 7 (Bergerstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 7 (Bergerstraße) von Schildgesstraße bis Abzweig L 194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 194</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 194 (Kölnstraße) von K 7 (Bergerstraße) bis Abzweig B 51, Brühl (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 51</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 51 von L 194 (Kölnstraße) bis Übergang A 553 AS Brühl-Nord, 50321 Brühl (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 150</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 150 (Kerkrader Straße) von A 555 AS Köln-Godorf [4] bis Abzweig L 194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zufahrt Schmitz Cargobull Tor 2 bis Abzweig L874 (Kreisverkehr), 48341 Altenberge (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 874</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 874 von Zufahrt Schmitz Cargobull Tor 2 (Kreisverkehr) bis Abzweig B 54, 48341 Altenberge (Kreis Steinfurt)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westring von Westring 3 bis Abzweig Bahnhofstraße, 48356 Nordwalde (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße – Industriestraße bis Kreisverkehr Industriestraße/L555, 48356 Nordwalde (Kreis Steinfurt)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 555</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 555 von Abzweig Kreisverkehr Industriestraße/L555 bis Abzweig B 54, 48356 Nordwalde (Kreis Steinfurt)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Osttangente von Osttangente 7 über Kreisverkehr L 163/Osttangente bis A 61 AS Weilerswist [25] (Zufahrt West)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 163</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 163 von Kreisverkehr L 163/Osttangente bis Abzweig A 61 AS Weilerswist [25] (Zufahrt Ost), 53919 Weilerswist (Kreis Euskirchen)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lierenfelderstraße von Lierenfelderstraße 31 bis Übergang Fichtenstraße, 40231 Düsseldorf-Lierenfeld</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fichtenstraße von Übergang Lierenfelderstraße bis Abzweig B 8 (Werdener Straße), 40233 Düsseldorf-Flingern-Süd</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 42</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 42 (Rhynerner Straße) von Rudolf-Diesel-Straße bis Abzweig Edisonstraße, 59199 Bönen (Kreis Unna)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Edisonstraße von K 42 (Rhynerner Straße) bis Abzweig Siemensstraße, 59199 Bönen (Kreis Unna)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensstraße von Abzweig Edisonstraße bis Siemensstraße 21, 59199 Bönen (Kreis Unna)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 63</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 63 (Werler Straße) von A 2 AS Hamm [18] bis Abzweig L 667 (Unnaer Straße), 59069 Hamm</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 667</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 667 (Unnaer Straße) von B 63 (Werler Straße) bis Abzweig K 35n (Edisonstraße), 59069 Hamm</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 35n</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 35n (Edisonstraße) von L 667 (Unnaer Straße) bis Abzweig Poilstraße, 59199 Bönen (Kreis Unna)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Weetfelder Straße von K 35n (Edisonstraße) bis Abzweig Siemensstraße, 59199 Bönen (Kreis Unna)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Weetfelder Straße von Siemensstraße bis Weetfelder Str. 38, 59199 Bönen</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 663</td>
@@ -8377,7 +8614,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lindnerstraße von Lindnerstraße 21 bis Abzweig K 3 (Fürst-Hardenberg-Allee), 44339 Dortmund-Eving (Stadt Dortmund)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lindnerstraße von Lindnerstraße 21 bis Abzweig K 3 (Fürst-Hardenberg-Allee), 44339 Dortmund-Eving (Stadt Dortmund)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 3</td>
@@ -8385,7 +8622,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 657</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 657 (Ellinghauser Straße) von K 3 (Fürst-Hardenberg-Allee) bis Abzweig L 609 (Emscherallee), 44359 Dortmund-Mengede (Stadt Dortmund)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 657 (Ellinghauser Straße) von K 3 (Fürst-Hardenberg-Allee) bis Abzweig L 609 (Emscherallee), 44359 Dortmund-Mengede (Stadt Dortmund)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 609</td>
@@ -8405,11 +8642,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 415</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 415 (Bismarckstraße) von B 229 (Neuenkamper Straße) bis Abzweig L 407 (Burger Straße), 42857 Remscheid</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 415 (Bismarckstraße) von B 229 (Neuenkamper Straße) bis Abzweig L 407 (Burger Straße), 42857 Remscheid</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 407</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 407 (Burgerstraße) von L 415 (Bismarckstraße) bis Abzweig Reinhard-Mannesmann-Straße, 42859 Remscheid</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 407 (Burgerstraße) von L 415 (Bismarckstraße) bis Abzweig Reinhard-Mannesmann-Straße, 42859 Remscheid</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8417,7 +8654,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Menninghauser Straße von Reinhard-Mannesmann-Straße bis Menninghauser Straße 30, 42859 Remscheid</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Menninghauser Straße von Rheinhard-Mannesmann-Straße bis Menninghauser Straße 30, 42859 Remscheid</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8477,7 +8714,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 8</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 8 (Europaring) von Kreisverkehr B 8 (Friedrich-Ebert-Straße/Peschstraße bis Manforter Straße), 51373 Leverkusen (nur Fahrtrichtung Ost)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 8 (Europaring) von Kreisverkehr B 8 (Friedrich-Ebert-Straße/Peschstraße) bis Manforter Straße, 51373 Leverkusen (nur Fahrtrichtung Ost)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8493,11 +8730,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von Kreisverkehr K 11 (Bremerhavener Straße)/Industriestraße) (Niehler Ei) bis A 1 AS Köln-Niehl [100] (nur Fahrtrichtung Nord), 50735 Köln-Niehl</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von Kreisverkehr K 11 (Bremerhavener Straße/Industriestraße) (Niehler Ei) bis A 1 AS Köln-Niehl [100] (nur Fahrtrichtung Nord), 50735 Köln-Niehl</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emdener Straße von Industriestraße/A 1 Köln-Niehl [100] bis Abzweig K 11 (Emdener Straße) (nur Fahrtrichtung Süd), 50735 Köln-Niehl</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emdener Straße von Industriestraße/A 1 Köln-Niehl [100] bis Abzweig K 11 (Emdener Straße) (nur Fahrtrichtung Süd), 50735 Köln-Niehl</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
@@ -8517,7 +8754,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rappaportstraße von Paul-Baumann-Straße bis A 52 AS Marl-Zentrum [48], 45772 Marl (Kreis Recklinghausen)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rappaportstraße von Paul-Baumann-Straße bis A 52 AS Marl-Zentrum [48], 45772 Marl (Kreis Recklinghausen)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 644</td>
@@ -8541,7 +8778,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 889</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10] bis Abzweig Schmalkalder Straße, 45665 Recklinghausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10] bis Abzweig Schmalkalder Straße, 45665 Recklinghausen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8549,7 +8786,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 23</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig Auerstraße, 45665 Recklinghausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig Auerstraße, 45665 Recklinghausen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8577,19 +8814,19 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Escher Straße von A57 AS Köln-Longerich [28] bis L 34 (Militärringstraße), 50829 Köln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Alte Escher Straße von A57 AS Köln-Longerich [28] bis L 34 (Militäringstraße), 50829 Köln</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 34</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 34 (Militärringstraße ) von A 57 AS Köln-Longerich [28] bis Mathias-Brüggen-Straße, 50737 Köln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 34 (Militäringstraße) von A 57 AS Köln-Longerich [28] bis Mathias-Brüggen-Straße, 50737 Köln</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mathias-Brüggen-Straße von L 34 (Militärringstraße) bis Von-Hünefeld-Straße, 50829 Köln</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mathias-Brüggen-Straße von L 34 (Militäringstraße) bis Von-Hünefeld-Straße, 50829 Köln</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von-Hünefeld-Straße von Mathias-Brüggen-Straße bis Alte Escher-Straße/A 57 AS Longerich [28], 50829 Köln (nur diese Fahrtrichtung)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von-Hünefeld-Straße von Mathias-Brüggen-Straße bis Alte Escher Straße/A 57 AS Longerich [28], 50829 Köln (nur diese Fahrtrichtung)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8609,11 +8846,11 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 481</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Schifffahrter Damm) von A 1 AS Greven [76] bis B 481 (Emsdettener Damm), 48268 Greven (Kreis Steinfurt)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Schiffahrter Damm) von A 1 AS Greven [76] bis B 481 (Emsdettener Damm), 48268 Greven (Kreis Steinfurt)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 481</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Emsdettener Damm) von B 481 (Schifffahrter Damm) bis Abzweig B 219 (Ibbenbürener Damm), 48268 Greven (Kreis Steinfurt)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Emsdettener Damm) von B 481 (Schiffahrer Damm) bis Abzweig B 219 (Ibbenbürener Damm), 48268 Greven (Kreis Steinfurt)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 219</td>
@@ -8653,7 +8890,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 889</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10] bis Abzweig Schmalkalder Straße, 45665 Recklinghausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10] bis Abzweig Schmalkalder Straße, 45665 Recklinghausen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8661,7 +8898,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 23</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig Auerstraße, 45665 Recklinghausen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig Auerstraße, 45665 Recklinghausen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -8693,431 +8930,439 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Overweg von B 475 bis Abzweig Sälzerweg, 59494 Soest (Kreis Soest)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Overweg von B 475 bis bis Lange Wende, 59494 Soest (Kreis Soest)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lange Wende von Overweg bis Lange Wende 6, 59494 Soest</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sälzerweg von Overweg bis Sälzerweg 16, 59494 Soest (Kreis Soerst)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 660</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 660 (Dortmunder Straße) von A 45 AS Witten-Annen [45] bis Abzweig Salinger Feld, 58454 Witten</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16 c, 58454 Witten</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16c, 58454 Witten</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 (Bethunestraße) von L 673 (Schützenstraße) bis A 1 AS Schwerte [85], 58239 Schwerte</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 673</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 673 (Schützenstraße) von B 236 (Bethunestraße) bis Abzweig Emil-Rohrmann-Straße, 58239 Schwerte</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emil-Rohrmann-Straße von Schützenstraße bis Abzweig Ernst-Gremler-Straße, 58239 Schwerte</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ernst-Gremler-Straße von Emil-Rohrmann-Straße bis Ernst-Gremler-Straße 10, 58239 Schwerte</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 (Bethunestraße) von L 637 (Schützenstraße) bis L 556 (Wittbräuker Straße), 44267 Dortmund</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 556</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 556 (Wittbräuker Straße) von B 236 (Berghofer Straße) bis B 54 (Ruhrwaldstraße), 44265 Dortmund</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Ruhrwaldstraße) von L 556 (Wittbräuker Straße) bis A 45 Kreuz Dortmund-Süd [8], 44265 Dortmund</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 673</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 673 (Schützenstraße) von Emil-Rohrmann-Straße bis L 677 (Schwerter Straße), 58239 Schwerte</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 677</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 677 (Schwerter Straße) von L 673 (Schützenstraße) bis Kreisverkehr Schwerter Straße, 59439 Holzwickede</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 678</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 678 (Unnaer Straße) von Kreisverkehr Schwerter Straße bis B 1, 59423 Unna</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 von L 678 (Feldstraße) bis A 1 Kreuz Dortmund/Unna [84], 59423 Unna</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Hansestraße) von K 42 (Am Dornbusch) bis Abzweig B 54 (Westfalenstraße), 48165 Münster</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Glasuritstraße) von B 54 (Westfalenstraße) bis K 11 (Glasuritstraße/Zufahrt LKW-Parkplatz), 48165 Münster</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 61</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 61 (Abschnitte 59, 59.1, 59.2 und 60.1; Ostwestfalendamm, Südring) von A 33 AS Bielefeld-Brackwede [19] bis L 756 (Südring), 33647 Bielefeld</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 61</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 61 (Abschnitte 59, 59.1, 59.2 und 60.1; Ostwestfalendamm, Südring) von A 33 AS Bielefeld-Brackwede [19] bis L 756 (Südring), 33647 Bielefeld</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 756</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 756 Abschnitte 32 und 33 (Südring) von B 61 (Ostwestfalendamm, Südring) bis Duisburger Straße, 33647 Bielefeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Duisburger Straße von L 756 (Südring) bis Enniskillener Straße, 33647 Bielefeld</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Enniskillener Straße von Duisburger Straße bis Enniskillener Straße 19, 33647 Bielefeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 712n</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 712n (Ostwestfalenstraße) von A 2 AS Ostwestfalen/Lippe [28] bis L778 (Altenhagener Straße), 32052 Herford</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Elverdisser Straße) von L 712n (Ostwestfalenstraße) bis Röntgenstraße, 32052 Herford</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 778</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 778 (Elverdisser Straße) von L 712n (Ostwestfalenstraße) bis Röntgenstraße, 32052 Herford</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Röntgenstraße von L 778 (Elverdisser Straße) bis Röntgenstraße 8, 32052 Herford</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 239</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 239 (Abschnitte 54.2 bis 56) von Ahmser Straße/Planckstraße bis Bielefelderstraße, 32051 Herford</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 61</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 61 (Abschnitte 77.1, 77.2 und 78) im Kreuzungbereich mit der B 239, 32051 Herford</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bielefelder Straße von B 239/B 61 bis Westring, 32051 Herford</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westring von Bielefelder Straße bis Westring 143, 32051 Herford</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 58</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 58 (Schermbecker Landstraße) von A 3 AS Wesel [6] bis Am Schornacker, 46485 Wesel</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Schornacker von B 58 (Schermbecker Landstraße) bis Am Schornacker 103, 46485 Wesel</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 220</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 220 (Emmericher Straße, Klever Straße) von A 3 AS Emmerich [3a], 46446 Emmerich am Rhein bis B 9 (Klever Ring), 47533 Kleve</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 9 (Klever Ring) von B 220 (Emmericher Straße) bis Flutstraße, 47533 Kleve</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Flutstraße von B 9 (Klever Ring) bis Kanalstraße, 47533 Kleve</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kanalstraße von Flutstraße bis Sommerdeich, 47533 Kleve</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Sommerdeich von Kanalstraße bis Sommerdeich 3, 47533 Kleve</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 9 (B 9 – Klever Straße – Gocher Landstraße – Nassauerallee – Uedemer Straße – Klever Ring) von A 57 AS Kleve [2], 47574 Goch bis B 220 (Emmericher Straße), 47533 Kleve</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 59</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 59 (Venloer Straße) von A 1 AS Köln-Bocklemünd [102] bis Biesterfeldstraße, 50829 Köln</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Biesterfeldstraße von B 59 (Venloer Straße) bis Biesterfeldstraße 4, 50829 Köln</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 256</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 256 von A 4 AS Reichshof/Bergneustadt [26] bis L 344, 51580 Reichshof</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 344</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 344 von B 256 bis L 324 (Odenspieler Straße), 51580 Reichshof</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 324</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 324 (Odenspieler Straße) bis Nordstraße, 51597 Morsbach</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nordstraße von L 324 (Odenspieler Straße) bis Nordstraße 2, 51597 Morsbach</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 252</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 252 (Ostwestfalenstraße) Abschnitte 74 bis 80 von B 64 bis L 616 (Hegge), 32839 Steinheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 616</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 616 (Hegge) von B 252 (Ostwestfalenstraße) bis Siemensstraße, 32839 Steinheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensstraße von L 616 (Hegge) bis Siemensstraße 17, 32830 Steinheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 557</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 557 (Hansastraße) Abschnitte 22 bis 26 von A 30 AS Bünde [27] bis L 876 (Bünder Straße), 32289 Rödinghausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 876</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 876 (Bünder Straße) von L 557 (Hansastraße) bis Werkstraße, 32289 Rödinghausen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werkstraße ab L 876 (Bünder Straße) bis Werkstraße 3, 32289 Rödinghausen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 221</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 221 (Broeckhuysener Straße) von A 40 AS Straelen [2] bis B 58 (Xantener Straße), 47638 Straelen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 58</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 58 (Xantener Straße) von B 221 (Broeckhuysener Straße) bis L 361 (Arcener Straße), 47638 Straelen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 361</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 361 (Arcener Straße – Kevelaerer Straße – Wachtendonker Straße) von B 58 (Xantener Straße) bis L 480 (Walbecker Straße), 47608 Geldern</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 480</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 480 (Walbecker Straße) von L 361 (Wachtendonker Straße) bis Wiesenstraße, 47608 Geldern</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wiesenstraße von L 480 (Walbecker Straße) bis Milchweg, 47608 Geldern</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Milchweg von Wiesenstraße bis Milchweg 66, 47608 Geldern</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 475</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 475 von A 1 AS Ladbergen [74] bis K 11 (Saerbecker Straße/Am Kanal), 49549 Ladbergen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 11</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Saerbecker Straße/Am Kanal) von B 475 bis Heinrich-Büssing-Straße, 49549 Ladbergen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 11 (Saerbecker Straße/Am Kanal) von B 475 bis Heinrich-Büssing-Straße, 49549 Ladbergen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heinrich-Büssing-Straße von K 11 (Am Kanal) bis Heinrich-Büssing-Straße 6, 49549 Ladbergen</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heinrich-Büssing-Straße von K 11 (Am Kanal) bis Heinrich-Büssing-Straße 6, 49549 Ladbergen</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 54</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 54 (Robert-Bosch-Straße) von K 53 (Reckenfelder Straße) bis K 54 (Robert-Bosch-Straße/Gemeindegrenze Emsdetten-Greven), 48282 Emsdetten</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 54</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 54 (Robert-Bosch-Straße) von K 54 (Robert-Bosch-Straße/Gemeindegrenze Emsdetten-Greven) bis Abzweig Hollefeldstraße (Gemeindegrenze), 48268 Greven</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hollefeldstraße von Robert-Bosch-Straße bis Hollefeldstraße 57, 48282 Emsdetten</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Otto-Lillienthal-Straße von K 1 (Airportallee) bis Otto-Lillienthal-Straße 34, 48268 Greven</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 481</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 481 (Emsdettener Damm) von Abzweig B 219 (Ibbenbürener Damm) bis K 54 (Robert-Bosch-Straße), 48268 Greven</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 54</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 54 (Robert-Bosch-Straße) von B 481 (Emsdettener Damm) bis Abzweig Werner-von-Siemens-Straße, 48268 Greven</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Werner-von-Siemens-Straße von K 54 (Robert-Bosch-Straße) bis Abzweig Franz-Fischer-Weg, 48268 Greven</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Franz-Fischer-Weg von Werner-von-Siemens-Straße bis Franz-Fischer-Weg 5 (Einfahrt DHL Frachtzentrum), 48268 Greven</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 225</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 225 (Dorstener Straße) von A 52 AS Marl-Frentrop [46] bis B 225 (Marler Straße), 45770 Marl</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 225</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B225 (Marler Straße) von B 225 (Dorstener Straße) bis Abzweig Gottlieb-Daimler-Straße, 46282 Dorsten</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gottlieb-Daimler-Straße von B225 (Marler Straße) bis Abzweig Lünsingskuhle, 46282 Dorsten</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lünsingskuhle von Gottlieb-Daimler-Straße bis Lünsingstraße 70, 46282 Dorsten</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 579</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 579 (Laerstraße) von B 54 bis Abzweig Lindenstraße, 48341 Altenberge</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lindenstraße von L 579 (Laerstraße) bis Siemensstraße, 48341 Altenberge</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensstraße von L 579 (Laerstraße) bis Siemensstraße 50, 48341 Altenberge</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kümperstiege von L 874 bis Siemensstraße, 48341 Altenberge</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Forststraße von A 59 AS Düsseldorf-Benrath [22] bis Cäcilienstraße, 40597 Düsseldorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hasselstraße von Forststraße bis Hasselsstraße 6 – 14, 40597 Düsseldorf</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 355</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 355 (Asbrucher Straße) von A 535 AS Wülfrath [4] bis Kreisverkehr L74/Dieselstraße, 42489 Wülfrath</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 355</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 355 (Asbrucher Straße) von A 535 AS Wülfrath [4] bis Kreisverkehr L 74/Dieselstraße, 42489 Wülfrath</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dieselstraße von Kreisverkehr L 74/Dieselstraße bis Dieselstraße 35, 42489 Wülfrath</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Anrather Straße von A 44 AS Krefeld-Forstwald [24] bis Anrather Straße 660, 47804 Krefeld</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 9 (Oberschlesienstraße) von A 44 AS Krefeld-Fichtenhain [25] bis Anrather Straße, 47807 Krefeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Anrather Straße von B 9 (Oberschlesienstraße) bis Anrather Straße 660, 47804 Krefeld</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 807</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 807 (An der Kohlenbahn) von A1 AS Volmarstein [89] bis K 15 (Vogelsanger Straße), 58300 Wetter (Ruhr)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 15</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 15 (Vogelsanger Straße) von L 807 (An der Kohlenbahn) bis An der Knorr-Bremse, 58300 Wetter (Ruhr)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Knorr-Bremse von K 15 (Vogelsanger Straße) bis An der Knorr-Bremse 6, 58300 Wetter (Ruhr)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Ottostraße von A40 AS Bochum-Wattenscheid-West [29] bis K 9 (BO) Berliner Straße, 44866 Bochum</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 9 (Berliner Straße) von Ottostraße bis Schlaraffiastraße, 44867 Bochum</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schlaraffiastraße von K 9 (Berliner Straße) bis Schlaraffiastraße 1 – 10, 44867 Bochum</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 33</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 33 von A 1 AS Weilerswist-West [110a] bis L 163, 53919 Weilerswist</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 163</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 163 (Bonner Straße) von L 33 bis Osttangente, 53919 Weilerswist</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Osttangente von L 163 (Bonner Straße) bis Osttangente 7, 53919 Weilerswist</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 115</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 115 von Autobahnende A1 bis B 258, 53945 Blankenheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 258</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 258 von L 115 bis L 167, 53945 Blankenheim</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 167</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 167 von B 258 bis L 65, 53945 Blankenheim</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 167</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 167 von B 258 bis L 65, 5394 Blankenheim</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 65</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 65 von L167 bis Landesgrenze Rheinland-Pfalz, 53945 Blankenheim</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hitdorfer Straße von A 59 AS Monheim-Süd [26/1] bis Langenfelder Straße, 53171 Leverkusen</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hitdorfer Straße von A 59 AS Monheim-Süd [26/1] bis Langenfelder Straße, 53171 Leverkusen</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von Rheinuferstraße bis Industriestraße 7, 40789 Monheim am Rhein</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 773</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 776 von A 44 AS Büren [60] bis Oberer Westring, 33142 Büren</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Oberer Westring von L 776 (Hellweg) bis Westring, 33142 Büren</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Westring von Oberer Westring bis Heidfeld, 33142 Büren</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heidfeld von Westring bis Heidfeld 6, 33142 Büren</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lehrhovebruch von A 42 AS Gelsenkirchen-Heßler [15] bis Bruchstraße, 45883 Gelsenkirchen</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Lehrhovebruch von A 42 AS Gelsenkirchen-Heßler [15] bis Bruchstraße, 45883 Gelsenkirchen</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bruchstraße von Lehrhovebruch bis Grothusstraße 90a, 45883 Gelsenkirchen</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Völklinger Straße zwischen Südring und Plockstraße, 40221 Düsseldorf</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Völklinger Straße) zwischen Südring und Plockstraße, 40221 Düsseldorf</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Plockstraße von Völklinger Straße bis Holzstraße, 40221 Düsseldorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Holzstraße, 40221 Düsseldorf</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fringsstraße, 40221 Düsseldorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hamburger Straße zwischen Fringsstraße und Wesermünder Straße, 40221 Düsseldorf</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wesermünderstraße zwischen Hamburger Straße und Hausnummer 17, DCH Düsseldorfer Container Hafen GmbH, 40221 Düsseldorf</td>
+</tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Wesermünder Straße zwischen Hamburger Straße und Hausnummer 17, DCH Düsseldorfer Container Hafen GmbH, 40221 Düsseldorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Fallhammer, 40221 Düsseldorf</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 336</td>
@@ -9125,7 +9370,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in 51597 Morsbach (Oberbergischer Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in 51597 Morsbach (Oberbergischer Kreis)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -9140,192 +9385,184 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Franz-Greiß-Straße von Geestemünder Straße bis Ende Sackgasse in 50735 Köln-Niehl</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 336</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 336 (Waldbröler Straße) von B 256 in 51580 Reichshof bis Krottdorfer Straße in 51597 Morsbach (Oberbergischer Kreis)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 475</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 475 von A 44 AS Soest-Ost [57] bis Oestinghauser Landstraße, 59494 Soest</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in 51597 Morsbach (Oberbergischer Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Oestinghauser Landstraße von B 475 bis Schleswiger Ring, 59494 Soest</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Starenweg von Krottdorfer Straße bis Starenweg 2 in 51597 Morsbach (Oberbergischer Kreis)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schleswiger Ring/Bergenring von Oestinghauser Landstraße bis K 10 (Bergenring), 59494 Soest</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 10</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 10 (Bergenring) von Bergenring/Schleswiger Ring bis L 670 (Hammer Landstraße), 59494 Soest</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 670</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 670 (Hammer Landstraße) von K 10 (Bergenring) bis Hammer Landstraße, 59494 Soest</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hammer Landstraße von Hammer Landstraße 1 bis Bergenring, 59494 Soest</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hammer Landstraße von L 670 (Hammer Landstraße) bis Hammer Landstraße 1, 59494 Soest</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bergenring von Hammer Landstraße bis Schleswiger Ring, 59494 Soest</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 549</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 549 (Bürener Straße) von A 44 AS Geseke [59] bis B 1 (Südring – Salzkottener Straße), 59590 Geseke</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Salzkottener Straße) von L 549 (Bürener Straße) bis K 55 (Sundern), 33154 Salzkotten</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 von A 33 AS Paderborn-Elsen [26] bis Dubelohstraße, 33104 Paderborn</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Schleswiger Ring von Bergenring bis Oestinghauser Landstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dubelohstraße von B 1 bis Marienlohstraße, 33104 Paderborn</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Oestinghauser Landstraße von Schleswiger Ring bis L 475</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Marienlohstraße von Dubelohstraße bis An der Talle, 33102 Paderborn</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 475 von Oestinghauser Landstraße bis A 44 AS Soest-Ost [57]</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">An der Talle von Marienlohstraße bis An der Talle 27 – 31, 33102 Paderborn</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 549 von A 44 AS Geseke [59] bis B 1, 59590 Geseke</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 (Salzkottener Straße – Paderborner Straße) von A 33 AS Paderborn-Zentrum [27] bis L 776, 33154 Salzkotten</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Bundesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 1 von L 549 bis Bezirksgrenze Arnsberg/Detmold</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 776</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 776 von B 1 (Paderborner Straße) bis A 44 AS Büren [60], 33142 Büren</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindesstraße Paderborn</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von An der Talle 27 – 31 auf die Marienloherstraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 55</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 55 (Sundern) von B1 (Salzkottener Straße) bis L 636 (Hauptstraße), 33154 Salzkotten-Verne</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindesstraße Paderborn</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Marienloherstraße in Dubelohstraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 636</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 636 (Hauptstraße) von K 55 (Sundern) bis K 55 (Mühlendamm), 33154 Salzkotten-Verne</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindesstraße Paderboorn</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dubelohstraße bis B1</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 55</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 55 (Mühlendamm – Boker Damm – Verner Straße) von L 636 (Hauptstraße) bis L 549 (Heitwinkel), 33129 Delbrück</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von Dubelohstraße bis Auffahrt A33</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 549</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 549 (Heitwinkel) von K 55 (Verner Straße) bis L 751 (Boker Straße), 33129 Delbrück</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L776</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von Abfahrt A33 Ausfahrt PB-Zentrum bis Auffahrt Büren auf die A44</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 751</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 751 (Boker Straße – Thüler Straße) von L 549 (Heitwinkel) bis Thüler Straße 102, 33154 Salzkotten</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Kreisstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K55 Sundern von B1 bis Hauptstraße Verne, 33154 Salzkotten-Verne</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L636 Hauptstraße von Sundern bis Mühlendamm, 33154 Salzkotten-Verne</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Kreisstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K55 Mühlendamm, Boker Damm und Verner Straße von Hauptstraße Verne bis Heitwinkel Ringboke, 33129 Delbrück</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K55 Heitwinkel von Verner Straße bis Boker Straße,33129 Delbrück</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L549 Boker Staße und Thülerstraße von Heitwinkel bis Thülerstraße 102, 33154 Salzkotten</td>
-</tr>
-<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Albert-Kemmerich-Straße 1 von Albert-Kemmerich-Straße bis Heggener Weg, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heggener Weg von Albert-Kemmerich-Straße bis Im Schalbenohl, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeidenstraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Schwalbenohl von Heggener Weg bis Am Sturzenberg, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Sturzenberg von Im Schwalbenohl bis Finnentroper Straße, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Finnentroper Straße von Am Sturzenberg bis Bahnhofstraße, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Bahnhofstraße von Finnentroper Straße bis Am Zollstock, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Zollstock von Bahnhofstraße bis Kölner Straße, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kölner Straße von Am Zollstock bis Am Eckenbach, 57439 Attendorn</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Eckenbach von Kölner Straße bis Am Eckenbach 10-14, 57439 Attendorn</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Eckenbach von Kölner Straße bis Am Eckenbach 10 – 14, 57439 Attendorn</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Askay 1 von Askay bis Gutenbergstraße, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gutenbergstraße von Askay bis Zeppelinstraße, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zeppelinstraße von Gutenbergstraße bis Daimlerstraße, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Daimlerstraße von Zeppelinstraße bis Heggener Weg, 57439 Attendorn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heggener Weg von Daimlerstraße bis Albert-Kemmerich-Straße, 57439 Attendorn</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Albert-Kemmerich-Straße 1 von Heggener Weg bis Albert-Kemmerich-Straße, 57439 Attendorn</td>
 </tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 644</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 644 (Hammerschmidtstraße – Schlachthofstraße – Wakefield Straße) von A 42 AS Herne-Wanne [19] bis L 639 (Berliner Straße), 44649 Herne</td>
+</tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hammerschmidtstraße von A 42 AS Herne-Wanne [19] bis L 639, 44649 Herne</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 639</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 639 (Berliner Straße) von L 644 (Wakefield Straße) bis Bezirksgrenze Münster</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 639 von Hammerschmidtstraße bis Bezirksgrenze Münster</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 597</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 597 (Zum Habichtswald) von BAB 30 AS Lotte [13] bis Abzweig K 81 (Industriestraße), 49492 Westernkappeln</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 81</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 81 (Industriestraße) von L 597 (Zum Habichtswald) bis K 81 (Industriestraße), 49492 Westernkappeln</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 597</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 597 (Tecklenburger Straße) von B 475 bis Abzweig Rickermanns Esch, 49549 Ladbergen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rickermanns Esch von L 597 (Tecklenburger Straße) bis Rickermanns Esch 7, 49549 Ladbergen</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Harmsweg 1 bis K 40</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 482</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 482 von A 2 AS Ports Westfalica [33] bis K 40 (Vlothoer Straße), 32457 Porta Westfalica</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 40</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vlothoer Str. von Harmsweg bis B 482</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Bundesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 Kasseler Straße von A44 AS Marsberg [63] bis B 7 Westheimer Straße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 40 (Vlothoer Straße) von B 482 bis Harmsweg, 32457 Porta Westfalica</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Bundesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 Westheimer Straße von B7 Kasseler Straße bis B 7 Bredelarer Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Harmsweg von K 40 (Vlothoer Straße) bis Harmsweg 1, 32457 Porta Westfalica</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Bundesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 Bredelarer Straße von B7 Westheimer Straße bis L 870</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 7</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 7 (Kasseler Straße – Westheimer Straße – Bredelarer Straße) von A44 AS Marsberg [63] bis L 870, 34431 Marsberg</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landesstraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 870 von B 7 Bredelarer Straße bis Am Meilenstein, 34431 Marsberg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 870</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 870 von B 7 (Bredelarer Straße) bis Am Meilenstein, 34431 Marsberg</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -9333,31 +9570,199 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hans-Günther-Sohl Straße Ein- und Ausfahrt in das Krefelder DSV-Firmengelände über das Tor 1 und 2 Hans-Günther-Sohl Straße bis Nirostastraße, 47807 Krefeld</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nirostastraße von B 9 (Oberschlesienstraße) bis Hans-Günther-Sohl-Straße, 47807 Krefeld</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Nirostastraße in Fahrtrichtung B9 bis Bundestraße B9 Kreuzung Oberschlesienstraße, 47807 Krefeld</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hans-Günther-Sohl-Straße von Nirostastraße bis Hans-Günther-Sohl-Straße 1, 47807 Krefeld</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 9</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Freigabe von Kreuzung B9 Oberschlesienstr./Nirostastr. bis A44 Anschlussstelle Krefeld-Fichtenhain [25] ist bereits durch die Freigabe der Zufahrt ab A44 AS-Fichtenhain [25] bis zum Autohof Fichtenhain erteilt.</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 860</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von L 546 bis L 777 KVP Löhner Str./Brückenstr. Inklusive der Auffahrtsarme zur B 61 (ehem. BAB 30)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Löhner Str vom KVP bis Kampstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 860 (Brückenstraße) von L 546 (Werster Straße), 32549 Bad Oeynhausen, bis L 777 KVP Löhner Straße/Brückenstraße inklusive der Auffahrtsarme zur L 777, 32584 Löhne</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kampstraße von der Löhner Straße bis zur Betriebsstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Löhner Straße vom KVP L 777/L860 bis Kampstraße, 32584 Löhne</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kampstraße von Löhner Straße bis Betriebsstraße, 32584 Löhne</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Betriebsstraße von Kampstraße bis Betriebsstraße 1, 32584 Löhne</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 155</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 155 (Rheinberger Straße) von A 57 AS Rheinberg [7] bis L 137 (Moerser Straße), 47495 Rheinberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 137</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 137 (Moerser Straße) von L 155 (Rheinberger Straße) bis K 35 (Alte Landstraße), 47495 Rheinberg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 35</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 35 (Alte Landstraße) von L 137 (Moerser Straße) bis Alte Landstraße 2, 47495 Rheinberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Minkeldonk von K 31 (Rheinberger Heide) bis K 35 (Alte Landstraße), 47495 Rheinberg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Unnaer Straße) von A 1 AS Kamen-Zentrum [83] bis L 678 (Unnaer Straße), 59174 Kamen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 678</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 678 (Unnaer Straße) von B 233 (Unnaer Straße) bis Kamen Karree, 51974 Kamen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kamen Karree von L 678 (Unnaer Straße) bis Mönninghoffs Feld, 59425 Unna</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Mönningshoffs Feld von Kamen Karree bis Mönningshoffs 5, 59425 Unna</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 422</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 422 (Brachter Straße – Meiersberger Straße), 40882 Ratingen, von A 44 AS Ratingen-Ost [34] bis L 403 (Mettmanner Straße), 42489 Wülfrath</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 355</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 355 (Asbrucher Sraße) von A 535 AS Wülfrath [4] bis Dieselstraße, 42489 Wülfrath</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Dieselstraße von L 355 (Asbrucher Straße) bis Kruppstraße, 42489 Wülfrath</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Kurppstraße von Dieselstraße bis Tönisheider Straße, 42489 Wülfrath</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Tönisheider Straße von Kruppstraße bis L 403 (Wilhelm Straße), 42489 Wülfrath</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 403</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 403 (Wilhelm Straße – Mettmanner Straße) von Tönisheider Straße bis L 422 (Meiersberger Straße), 42489 Wülfrath</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Zur Fliethe von L 422 (Meiersberger Straße) bis Fortuna Straße, 42489 Wülfrath</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Fortuna Straße von Zur Fliethe bis Fortuna Straße 11, 42489 Wülfrath</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 233</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 233 (Unnaer Straße) von A 1 AS Kamen-Zentrum [83] bis Henry-Everling-Straße, 59174 Kamen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Henry-Everling-Straße von B 233 (Unnaer Straße) bis Henry-Everling-Straße 1, 59174 Kamen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 56</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 56 von A 46 AS Heinberg [4] bis Grenzübergang D/NL, 52538 Selfkant</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 410</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 410 von B 56 bis Grenzübergang D/NL, 52538 Gangelt</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 221</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 221 von A 46 AS Heinsberg [4] bis K 5 (Karl-Arnold-Straße), 52525 Heinsberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 5</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 5 (Gladbacher Straße/Karl-Arnold-Straße) von A 46 AS Dremmen [5] bis Industriestraße, 52525 Heinsberg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße von K 5 (Karl-Arnold-Straße) bis Rudolf-Diesel-Straße, 52525 Heinsberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Rudolf-Diesel-Straße von Industriestraße über Abzweig Rudolf-Diesel-Straße bis Humboldtstraße, 52525 Heinsberg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Humboldtstraße von Rudolf-Diesel-Straße bis Siemensstraße, 52525 Heinsberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Siemensstraße von Humboldtstraße bis Industriestraße in 52525 Heinsberg</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Am Weidenhof von K 5 (Gladbacher Straße) bis Am Weidenhof 3, 52525 Heinsberg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 57</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 57 von A 46 AS Erkelenz-Süd [8] bis Luxemburger Straße, 41812 Erkelenz</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Luxemburger Straße von B 57 bis Brüsseler Allee, 41812 Erkelenz</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Brüsseler Allee von Luxemburger Straße bis Straßburger Allee, 41812 Erkelenz</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Straßburger Allee bis Straßburger Allee 4, 41812 Erkelenz</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 518</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 518 (Nordlippestraße) von A 1 AS Hamm Bockum [80] bis B 54 (Nordlippering), 59368 Werne</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 54</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 54 (Nordlippering) von L 518 (Nordlippestraße) bis L 507 (Selmer Landstraße), 59368 Werne</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 507</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 507 (Selmer Landstraße/Werner Straße) von B 54 (Nordlippering), 59368 Werne, bis K 44 (Zeche-Hermann-Wall), 59379 Selm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 44</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 44 (Zeche-Hermann-Wall) von L 507 (Werner Straße) bis B 236 (Kreisstraße), 59379 Selm</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 236</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">B 236 von K 44 (Zeche-Hermann-Wall) bis K 8 (Gutenbergstraße), 59379 Selm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 8 (Gutenbergstraße) von B 236 (Kreisstraße) bis Harkortstraße, 59379 Selm</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Harkortstraße von K 8 (Gutenbergstraße) bis Harkortstraße 14, 59379 Selm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 403</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 403 (Hochdahler Straße/Ostring) von A 46 Kreuz Hilden [28] bis L 208 (Nordring), 40724 Hilden</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 208</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">L 208 (Nordring) von L 403 (Ostring) bis Diekhaus, 40724 Hilden</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Diekhaus von L 208 (Nordring) bis Diekhaus 22 – 24, 40724 Hilden</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 6</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">K 6 (Brassertstraße – Wulfener Straße) von A 52 AS Marl-Brassert [47] bis Brassertstraße, 45768 Marl</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td data-valign="top" data-charoff="50">Betriebsstraße von der Kampstraße bis Frimengelände Kottmeyer</td>
+<td data-valign="top" data-charoff="50">Brassertstraße von K 6 (Wulfener Straße) bis Brassertstraße 212, 45768 Marl</td>
 </tr>
 </tbody>
 </table>
@@ -9366,8 +9771,8 @@ Nachgeordnetes Streckennetz Rheinland-Pfalz:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -9531,7 +9936,7 @@ jeweils in beide Fahrrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 540</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 Ausfahrt Bahnhofstraße/Maximilianstraße, 76744 Wörth am Rhein bis Mercedesstraße, 76744 Wörth am Rhein</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 Ausfahrt Bahnhofstraße/Maximilianstraße, 76744 Wörth am Rhein bis Mercedesstraße, 76744 Wörth am Rhein</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 542</td>
@@ -9595,239 +10000,275 @@ jeweils in beide Fahrrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 47 über Hans-Julius-Ahlmann-Straße, Augsbergweg bis Werftstraße 2, 56626 Andernach</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 271 über Karl-Heinz-Kipp-Straße bis Justus-von-Liebig-Straße 5, 55232 Alzey</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 47 über Hans-Julius-Ahlmann-Straße, Augsbergweg bis Werftstraße 2, 56626 Andernach</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 539 über In der Fellach bis Waldstückerring 51, 76756 Bellheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 265 über Rheinstraße, Brunnenstraße bis Am Lauterberg 27, 57614 Berod (bei Hachenburg)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 419 über Globusallee bis Betriebszufahrt Firma Globus, 55411 Bingen am Rhein</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 1 bis Industriestraße 6, 67240 Bobenheim-Roxheim</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L141 bis Europa-Allee 65, 54343 Föhren</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 141 bis Europa-Allee 65, 54343 Föhren</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 über Im Spitzenbusch bis BASF-Kläranlage, 67227 Frankenthal (Pfalz)</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 35 über Hafenstraße bis Siegfried-Jantzer-Straße 6, bis Siebeinstraße 1 und bis Mercedes-Benz-Straße 1, 76726 Germersheim</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 35 über Hafenstraße bis Siegfried-Jantzer-Straße 6, bis Siebeinstraße 1 und bis Mercedes-Benz-Straße 1, 76726 Germersheim</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Vulkanring, 54568 Gerolstein</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 242 über Willy-Brandt-Allee bis Albert-Schweitzer-Straße 1a, 55459 Grolsheim</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 530 über Böhler Straße, Raiffeisenstraße bis Am Schachtelgraben 15, 67454 Haßloch</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 413 bis L 305, Wiedstraße, 56249 Herschbach</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gewerbepark W II, 76863 Herxheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 15 (66989 Hohfröschen) bis Gewerbepark 7, 66989 Höhfröschen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 98 bis August-Horch-Straße 20, 56759 Kaisersesch</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 367 über Hans-Geiger-Straße, Marie-Curie-Straße bis Werner-Heisenberg-Straße 1, 67661 Kaiserslautern</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A6 (AS Kaiserslautern-Einsiedlerhof) über Jacob-Pfeiffer-Straße, bis Von-Miller-Straße und von B 270 über Opelkreisel bis Von-Miller-Straße und Von-Miller-Straße, 67661 Kaiserslautern</td>
-</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS Kaiserslautern-Einsiedlerhof) über Jacob-Pfeiffer-Straße, bis Von-Miller-Straße und von B 270 über Opelkreisel bis Von-Miller-Straße und Von-Miller-Straße, 67661 Kaiserslautern</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 542 über Industriestraße, Barthelsmühlring, Horstring bis Erlenbachweg 1a und 1b, 76870 Kandel</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 bis August-Horch-Straße 7a, 56070 Koblenz</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 125 bis Am Rübenacher Wald 9, Zaunheimer Straße 7 und Im Sinderfeld 4, 56072 Koblenz</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Meurinstraße, 56630 Kretz</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 256 über Alliger Weg bis Waldstraße 17, 56642 Kruft</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 42 bis Max-Schwarz-Straße 3, 56112 Lahnstein</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 509 bis Landkommissärstraße 3, 76829 Landau in der Pfalz</td>
 </tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 bis August-Horch-Straße 7a, 56070 Koblenz</td>
+</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 125 bis Am Rübenacher Wald 9, Zaunheimer Straße 7 und Im Sinderfeld 4, 56072 Koblenz</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Meurinstraße, 56630 Kretz</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 256 über Alliger Weg bis Waldstraße 17, 56642 Kruft</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 42 bis Max-Schwarz-Straße 3, 56112 Lahnstein</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 509 bis Landkommissärstraße 3, 76829 Landau in der Pfalz</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 48 über Weidenstraße bis An der Altnah 1, 55450 Langenlonsheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 31 über Im Alten Zoll bis In den Lachenäckern 6, 67360 Lingenfeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 über Am Hansenbusch bis BASF Tor 15, 67069 Ludwigshafen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 60 (AS Hechtsheim-West) über Ludwig-Erhard-Straße bis Robert-Bosch-Straße 35, 55129 Mainz</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 643 (AS Mainz-Mombach) über Rheinallee, Auenstraße bis Ingelheimstraße 1 – 3, 55120 Mainz</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 306 bis Auf der Weid 1 – 15, 56242 Marienrachdorf</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 327 über Elgendorfer Straße bis Horresser Berg und Horresser Berg, 56410 Montabaur</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 327 bis Hans-Georg-Mettler-Straße 8, 54497 Morbach</td>
+</tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Abzweig B 269 über Bischofsdhroner Straße, Industriestraße bis Hochwaldstraße 22, 54497 Morbach</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 93 über Rudolf-Diesel-Straße bis Nikolaus-Otto-Straße 3, 56727 Mayen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 67 bis Konrad-Zuse-Straße 7, 54522 Nerdlen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 42 über Rudolf-Diesel-Straße bis Rostocker Straße 14, 56566 Neuwied und von B 42 über Breslauer Straße bis Rostocker Straße 14, 56566 Neuwied</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 412 bis Industriegebiet Scheid 12, 56651 Niederzissen</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 256 über Weyerbuscher Weg bis Erlenstraße 9, 56587 Oberhonnefeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 509 und von K 40 über Ottersheimer Straße bis Interpark 20, 76877 Offenbach an der Queich</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 412 bis Industriegebiet Scheid 12, 56651 Niederzissen</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 15 (66989 Petersberg) bis Staffelhofer Weg 1, 66989 Petersberg</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 117 bis Ludwig-Erhard-Straße 17, 56637 Plaidt</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">KVP im Zuge der L 53/Einmündung B 50, 54518 Platten</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 113 über Trimbser Straße bis August-Horch-Straße 16, 56751 Polch</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Große Ahlmühle, 76865 Rohrbach</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L123 über Auf dem Dorn bis Ochtendunger Straße 30, 56648 Saffig</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 123 über Auf dem Dorn bis Ochtendunger Straße 30, 56648 Saffig</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 401 bis Am Sörgenlocher Weg 1, 55291 Saulheim</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 62 über Bahnhofstraße bis Industriestraße 33, 57584 Scheuerfeld</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 305 über Im Geisenborn, Hammermühler Weg, Schützstraße und von L 304 über Schützstraße bis Werkszufahrt Firma Schütz, 56242 Selters (Westerwald)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 Ausfahrt Lindenstraße/Koblenzer Straße über Koblenzer Straße, Trifterweg, Mosaikweg bis Rastenweg 8, 53489 Sinzig</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 39 über Industriestraße, Stockholmer Straße bis Göteborger Straße 1, 67346 Speyer</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 602/B 49 über Verteilerkreis, Loebstraße bis Rudolf-Diesel-Straße 7, 54292 Trier</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Hubertusstraße, Rheinstraße, 57614 Wahlrod</td>
 </tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 317 bis Bongard-und-Lind-Straße 1, 56414 Weroth</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 317 bis Bongard-und-Lindstraße 1, 56414 Weroth</td>
+</tr>
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von KVP 54518 Platten über Benninghovenstraße, Dr.-Oetker-Straße, Zum Rachtiger Wald, Im Haag bis zum Werksgelände Firma Dr. Oetker, 54516 Wittlich</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von L 540 über Mercedesstraße bis Mercedes-Benz Werk Tor 2, 76744 Wörth am Rhein</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 Ausfahrt Forlacher Straße/Daimlerstraße, 76744 Wörth am Rhein über Forlacher Straße, Daimlerstraße bis Mercedes-Benz Werk Tor 1, 76744 Wörth am Rhein</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von K 25 über Hafenstraße, Mobilstraße, Dr. Hans-Mohr-Straße bis Am Oberwald 15, 76744 Wörth am Rhein</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 über Dr.-Otto-Röhm-Straße bis Hafenstraße 99, 67547 Worms</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 9 bis Petrus-Dorn-Straße 20, 67547 Worms</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td data-valign="top" data-charoff="50">von L 425 bis Mittelrheinstraße 23 und bis Hochrheinstraße 12, 67550 Worms-Rheindürkheim</td>
+<td data-valign="top" data-charoff="50">von L 425 bis Mittelrheinstraße 23 und bis Hochrheinstraße 12, 67550 Worms-Rheindürkheim</td>
 </tr>
 </tbody>
 </table>
@@ -9836,8 +10277,8 @@ Nachgeordnetes Streckennetz Saarland:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -9889,7 +10330,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 111</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS St. Ingbert-Mitte) bis Südstraße 51, 66386 St. Ingbert</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 6 (AS St. Ingbert-Mitte) bis Abzweig Südstraße, 66386 St. Ingbert</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 119</td>
@@ -9925,7 +10366,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 287</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A8 (AS Neunkirchen-Wellesweiler) bis Abzweig L 226</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 8 (AS Neunkirchen-Wellesweiler) bis Abzweig L 226</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 315</td>
@@ -9941,7 +10382,7 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südstraße,66701 Beckingen, von Abzweig L 347 bis Südstraße 6, 66701 Beckingen</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südstraße, 66701 Beckingen, von Abzweig L 347 bis Südstraße 6, 66701 Beckingen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -10001,7 +10442,15 @@ jeweils in beide Fahrtrichtungen</th>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südstraße, 66386 St. Ingbert, von L111 bis Südstraße 51</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Südstraße, 66386 St. Ingbert, von Abzweig L111 bis Einmündung Heinrich-Imbusch-Straße</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Heinrich-Imbusch-Straße, 66386 St. Ingbert</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Schiffelland, 66386 St. Ingbert</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
@@ -10028,8 +10477,12 @@ jeweils in beide Fahrtrichtungen</th>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Im Häsfeld, 66802 Überherrn, von Abzweig Industriestraße bis Abzweig Thomas-Dachser-Straße</td>
 </tr>
 <tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Thomas-Dachser-Straße, 66802 Überherrn</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße</td>
-<td data-valign="top" data-charoff="50">Thomas-Dachser-Straße, 66802 Überherrn</td>
+<td data-valign="top" data-charoff="50">Werner-Stickling-Straße, 66740 Saarlouis</td>
 </tr>
 </tbody>
 </table>
@@ -10038,8 +10491,8 @@ Nachgeordnetes Streckennetz Sachsen:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -10061,7 +10514,7 @@ K 7433</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 6<br />
 S 8a</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Goßkugel) über B 6, S 8a und Hans-Wittwer-Straße bis Zufahrt Flughafen Leipzig/Halle TOR 71 und weiter bis TOR 70</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Großkugel) über B 6, S 8a und Hans-Wittwer-Straße bis Zufahrt Flughafen Leipzig/Halle TOR 71 und weiter bis TOR 70</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 6529</td>
@@ -10075,7 +10528,7 @@ S 8a</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
 K 7424</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Leipzig-Mitte) über B 2 bis Abzweig Pröttitz über K 7424/Pröttitzer Straße nach Krostitz, Mutschlenaer Straße 14<br />
-(in Krostitz ausschließlich auf Kreisstraße K 7424 bleibend/die von dieser Straße abzweigenden kommunalen Teilstücke, die ebenfalls die Straßennamen Pröttitzer Straße oder Mutschlenaer Straße haben, dürfen nicht befahren werden)<br />
+(in Krostitz ausschließlich auf Kreisstraße K 7424 bleibend/die von dieser Straße abzweigenden kommunalen Teilstücke, die ebenfalls die Straßennamen Pröttitzer Straße oder Mutschlenaer Straße haben, dürfen nicht befahren werden)<br />
 und ab Abzweig Pröttitz über B2 Dübener Straße bis S4 Delitzscher Straße und rechts Hilchenbacher Straße bis Krostitz, Hilchenbacher Straße 20</td>
 </tr>
 <tr class="odd">
@@ -10092,7 +10545,7 @@ S 51<br />
 S 57<br />
 S 241<br />
 S 191n</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Thüringen/Sachsen über B 7 Eschefelder Kreuz auf S 51 Richtung Niederfrohna, weiter S 57, weiter über S 241 auf A 72 (AS Niederfrohna) über AK Chemnitz auf A 4 über AD Dresden-Westauf A 17 bis AS Dresden-Prohlis über S 191n/Tschirnhausstraße und Michaelisstraße bis Nickerner Weg 8</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von LG Thüringen/Sachsen über B 7 Eschefelder Kreuz auf S 51 Richtung Niederfrohna, weiter S 57, weiter über S 241 auf A 72 (AS Niederfrohna) über AK Chemnitz auf A 4 über AD Dresden-Westauf A 17 bis AS Dresden-Prohlis über S 191n/Tschirnhausstraße und Michaelisstraße bis Nickerner Weg 8</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 173<br />
@@ -10113,7 +10566,7 @@ K 7807</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 92<br />
 S 311<br />
 S 312</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Plauen-Süd) über B 92 und S 312, bis Theumaer Straße 9 in Oelsnitz oder ab B 92, S 311, Gewerbegebiet An der neuen Welt bis Am Alten Bahndamm, Oelsnitz</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Plauen-Süd) über B 92 und S 312, bis Theumaer Straße 9 in Oelsnitz oder ab B 92, S 311, Gewerbegebiet An der neuen Welt bis Am Alten Bahndamm, Oelsnitz</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
@@ -10143,7 +10596,7 @@ S 286</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-Ost) über S 283, S 286, Gewerbestraße Mülsengrund, B 93 (AS Crossen), Thurmer Straße, Pölbitzer Brücke, Pölbitzer Straße, Alfred-Schön-Allee bis Zwickau, Dorotheenstraße 41</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 173<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 298<br />
 K 7816</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Treuen) über S 298 und K 7816 bis Treuen, Treuener Höhe 1 – 4</td>
 </tr>
@@ -10159,7 +10612,7 @@ S 255</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 173</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 17 (AS Dresden-Gorbitz) über B 173/Coventrystraße, Fröbelstraße über Waltherstraße bis Dresden, Potthoffstraße (GVZDresden)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 17 (AS Dresden-Gorbitz) über B 173/Coventrystraße, Fröbelstraße über Waltherstraße bis Dresden, Potthoffstraße (GVZ Dresden)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 92</td>
@@ -10175,7 +10628,7 @@ S 255</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K6529</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Leipzig-Messegelände) über Messe-Allee/K 6529 bis Leipzig, Am alten Flughafen 1</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Leipzig-Messegelände) über Messe-Allee/K 6529 bis Leipzig, Am alten Flughafen 1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2<br />
@@ -10195,25 +10648,25 @@ K6529</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Leipzig-Mitte) über B 2 bis Kossaer Straße, Leipzig</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2 Gemeinde-<br />
-verbindungsstraße (Regensburger Straße/ehem. S9), K6529</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2 Gemeindeverbindungsstraße (Regensburger Straße/ehem. S9), K6529</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kossaer Straße, Leipzig über B 2 Regensburger Straße und K 6529 bis BMW-Allee, Leipzig</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 2</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kossaer Straße, Leipzig über B 2, A 14 (AS Leipzig-Mitte), A 14 (AS Leipzig-Messegelände) bis BMW-Allee, Leipzig</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kossaer Straße, Leipzig über B 2, A 14 (AS Leipzig-Mitte), A 14 (AS Leipzig-Messegelände) bis BMW-Allee, Leipzig</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße bis Grenzstraße, Dresden</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 97</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Dresden-Flughafen) über B97 Hermann-Reichelt-Straße bis Grenzstraße, Dresden</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 1</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Leipzig-Nord) über S 1 bis Zufahrt Kölner Straße 9, Radefeld/Schkeuditz</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 282</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-West) über S 293, S 282/Lengenfelder Straße bis Christoph-Graupner-Straße 2, Kirchberg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 282<br />
+S 293</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-West) über S 293, S 282/Lengenfelder Straße bis Christoph-Graupner-Straße 2, Kirchberg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
@@ -10225,7 +10678,7 @@ S 293</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 169<br />
 S 200</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200, Kreuzung Brettmühle, B 169 bis Chemnitzer Straße 61B, Frankenberg</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200, Kreuzung Brettmühle, B 169 bis Chemnitzer Straße 61B, Frankenberg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 169<br />
@@ -10243,46 +10696,37 @@ S 201</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Hainichen) über S 201, B 169 bis Chemnitzer Straße 61B, Frankenberg</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50"> </td>
-</tr>
-<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 175</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Glauchau-Ost) über B 175, Am Schafteich, bis Zufahrt Am Schafteich 2, Glauchau</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
 B 175<br />
 S 283<br />
 S 286</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-Ost) über S 283, S 286/Gewerbestraße Mülsengrund, AS Crossen, B 93 über B 175, Am Schafteich bis Zufahrt Am Schafteich 2, Glauchau</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
 B 175</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Zufahrt VW Sachsen GmbH, Werk Mosel (Zwickau, Glauchauer Straße 40, K 9316/Moseler Allee) über B 93, B 175/Zwickauer Straße über B 175, Am Schafteich bis Zufahrt Am Schafteich 2, Glauchau</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 34</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Berbersdorf) über S 34 Richtung Roßwein bis Zufahrt Gewerbegebiet Logistikzentrum Edeka</td>
-</tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
-B 176</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Knoten A 72/B 93 bei Borna über Leipziger Straße B 176/B 93, Sachsenallee, B 176/B 93, B 93, Luckaer Straße, Altenburger Straße bis Stauffenbergstraße 16, Borna</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 34</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Berbersdorf) über S 34 Richtung Roßwein bis Zufahrt Gewerbegebiet Logistikzentrum Edeka</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
 B 175<br />
 S 283</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-West) über S 293, B 175 Sorge, Werdauer Straße, Kopernikusstraße, Jahnstraße, Pölbitzer Straße, Alfred-Schön-Allee bis Dorotheenstraße 41, Zwickau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-Ost) über S 283, B93, B 175 Thurmer Straße, Pölbitzer Brücke, Pölbitzer Straße, Alfred-Schön-Allee bis Dorotheenstraße 41, Zwickau</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93<br />
 B 173<br />
 B 175<br />
 S 293</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-West) über S 293, B173 Reichenbacher Straße, Humboldtstraße, B175/Crimmitschauer Straße, Horchstraße, Pölbitzer Straße, Alfred-Schön-Allee bis Dorotheenstraße 41, Zwickau</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-West) über S 293, B 173 Reichenbacher Straße, Humboldtstraße, B175/Crimmitschauer Straße, Horchstraße, Kolpingstraße, Pölbitzer Straße, Alfred-Schön-Allee bis Dorotheenstraße 41, Zwickau</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 1<br />
@@ -10295,7 +10739,8 @@ S 8a</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Großkugel) über B 6, Hans-Grade-Straße bis Am Exer, Leipzig oder An der Salzstraße, Leipzig</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B169</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 169<br />
+K 7814</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Plauen-Ost) über B 169, K 7814 bis Zum Plom (Gewerbegebiet), Neuensalz</td>
 </tr>
 <tr class="even">
@@ -10312,8 +10757,8 @@ S 293</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Glauchau-West) über S 288 Höckendorfer Straße, Kreisverkehr Zwickauer Straße 2. Ausfahrt, S 288/Seiferitzer Allee bis Werdauer Allee, Meerane</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 95</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Pulsnitz) über S 95, Pulsnitzer Straße bis An den Breiten, 01454 Leppersdorf</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 177</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Pulsnitz) über S 177, Pulsnitzer Straße bis An den Breiten, 01454 Leppersdorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 93</td>
@@ -10329,44 +10774,78 @@ S 293</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 283</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A72 (AS Zwickau-Ost) über S 283 nach Reinsdorf, Gabelsbergerstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Zwickau-Ost) über S 283 nach Reinsdorf, Gabelsbergerstraße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A9 (AS Wiedemar) über S 1 zur Airterminal-Straße, bis Kreisverkehr, Ausfahrt Airterminal-Straße. Airterminal-Straße 4 Zufahrt Fa. Harry-Brot GmbH<br />
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Wiedemar) über S 1 zur Airterminal-Straße, bis Kreisverkehr, Ausfahrt Airterminal-Straße. Airterminal-Straße 4 Zufahrt Fa. Harry-Brot GmbH<br />
 Rückfahrt:<br />
 Wiedemar, Airterminal-Straße, S 1, An der Halleschen Straße, S 1, (AS Wiedemar) A 9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 200<br />
 B 169</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200, Kreuzung Brettmühle, B 169 bis Frankenberger Straße 151a</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200, Kreuzung Brettmühle, B 169 bis Frankenberger Straße 151a</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B97</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße, B97, Flughafenstraße, Karl-Marx-Straße, Königsbrücker Landstraße, Königsbrücker Straße, Meschwitzstraße, Am Kohleplatz, An der Schleife 6</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 97</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße, B 97, Flughafenstraße, Karl-Marx-Straße, Königsbrücker Landstraße, Königsbrücker Straße, Meschwitzstraße, Am Kohleplatz, An der Schleife 6</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B94<br />
-B169<br />
-S299</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A72 (AS Treuen) über S299 auf B169 bis Rodewisch, B94 auf B169 bis Am Graben 2, Rodewisch</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 94<br />
+B 169<br />
+S 299</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Treuen) über S299 auf B169 bis Rodewisch, B 94 auf B 169 bis Am Graben 2, Rodewisch</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B169</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Graben 2, 08228 Rodewisch über B169 bis Erschließungsstraße, 08237 Wernesgrün/Steinberg (Wernesgrüner Brauerei GmbH)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 169</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Am Graben 2, 08228 Rodewisch über B 169 bis Erschließungsstraße, 08237 Wernesgrün/Steinberg (Wernesgrüner Brauerei GmbH)</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S1<br />
-S8<br />
-B6</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Schkeuditz) über S 8 oder von A 14 (AS Leipzig/Nord) über S 1, Poststraße; weiter über S 8a, Radefelder Allee, B6 Neue Hallesche Straße, rechts Strahmelner Allee, Kreisverkehr 1. Ausfahrt Zufahrt Firma DHG Dräxlmaier<br />
-Rückfahrt: Firma DHG Dräxlmaier Kreisverkehr 3. Ausfahrt, Wiesenring, Stahmelner Allee, links B6 Neue Hallesche Straße, S 8a Radefelder Allee über S 1 Poststraße zur A 14 (AS Leipzig/Nord) oder S 8 zur A 14 (AS Schkeuditz)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 1<br />
+S 8<br />
+B 6</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Schkeuditz) über S 8 oder von A 14 (AS Leipzig/Nord) über S 1, Poststraße; weiter über S 8a, Radefelder Allee, B6 Neue Hallesche Straße, rechts Stahmelner Allee, Kreisverkehr 1. Ausfahrt Zufahrt Firma DHG Dräxlmaier<br />
+Rückfahrt: Firma DHG Dräxlmaier Kreisverkehr 3. Ausfahrt, Wiesenring, Stahmelner Allee, links B 6 Neue Hallesche Straße, S 8a Radefelder Allee über S 1 Poststraße zur A 14 (AS Leipzig/Nord) oder S 8 zur A 14 (AS Schkeuditz)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B176<br />
-B93</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A72 (AS Borna/Nord) über Leipziger Straße B176/B93, links Gewerbepark Borna-Ost bis Zufahrt Fa. Lekkerland</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 176<br />
+B 93</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 72 (AS Borna/Nord) über Leipziger Straße B 176/B 93, links Gewerbepark Borna-Ost bis Zufahrt Fa. Lekkerland</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 101</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Gewerbestraße 12, Nossen über Zellsteig, B 101, Augustusberg 62a und weiter über B 101, A 4 (AS Siebenlehn)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">S 243<br />
+S 244</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 72 (AS Chemnitz-Röhrsdorf) über S 243, Hartmannsdorfer Straße bis S 244, Ostring 6, 09212 Limbach-Oberfrohna</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Landstraße<br />
+Ortsstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Abfahrt von BAB A 4 AS Glauchau-West<br />
+Links abbiegend in die Höckendorfer Straße<br />
+Übergehend in den Seiferitzer Weg<br />
+Danach übergehend in die S288<br />
+Kurz nach dem Ortseingang links abbiegend in die Siemensstraße<br />
+Übergehend in die Ludwig-Erhardt-Straße<br />
+Rechts abbiegend in die Peniger Straße<br />
+Übergehend in die Boschstraße<br />
+Emons Spedition GmbH, Boschstr. 16, 08371 Glauchau ist Zielstation</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Ortsstraße<br />
+Landstraße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Emons Spedition GmbH, Boschstr. 16, 08371 Glauchau ist Startpunkt<br />
+Übergehend in die Peniger Straße<br />
+Linksabbiegend in die Ludwig-Erhardt-Straße<br />
+Übergehend in die Siemensstraße<br />
+Rechts abbiegend auf die S288<br />
+Übergehend in den Seiferitzer Weg<br />
+Übergehend in die Höckendorfer Straße<br />
+Rechts abbiegend auf die BAB A 4 AS Glauchau-West</td>
 </tr>
 <tr class="odd">
 <td colspan="2" style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Sonderziele Sachsen:</td>
@@ -10386,8 +10865,8 @@ Nachgeordnetes Streckennetz Sachsen-Anhalt:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -10408,9 +10887,14 @@ Gemeindestraßen</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Halle-Ost) über L 165, H.-D.-Genscher-Straße bis Ernst-Abbe-Straße 1, 06188 Landsberg</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">L 165<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 165<br />
 Gemeindestraßen</td>
-<td data-valign="top" data-charoff="50">von A 14 (AS Halle-Ost) über L 165, Orionstraße bis Polarisstraße 3, 06116 Halle (Saale)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 14 (AS Halle-Ost) über L 165, Orionstraße bis Polarisstraße 3, 06116 Halle (Saale)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">L 169<br />
+Gemeindestraßen</td>
+<td data-valign="top" data-charoff="50">von A 14 (AS Gröbers) über L 169, Delitzscher Str. – Südstraße – Industriestraße</td>
 </tr>
 </tbody>
 </table>
@@ -10419,8 +10903,8 @@ Nachgeordnetes Streckennetz Schleswig-Holstein:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -10450,7 +10934,7 @@ K 31</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 203</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Rendsburg/Büdelsdorf) über B 203 (Borgstedtfelde, Hollerstraße) bis Ulrich-Harms-Straße, 24782 Büdelsdorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Rendsburg/Büdelsdorf) über B 203 (Borgstedtfelde, Hollerstraße) bis Ulrich-Harms-Straße, 24782 Büdelsdorf</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 205</td>
@@ -10480,16 +10964,17 @@ B 5</td>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 13<br />
 K 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Lübeck-Genin) über K 15 (Baltische Allee), K 13 (Malmöstraße) bis Revalstraße 1, 23560 Lübeck</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 20 (AS Lübeck-Genin) über K 15 (Baltische Allee), K 13 (Malmöstraße) bis Revalstraße 1, 23560 Lübeck</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lübeck-Moisling) über Padelügger Weg, Kieler Straße bis Gewerbegebiet Roggenhorst, 23556 Lübeck</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lübeck-Moisling) über Padelügger Weg, Kieler Straße bis Gewerbegebiet Roggenhorst, 23556 Lübeck</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 5<br />
-K 25</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lübeck-Zentrum) über K 5 (Stockelsdorfer Straße), K 25 (Bei der Lohmühle), Karlstraße, Einsiedelstraße, Frankfurter Straße bis Nordlandkai, 23554 Lübeck</td>
+K 25<br />
+</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS Lübeck-Zentrum) über K 5 (Stockelsdorfer Straße), K 25 (Bei der Lohmühle), Karlstraße, Einsiedelstraße, Frankfurter Straße bis Nordlandkai, 23554 Lübeck</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 104<br />
@@ -10553,12 +11038,12 @@ K 93</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 215<br />
 B 76<br />
 K 1</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 215 (AS Kiel Zentrum) über B 76, K 1 (Wellseedamm), K 16 (Edisonstraße), Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 215 (AS Kiel Zentrum) über B 76, K 1 (Wellseedamm), K 16 (Edisonstraße), Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 21/B 404<br />
 K 16</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21/B 404 (Stadtgrenze Kiel) über K 16 (Edisonstraße), Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21/B 404 (Stadtgrenze Kiel) über K 16 (Edisonstraße), Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 76<br />
@@ -10570,7 +11055,8 @@ L 15</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 76<br />
 B 404<br />
 L 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Industriestraße 32, 24963 Tarp über L 15, A 7, A 210, A 215, B 76, B 404, Wellseedamm, Edisonstraße bis Bunsenstraße 1d, 24145 Kiel</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Industriestraße 32, 24963 Tarp über L 15, A 7, A 210, A 215, B 76, B 404, Wellseedamm, Edisonstraße bis Bunsenstraße 1d, 24145 Kiel<br />
+</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 205<br />
@@ -10591,7 +11077,7 @@ K 25</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 15</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Tarp) über L 15, Industriestraße, Boschstraße, Gutenbergring bis Industriestraße 32, 24963 Tarp</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS Tarp) über L 15, Industriestraße, Boschstraße, Gutenbergring bis Industriestraße 32, 24963 Tarp</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 15<br />
@@ -10693,13 +11179,13 @@ L 103</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 52</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21 (AS Trappenkamp) auf K 52 Ricklinger Straße über Segeberger Straße, Hermannstädter Straße bis Neue Straße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 21 (AS Trappenkamp) auf K 52 Ricklinger Straße über Segeberger Straße, Hermannstädter Straße bis Neue Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">K 80<br />
 K 26<br />
 L 314</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Reinbek) über K 80, K 26 (Sachsenwaldstraße), L 314 bis Sachsenwaldstraße 55–65, 24165 Reinbek</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 24 (AS Reinbek) über K 80, K 26 (Sachsenwaldstraße), L 314 bis Sachsenwaldstraße 55 – 65, 24165 Reinbek</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 52<br />
@@ -10733,20 +11219,20 @@ K 39</td>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 328<br />
 L 121</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A7 (AS 13 Neumünster Nord) über L 328, weiter über L 121 Itzehoer Straße bis Aldi Zentrallager Nortorf, An der Automeile 1, 24589 Nortorf</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 7 (AS 13 Neumünster Nord) über L 328, weiter über L 121 Itzehoer Straße bis Aldi Zentrallager Nortorf, An der Automeile 1, 24589 Nortorf</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 432</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS 16 Scharbeutz) über B 432 weiter über Hinrichskrog bis Aldi Zentrallager Scharbeutz, Hinrichskrog 1, 23684 Scharbeutz</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 1 (AS 16 Scharbeutz) über B 432 weiter über Hinrichskrog bis Aldi Zentrallager Scharbeutz, Hinrichskrog 1, 23684 Scharbeutz</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 202<br />
 L 255</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 210 (AS Schacht-Audorf) bis L 255 Zum Hafen, über Marie-Curie-Straße bis Sport Tiedje GmbH, Gustav-Robert-Kirchhoff-Straße</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Von A 210 (AS Schacht-Audorf) bis L 255 Zum Hafen, über Marie-Curie-Straße bis Sport Tiedje GmbH, Gustav-Robert-Kirchhoff-Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 328</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gewerbepark Eichhof, Neuenbrook (Gemeindestraße) Neumünster über L 328 bis A 7 (AS 15 Neumünster Süd)</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Gewerbepark Eichhof, Neuenbrook (Gemeindestraße) Neumünster über L 328 bis A 7 (AS 15 Neumünster Süd)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">B 76</td>
@@ -10761,9 +11247,13 @@ L 255</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS 18 Kaltenkirchen (A 7), über L 320 (Kaltenkirchener Straße), Heinrich-Brockmann-Straße bis Heinrich-Brockmann-Straße 1, 24568 Nützen</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">L 320<br />
-L 210</td>
-<td data-valign="top" data-charoff="50">von AS 18 Kaltenkirchen (A 7), über L 320 (Kieler Straße), L 210 (Norderstraße), L 210 (Barmstedter Straße), Am Springmoor bis Gewerbegebiet Moorkaten, 24568 Kaltenkirchen</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">L 320<br />
+</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von AS 18 Kaltenkirchen (A 7), über L 320 (Kieler Straße), L 210</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">L 210</td>
+<td data-valign="top" data-charoff="50">(Norderstraße), L 210 (Barmstedter Straße), Am Springmoor bis Gewerbegebiet Moorkaten, 24568 Kaltenkirchen</td>
 </tr>
 </tbody>
 </table>
@@ -10772,8 +11262,8 @@ Nachgeordnetes Streckennetz Thüringen:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 18%" />
-<col style="width: 82%" />
+<col style="width: 19%" />
+<col style="width: 81%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -10784,11 +11274,13 @@ jeweils in beide Fahrtrichtungen</th>
 </thead>
 <tbody data-valign="top">
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu L 3007</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu L 3007</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Rudolf-Loh-Straße 1 über Ferdinand-Porsche-Straße, Siemensstraße bis L 3007, 07501 Gera</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Gera-Langenberg) über L 3007 bis Abzweig Siemensstraße, 07501 Gera</td>
 </tr>
 <tr class="odd">
@@ -10806,7 +11298,8 @@ zu B 247</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Herrenhöfer Landstraße 4 über Gehrengraben, Westfalenstraße bis B 247, 99885 Ohrdruf</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße über B 7, B 247 zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße über B 7, B 247<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Gotha) über B 247, B 7, Gleichestraße bis Kindleber Straße 99, 99867 Gotha</td>
 </tr>
 <tr class="odd">
@@ -10819,7 +11312,9 @@ zu B 247</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von B 247 über Birkunger Straße, Vorm Pfaffenstiege bis Boschstraße 22, 37327 Leinefelde-Worbis</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße, L 1021, L 1022 zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße,<br />
+L 1021, L 1022<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Gerstungen) über L 1022, L 1021 bis Auf der Höhe 2, 99834 Gerstungen/Untersuhl</td>
 </tr>
 <tr class="even">
@@ -10837,7 +11332,9 @@ zu L 1070</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Oststraße 6 über Geraer Straße bis A 4 (AS Hermsdorf-Ost), 07629 Hermsdorf</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße, K 564, L 1095 zu B 90</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße,<br />
+K 564, L 1095<br />
+zu B 90</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Empestraße 1 über Am Pfaffenhügel, An der Linde, K 564, L 1095 bis B 90, 07929 Saalburg-Ebersdorf</td>
 </tr>
 <tr class="even">
@@ -10845,7 +11342,8 @@ zu L 1070</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Kreisverkehr An der Schwellenbeize über L 1014 bis B 247, 37327 Leinefelde-Worbis</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von Im Gewerbepark 5 über K 102, Quirla bis A 4 (AS Stadtroda), 07646 Bollberg</td>
 </tr>
 <tr class="even">
@@ -10859,42 +11357,109 @@ L 1095</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Industriestraße bis L 1095 und B 282 bis A 9, 07907 Schleiz</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Nohra) über B 85, Abzweig Am Troistedter Weg bis Stangenallee 1, 99425 Nohra</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 4</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 4</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Ronneburg) bis Neue Straße 2, 04626 Löbichau</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 4</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Neudietendorf) über L 1044<br />
-Thöreyer Straße, Industriestraße, Garantstraße, Arnstädter Straße, L 1044 bis A 4 (AS Neudietendorf)<br />
-Am Sülzenbrückener Weg zwischen Thöreyer Straße und Garantstraße<br />
-Am Burgsteig 99334 Amt Wachsenburg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 4</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Neudietendorf) über L 1044
+<dl>
+<dt>–</dt>
+<dd>
+Thöreyer Straße, Industriestraße, Garantstraße, Arnstädter Straße, L 1044 bis A 4 (AS Neudietendorf)
+</dd>
+<dt>–</dt>
+<dd>
+Am Sülzenbrückener Weg zwischen Thöreyer Straße und Garantstraße
+</dd>
+<dt>–</dt>
+<dd>
+Am Burgsteig
+</dd>
+</dl>
+99334 Amt Wachsenburg</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße zu A 9</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße<br />
+zu A 9</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 9 (AS Dittersdorf) über L 1077 bis Leiten 3, 07907 Dittersdorf</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße, L 1358, L 1359 zu L 1361</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße,<br />
+L 1358, L 1359<br />
+zu L 1361</td>
 <td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Schmölln) über L 1361, L 1359, L 1358 bis Industriegebiet Nörditzer Höhe, 04639 Gößnitz</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">GVZ Erfurt und ILZ über B 7, L 1056 zu A 4</td>
-<td data-valign="top" data-charoff="50">von A 4 (AS Erfurt-Vieselbach) über L 1056, B 7, GVZ und ILZ in 99098 Erfurt<br />
-GVZ Erfurt:<br />
-– August-Borsig-Straße<br />
-– Bei den Foschäckern<br />
-– Im Mittelfelde<br />
-– In der Hochstedter Ecke<br />
-– In der Langen Else<br />
-– Heinrich-Queva-Straße<br />
-– An der Büßlebener Grenze<br />
-– An der Flurscheide<br />
-ILZ Erfurt:<br />
-– Joseph-Meyer-Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">GVZ Erfurt und ILZ über B 7, L 1056<br />
+zu A 4</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Erfurt-Vieselbach) über L 1056, B 7, GVZ und ILZ in 99098 Erfurt<br />
+GVZ Erfurt:
+<dl>
+<dt>–</dt>
+<dd>
+August-Borsig-Straße
+</dd>
+<dt>–</dt>
+<dd>
+Bei den Foschäckern
+</dd>
+<dt>–</dt>
+<dd>
+Im Mittelfelde
+</dd>
+<dt>–</dt>
+<dd>
+In der Hochstedter Ecke
+</dd>
+<dt>–</dt>
+<dd>
+In der Langen Else
+</dd>
+<dt>–</dt>
+<dd>
+Heinrich-Queva-Straße
+</dd>
+<dt>–</dt>
+<dd>
+An der Büßlebener Grenze
+</dd>
+<dt>–</dt>
+<dd>
+An der Flurscheide
+</dd>
+</dl>
+ILZ Erfurt:
+<dl>
+<dt>–</dt>
+<dd>
+Joseph-Meyer-Straße
+</dd>
+</dl></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße über L 3080 zu A 38</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 38 (AS Nordhausen-West) über L 3080, Abzweig Darrweg, Kreisverkehr in Richtung Zeppelinweg bis Straße der Einheit 56, 99734 Nordhausen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße über B 247 zu A 38</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 38 (AS Leinefelde-Worbis) über B 247, L 1032 bis Kreisverkehr Birkunger Straße/Abzweig Milchhof bis Birkunger Straße 63, 37327 Leinefelde</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gemeindestraße über B 84 zu A 4</td>
+<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">von A 4 (AS Eisenach-Ost) über B 84 (alt L 2113), Abzweig Gewerbegebiet Kindel bis Industriestraße 6, 99820 Hörselberg-Hainich</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">A 4 (AS Bucha)<br />
+über L 2309</td>
+<td data-valign="top" data-charoff="50">Ortsdurchfahrt Schorba bis Abzweig Am Amselberg 1, 07751 Bucha</td>
 </tr>
 </tbody>
 </table>
@@ -10903,9 +11468,9 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Bayern):
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 35%" />
-<col style="width: 30%" />
-<col style="width: 35%" />
+<col style="width: 34%" />
+<col style="width: 27%" />
+<col style="width: 39%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -10919,164 +11484,164 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Bayern):
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Rüdenhausen<br />
 (Marktstraße 37, 97355 Rüdenhausen)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Wiesentheid (75)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Wiesentheid (75)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/B 286/St 2420/St 2421</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Geiselwind<br />
 (Scheinfelder Straße 15,<br />
-96160 Geiselwind</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Geiselwind (76)</td>
+96160 Geiselwind)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Geiselwind (76)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/St 2257/Scheinfelder Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Neumarkt<br />
 (Ludwig-Erhard-Ring 2,<br />
 92348 Berg bei Neumarkt in der Oberpfalz)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Neumarkt idOPf (92a)</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/Karl-Schiller-Straße/Ludwig-<br />
-Erhard-Ring</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Neumarkt i.d.OPf. (92a)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/Karl-Schiller-Straße/Ludwig-Erhard-Ring</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Parsberg<br />
 (Im Grund 1,<br />
 92331 Parsberg)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Parsberg (94)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Parsberg (94)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/St 2234/Steinmühler Straße 7/Im Grund</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Hengersberg<br />
 (Donaustraße 4 und 8,<br />
 94491 Hengersberg)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Hengersberg (111)</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/B 533/St 2125/St 2126/<br />
-Donaustraße</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Hengersberg (111)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 3/B 533/St 2125/St 2126/Donaustraße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Aurach<br />
 (Steinauer Weg 50, 91589 Aurach)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Aurach (50)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Aurach (50)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 6/St 1066</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Herrieden<br />
 (Am Eichelberg 2, 91567 Herrieden)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Herrieden (51)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Herrieden (51)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 6/St 2248/Am Eichelberg</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Gollhofen<br />
 (Industriestraße 1, 97258 Ippesheim)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Gollhofen (105)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Gollhofen (105)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 7/B 13/Industriestraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Günzburg (Süd)<br />
 (Wilhelm-Maybach-Straße 3,<br />
 89312 Günzburg)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Günzburg (67)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Günzburg (67)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 8/B 16/Wilhelm-Maybach-Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Jettingen/Scheppach<br />
 (Robert-Bosch-Straße 10,<br />
 89343 Jettingen-Scheppach)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Burgau (69)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Burgau (69)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 8/St 2025/Robert-Bosch-Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Dasing<br />
 (Laimeringer Straße 2, 86453 Dasing)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Dasing (74b)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Dasing (74b)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 8/B 300/Aichacher Straße (AIC10)/Laimeringer Straße (AIC20)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Berg<br />
 (Sieggrubenstraße 5, 95180 Berg)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Berg/Bad Steben (31)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Berg/Bad Steben (31)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9/St 2692/Sieggrubenstraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Hilpoltstein<br />
-(An der Autobahn K 4, 91161 Hilpoltstein)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Hilpoltstein (56)</td>
+(An der Autobahn K 4,<br />
+91161 Hilpoltstein)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Hilpoltstein (56)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9/St 2238/An der Autobahn</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Schweinfurt<br />
-(Straßburgstraße 1, 97424 Schweinfurt)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Schweinfurt-Hafen (6)</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 70/Europa-Allee/Romstraße/<br />
-Straßburgstraße</td>
+(Straßburgstraße 1,<br />
+97424 Schweinfurt)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Schweinfurt-Hafen (6)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 70/Europa-Allee/Romstraße/Straßburgstraße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Knetzgau<br />
 (Steinbruch 12, 97478 Knetzgau)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Knetzgau (11)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Knetzgau (11)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 70/St 2276/Steinbruch</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Pilsting<br />
 (Hietzingerwiesen 4, 94431 Pilsting)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Landau a.d.Isar (22)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Landau a.d.Isar (22)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 92/B 20/Hietzingerwiesen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Thiersheim<br />
 (Wampener Straße 1,<br />
 95707 Thiersheim)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Thiersheim (11)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Thiersheim (11)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/St 2180/Wampener Straße</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Mitterteich<br />
-(Gottlieb-Daimler-Straße 4-6,<br />
+(Gottlieb-Daimler-Straße 4 – 6,<br />
 95666 Mitterteich)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Mitterteich-Süd (17)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Mitterteich-Süd (17)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/B 299/Gottlieb-Daimler-Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Bergler<br />
-(Am Gewerbepark 2 A,<br />
+(Am Gewerbepark 2a,<br />
 92670 Windischeschenbach)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Windischeschenbach (20)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Windischeschenbach (20)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/St 2181/Am Gewerbepark</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Wernberg-Köblitz<br />
 (Keplerstraße 1,<br />
 92533 Wernberg-Köblitz)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Wernberg-Köblitz (27)</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/B14/Klaus-Conrad-Straße/Keplerstraße 1</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Wernberg-Köblitz (27)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/B14/Klaus-Conrad-Straße/<br />
+Keplerstraße 1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Schwandorf-Mitte<br />
 (Am Richtfeld 1,<br />
 92442 Wackersdorf)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Schwandorf-Mitte (33)</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/B 85/AS Industriegebiet Alberndorf/Gewerbepark Alberndorf/<br />
-Am Richtfeld 1</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Schwandorf-Mitte (33)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/B 85/AS Industriegebiet Alberndorf/Gewerbepark Alberndorf/Am Richtfeld 1</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Inntaler Autohof Raubling<br />
 (Kufsteiner Straße 116,<br />
 83064 Raubling)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Reischenhart (57)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Reischenhart (57)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 93/St 2363/Kufsteiner Straße</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Mühldorf<br />
 (Gewerbepark Frixing 3,<br />
 85153 Erharting)</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Mühldorf-Nord (20)</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS Mühldorf-Nord (20)</td>
 <td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 94/B 299/MÜ 33</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Türkheim<br />
 (Mindelheimer Straße 1,<br />
 86842 Türkheim)</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">AS Bad Wörishofen (20)</td>
-<td style="text-align: left;" data-valign="top" data-charoff="50">A 96/St 2015/Mindelheimer Straße (St 2518)</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">AS Bad Wörishofen (20)</td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">A 96/St 2015/Mindelheimer Straße<br />
+(St 2518)</td>
 </tr>
 </tbody>
 </table>
@@ -11085,15 +11650,15 @@ Geeignete Rastplätze an Bundesautobahnen in Bayern:
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 35%" />
-<col style="width: 30%" />
-<col style="width: 35%" />
+<col style="width: 34%" />
+<col style="width: 27%" />
+<col style="width: 39%" />
 </colgroup>
 <thead data-valign="bottom">
-<tr class="header">
-<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="bottom" data-charoff="50">Rastplatzname</th>
-<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="bottom" data-charoff="50">Name der AS</th>
-<th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="bottom" data-charoff="50">Strecke</th>
+<tr class="header" data-valign="middle">
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Rastplatzname</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Name der AS</th>
+<th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Strecke</th>
 </tr>
 </thead>
 <tbody data-valign="top">
@@ -11101,73 +11666,321 @@ Geeignete Rastplätze an Bundesautobahnen in Bayern:
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Euro Rastpark Schweitenkirchen<br />
 (Robert-Koch-Straße 1,<br />
 85301 Schweitenkirchen)</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">AS Pfaffenhofen (66)</td>
-<td data-valign="top" data-charoff="50">A9/St 2045/Robert-Koch-Straße</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">AS Pfaffenhofen (66)</td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">A 9/St 2045/Robert-Koch-Straße</td>
 </tr>
 </tbody>
 </table>
 
 Geeignete Rastplätze an Bundesautobahnen in Brandenburg:
 
-| Rastplatzname                               | Name der AS                                                     | Strecke |
-|:-------------------------------|:-------------------------------|--------|
-| Rastanlage mit WC Grebser Heide             | zwischen AS Netzen und AS Brandenburg                           | A 2     |
-| Rastanlage mit WC Rietzer Seen              | zwischen AS Netzen und AS Brandenburg                           | A 2     |
-| Rastanlage mit WC Temnitz                   | zwischen AS Brandenburg und AS Wollin                           | A 2     |
-| Rastanlage mit WC Wendgräben                | zwischen AS Brandenburg und AS Wollin                           | A 2     |
-| Tank- und Rastanlage Buckautal-Süd          | zwischen AS Wollin und AS Ziesar                                | A 2     |
-| Tank- und Rastanlage Buckautal-Nord         | zwischen AS Wollin und AS Ziesar                                | A 2     |
-| Tank- und Rastanlage Fläming-West           | zwischen AS Brück und AS Niemegk                                | A 9     |
-| Tank- und Rastanlage Fläming-Ost            | zwischen AS Brück und AS Niemegk                                | A 9     |
-| Rastanlage mit WC Hagen                     | zwischen AS Niemegk und AS Klein Marzehns                       | A 9     |
-| Rastanlage mit WC Rabenstein                | zwischen AS Niemegk und AS Klein Marzehns                       | A 9     |
-| Tank- und Rastanlage Am Fichtenplan-Nord    | zwischen AS Kreuz Schönefeld und AS Rangsdorf                   | A 10    |
-| Tank- und Rastanlage Fichtenplan-Süd        | zwischen AS Kreuz Schönefeld und AS Rangsdorf                   | A 10    |
-| Rastanlage Jünsdorfer Heide                 | zwischen AS Rangsdorf und AS Genshagen                          | A 10    |
-| Tank- und Rastanlage Michendorf-Nord        | zwischen AS Michendorf und AS Ferch                             | A 10    |
-| Tank- und Rastanlage Michendorf-Süd         | zwischen AS Michendorf und AS Ferch                             | A 10    |
-| Tankanlage Wolfslake West                   | zwischen AS Falkensee und AD Havelland                          | A 10    |
-| Tankanlage Wolfslake Ost                    | zwischen AS Falkensee und AD Havelland                          | A 10    |
-| Rastanlage Km 93,600                        | zwischen AS Michendorf und AS Ferch                             | A 10    |
-| Rastanlage Km 95,900                        | zwischen AS Ferch und AD Potsdam                                | A 10    |
-| Rastanlage Km 121,100                       | zwischen AS Phöben und AS Leest                                 | A 10    |
-| Rastanlage Km 133,200                       | zwischen AS Potsdam-Nord und AS Berlin-Spandau                  | A 10    |
-| Rastanlage Km 134,300                       | zwischen AS Potsdam-Nord und AS Berlin-Spandau                  | A 10    |
-| Rastanlage Km 145,600                       | zwischen AS Potsdam-Nord und AS Berlin-Spandau                  | A 10    |
-| Tank- und Rastanlage Berstetal              | zwischen AS Freiwalde und AS Duben                              | A 13    |
-| Tank- und Rastanlage Seeberg-West           | zwischen AS Berlin-Marzahn und AS Berlin-Hellersdorf            | A 10    |
-| Tank- und Rastanlage Seeberg-Ost            | zwischen AS Berlin-Marzahn und AS Berlin-Hellersdorf            | A 10    |
-| Rastanlage mit WC Ukleysee                  | zwischen AD Spreeau und AS Niederlehme                          | A 10    |
-| Rastanlage mit WC Lankensee                 | zwischen AD Spreeau und AS Niederlehme                          | A 10    |
-| Tank- und Rastanlage Buckowsee-Ost          | zwischen AS Bernau-Nord und AS Wandlitz                         | A 11    |
-| Tank- und Rastanlage Buckowsee-West         | zwischen AS Bernau-Nord und AS Wandlitz                         | A 11    |
-| Rastanlage Rathsburgseen Süd                | zwischen AS Finowfurt und AS Werbellin                          | A 11    |
-| Rastanlage Rathsburgseen Nord               | zwischen AS Finowfurt und AS Werbellin                          | A 11    |
-| Rastanlage Randow-Bruch-Nord                | zwischen AS Schmölln und AD Kreuz Uckermark                     | A11     |
-| Rastanlage Randow-Bruch-Süd                 | zwischen AD Kreuz Uckermark und AS Schmölln                     | A11     |
-| Tank- und Rastanlage Biegener Hellen – Süd  | zwischen AS Müllrose und AS Frankfurt (Oder) – West             | A12     |
-| Tank- und Rastanlage Biegener Hellen – Nord | zwischen AS Frankfurt (Oder) – West und AS Müllrose             | A12     |
-| Tank- und Rastanlage Rüblingsheide          | zwischen AS Duben und AS Lübbenau                               | A 13    |
-| Rastanlage mit WC Klockow-Ost               | zwischen LG Mecklenburg-Vorpommern und AS Prenzlau-Ost          | A 20    |
-| Rastanlage Ravensmühle-Ost                  | zwischen LG Mecklenburg-Vorpommern und AS Strasburg (Uckermark) | A20     |
-| Rastanlage Ravensmühle-West                 | zwischen AS Strasburg (Uckermark) und LG Mecklenburg-Vorpommern | A20     |
-| Rastanlage (R) Km 141,800                   | zwischen LG Mecklenburg-Vorpommern und AS Putlitz               | A 24    |
-| Rastanlage (L) Km 141,800                   | zwischen LG Mecklenburg-Vorpommern und AS Putlitz               | A 24    |
-| Rastanlage Kiebitzberg                      | zwischen AS Meyenburg und AS Pritzwalk                          | A 24    |
-| Rastanlage Blesenberg                       | zwischen AS Meyenburg und AS Pritzwalk                          | A 24    |
-| Rastanlage Prignitz-West                    | zwischen AD Wittstock/Dosse und AS Herzsprung                   | A 24    |
-| Rastanlage Prignitz-Ost                     | zwischen AD Wittstock/Dosse und AS Herzsprung                   | A 24    |
-| Rastanlage Km 185,400                       | zwischen AS Herzsprung und AS Neuruppin                         | A 24    |
-| Rastanlage Km 185,600                       | zwischen AS Herzsprung und AS Neuruppin                         | A 24    |
-| Rastanlage Rossower Heide                   | zwischen AS Herzsprung und AS Neuruppin                         | A 24    |
-| Rastanlage Borker See                       | zwischen AS Herzsprung und AS Neuruppin                         | A 24    |
-| Rastanlage Am Rhinluch                      | zwischen AS Neuruppin und AS Neuruppin-Süd                      | A 24    |
-| Rastanlage Ruppiner See                     | zwischen AS Neuruppin und AS Neuruppin-Süd                      | A 24    |
-| Rastanlage Km 222,000                       | zwischen AS Fehrbellin und AS Kremmen                           | A 24    |
-| Rastanlage Km 222,400                       | zwischen AS Fehrbellin und AS Kremmen                           | A 24    |
-| Tank- und Rastanlage Linumer Bruch-Nord     | zwischen AS Fehrbellin und AS Kremmen                           | A 24    |
-| Tank- und Rastanlage Linumer Bruch-Süd      | zwischen AS Fehrbellin und AS Kremmen                           | A 24    |
-| Rastanlage Km 231,200                       | zwischen AS Fehrbellin und AS Kremmen                           | A 24    |
+<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 46%" />
+<col style="width: 10%" />
+</colgroup>
+<thead data-valign="bottom">
+<tr class="header" data-valign="middle">
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Rastplatzname</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Name der AS</th>
+<th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Strecke</th>
+</tr>
+</thead>
+<tbody data-valign="top">
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Grebser Heide</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Netzen und AS Brandenburg</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Rietzer Seen</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Netzen und AS Brandenburg</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Temnitz</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Brandenburg und AS Wollin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Wendgräben</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Brandenburg und AS Wollin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Buckautal-Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Wollin und AS Ziesar</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Buckautal-Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Wollin und AS Ziesar</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Fläming-West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Brück und AS Niemegk</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Fläming-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Brück und AS Niemegk</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Hagen</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Niemegk und AS Klein Marzehns</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Rabenstein</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Niemegk und AS Klein Marzehns</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Am Fichtenplan-Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Kreuz Schönefeld und AS Rangsdorf</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Fichtenplan-Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Kreuz Schönefeld und AS Rangsdorf</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Jünsdorfer Heide</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Rangsdorf und AS Genshagen</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Michendorf-Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Michendorf und AS Ferch</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Michendorf-Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Michendorf und AS Ferch</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tankanlage Wolfslake West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Falkensee und AD Havelland</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tankanlage Wolfslake Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Falkensee und AD Havelland</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 93,600</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Michendorf und AS Ferch</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 95,900</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Ferch und AD Potsdam</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 121,100</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Phöben und AS Leest</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 133,200</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Potsdam-Nord und AS Berlin-Spandau</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 134,300</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Potsdam-Nord und AS Berlin-Spandau</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 145,600</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Potsdam-Nord und AS Berlin-Spandau</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Berstetal</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Freiwalde und AS Duben</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Seeberg-West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Berlin-Marzahn und AS Berlin-Hellersdorf</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Seeberg-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Berlin-Marzahn und AS Berlin-Hellersdorf</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Ukleysee</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AD Spreeau und AS Niederlehme</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Lankensee</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AD Spreeau und AS Niederlehme</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Buckowsee-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Bernau-Nord und AS Wandlitz</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Buckowsee-West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Bernau-Nord und AS Wandlitz</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Rathsburgseen Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Finowfurt und AS Werbellin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Rathsburgseen Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Finowfurt und AS Werbellin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Randow-Bruch-Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Schmölln und AD Kreuz Uckermark</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Randow-Bruch-Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AD Kreuz Uckermark und AS Schmölln</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Biegener Hellen – Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Müllrose und AS Frankfurt (Oder) – West</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Biegener Hellen – Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Frankfurt (Oder) – West und<br />
+AS Müllrose</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Rüblingsheide</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Duben und AS Lübbenau</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 13</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage mit WC Klockow-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen LG Mecklenburg-Vorpommern und<br />
+AS Prenzlau-Ost</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Ravensmühle-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen LG Mecklenburg-Vorpommern und<br />
+AS Strasburg (Uckermark)</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Ravensmühle-West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Strasburg (Uckermark) und<br />
+LG Mecklenburg-Vorpommern</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage (R) Km 141,800</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen LG Mecklenburg-Vorpommern und<br />
+AS Putlitz</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage (L) Km 141,800</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen LG Mecklenburg-Vorpommern und<br />
+AS Putlitz</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Kiebitzberg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Meyenburg und AS Pritzwalk</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Blesenberg</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Meyenburg und AS Pritzwalk</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Prignitz-West</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AD Wittstock/Dosse und AS Herzsprung</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Prignitz-Ost</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AD Wittstock/Dosse und AS Herzsprung</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 185,400</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Herzsprung und AS Neuruppin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 185,600</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Herzsprung und AS Neuruppin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Rossower Heide</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Herzsprung und AS Neuruppin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Borker See</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Herzsprung und AS Neuruppin</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Am Rhinluch</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Neuruppin und AS Neuruppin-Süd</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Ruppiner See</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Neuruppin und AS Neuruppin-Süd</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 222,000</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Fehrbellin und AS Kremmen</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 222,400</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Fehrbellin und AS Kremmen</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Linumer Bruch-Nord</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Fehrbellin und AS Kremmen</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Tank- und Rastanlage Linumer Bruch-Süd</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Fehrbellin und AS Kremmen</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Rastanlage Km 231,200</td>
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">zwischen AS Fehrbellin und AS Kremmen</td>
+<td style="text-align: left;" data-valign="top" data-charoff="50">A 24</td>
+</tr>
+</tbody>
+</table>
 
 Fahrtstrecken zu Autohöfen neben Autobahnen (Hessen):
 
@@ -11180,9 +11993,9 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Mecklenburg-Vorpommern):
 
 <table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
 <colgroup>
-<col style="width: 35%" />
-<col style="width: 30%" />
-<col style="width: 35%" />
+<col style="width: 34%" />
+<col style="width: 27%" />
+<col style="width: 39%" />
 </colgroup>
 <thead data-valign="bottom">
 <tr class="header" data-valign="middle">
@@ -11195,8 +12008,7 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Mecklenburg-Vorpommern):
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Rostock</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">AS 5 Rostock-Nord</td>
-<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 19/L 22/Große Rampe,<br />
-18146 Rostock</td>
+<td style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">A 19/L 22/Große Rampe, 18146 Rostock</td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Müritz</td>
@@ -11231,7 +12043,7 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Mecklenburg-Vorpommern):
 Geeignete Rastplätze an Bundesautobahnen in Mecklenburg-Vorpommern:
 
 | Rastplatzname                                | Name der AS                                  | Strecke |
-|:-------------------------------|--------------------------------|--------|
+|:------------------------------|:--------------------------------|:-------|
 | Tankstelle mit Raststätte Recknitz-Niederung | zwischen AS Laage und AS Glaswitz            | A 19    |
 | Tankstelle mit Raststätte Schönberger Land   | zwischen AS Lüderstorf und AS Schönberg      | A 20    |
 | Tankstelle mit Raststätte Fuchsberg          | zwischen AS Neukloster und AS Kröpelin       | A 20    |
@@ -11242,7 +12054,7 @@ Geeignete Rastplätze an Bundesautobahnen in Mecklenburg-Vorpommern:
 Fahrtstrecken zu Autohöfen neben Autobahnen (Niedersachsen):
 
 | Autohofname                     | Name der AS           | Knotenbezeichnung |
-|:------------------------|----------------------|-------------------------|
+|:------------------------|:-------------------|:---------------------------|
 | Autohof Sittensen               | AS Sittensen          | A 1/L 130         |
 | Autohof Bockel                  | AS Bockel             | A 1/B 71          |
 | Autohof Groß Mackenstedt        | AS Delmenhorst-Ost    | A 1/B 322         |
@@ -11271,89 +12083,25 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Niedersachsen):
 
 Fahrtstrecken zu Autohöfen neben Autobahnen (Nordrhein-Westfalen):
 
-<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
-<colgroup>
-<col style="width: 35%" />
-<col style="width: 30%" />
-<col style="width: 35%" />
-</colgroup>
-<thead data-valign="bottom">
-<tr class="header" data-valign="middle">
-<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Autohofname</th>
-<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Name der AS</th>
-<th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Knotenbezeichnung</th>
-</tr>
-</thead>
-<tbody data-valign="top">
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Senden</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Senden [3]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 43/L 550</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Ladbergen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Ladbergen [74]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 1/B 475/L 597</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Paderborn-Mönkeloh</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Paderborn-Mönkeloh [28]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 33/L 755</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Porta Westfalica</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Porta Westfalica [33]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 2/B 482/Am Autohof</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Köln-Eifeltor</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Köln-Eifeltor [11a]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 4/Am Eifeltor</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Frechen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Frechen [104]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 1/L 296/L 277</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Bad Honnef/Linz</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Bad Honnef/Linz [34]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 3/L 247/K 30<br />
-(Gewerbepark Dachsberg)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Werne</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Hamm Bockum Werne [80]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 1/L 518</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Fichtenhain</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Krefeld-Fichtenhain [25]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 44/B 9/Niroststraße</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Holthausen</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Holthausen [25]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 46/Oerschbachstraße/<br />
-Am Dammsteg/Burgenlandweg</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Wilnsdorf</td>
-<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">AS Wilnsdorf [23]</td>
-<td style="border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">A 45/L 722/Elkersberg</td>
-</tr>
-<tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">Autohof Bünde</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">AS Bünde [27]</td>
-<td data-valign="top" data-charoff="50">A 30/L 557/L 546/Am Autohof</td>
-</tr>
-</tbody>
-</table>
+| Autohofname                | Name der AS                   | Knotenbezeichnung                               |
+|:------------------------|:-------------------|:---------------------------|
+| Autohof Senden             | AS Senden \[3\]               | A 43/L 550                                      |
+| Autohof Ladbergen          | AS Ladbergen \[74\]           | A 1/B 475/L 597                                 |
+| Autohof Paderborn-Mönkeloh | AS Paderborn-Mönkeloh \[28\]  | A 33/L 755                                      |
+| Autohof Porta Westfalica   | AS Porta Westfalica \[33\]    | A 2/B 482/Am Autohof                            |
+| Autohof Köln-Eifeltor      | AS Köln-Eifeltor \[11a\]      | A 4/Am Eifeltor                                 |
+| Autohof Frechen            | AS Frechen \[104\]            | A 1/L 296/L 277                                 |
+| Autohof Bad Honnef/Linz    | AS Bad Honnef/Linz \[34\]     | A 3/L 247/K 30 (Gewerbepark Dachsberg)          |
+| Autohof Werne              | AS Hamm Bockum Werne \[80\]   | A 1/L 518                                       |
+| Autohof Fichtenhain        | AS Krefeld-Fichtenhain \[25\] | A 44/B 9/Niroststraße                           |
+| Autohof Holthausen         | AS Holthausen \[25\]          | A 46/Oerschbachstraße/Am Dammsteg/Burgenlandweg |
+| Autohof Wilnsdorf          | AS Wilnsdorf \[23\]           | A 45/L 722/Elkersberg                           |
+| Autohof Bünde              | AS Bünde \[27\]               | A 30/L 557/L 546/Am Autohof                     |
 
 Fahrtstrecken zu Autohöfen neben Autobahnen (Rheinland-Pfalz):
 
 | Autohofname                   | Name der AS            | Knotenbezeichnung |
-|:------------------------------|------------------------|-------------------|
+|:------------------------------|:-----------------------|:------------------|
 | MAXI-Autohof Kirchheim        | AS Grünstadt           | A 6/B 271         |
 | Raststätte Ramstein           | AS Ramstein-Miesenbach | A 6/L 363         |
 | Euro Rastpark Waldlaubersheim | AS Waldlaubersheim     | A 61/L 236        |
@@ -11363,7 +12111,7 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Rheinland-Pfalz):
 Geeignete Rastplätze an Bundesautobahnen in Sachsen:
 
 | Rastplatzname                     | Name der AS                               | Strecke |
-|:-------------------------------|--------------------------------|--------|
+|:------------------------------|:--------------------------------|:-------|
 | Tank- und Rastanlage Dresdner Tor | zwischen AS Wilsdruff und AD Dresden-West | A 4     |
 | Tank- und Rastanlage Oberlausitz  | zwischen AS Uhyst und AS Salzenforst      | A 4     |
 | Tank- und Rastanlage Muldental    | zwischen AS Klinga und AS Grimma          | A 14    |
@@ -11377,7 +12125,7 @@ Fahrtstrecken zu Autohöfen neben Autobahnen (Schleswig-Holstein):
 Fahrtstrecken zu Autohöfen neben Autobahnen (Thüringen):
 
 | Autohofname           | Name der AS          | Knotenbezeichnung |
-|:----------------------|----------------------|-------------------|
+|:----------------------|:---------------------|:------------------|
 | Autohof Hermsdorf-Ost | AS 56a Hermsdorf-Ost | A 4/L 1070        |
 | Autohof Stadtroda     | AS 55 Stadtroda      | A 4/L 1076        |
 | Autohof Apolda        | AS 50 Apolda         | A 4/B 87          |

@@ -11,7 +11,7 @@
 
 3. trägt zur Verbesserung und Beschleunigung des regulatorischen Lernens bei, für das die Evaluation von Reallaboren eine wichtige Voraussetzung ist,
 
-4. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren,
+4. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren.
 
 (2) Dieses Gesetz gilt für bundesrechtliche Regelungen und für Reallabore, die aufgrund bundesrechtlicher Regelungen ermöglicht werden.
 

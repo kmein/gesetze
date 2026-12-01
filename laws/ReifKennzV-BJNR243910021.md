@@ -7,7 +7,7 @@ Diese Verordnung dient der Durchführung der Verordnung (EU) 2020/740 des Europ�
 
 # § 2 – Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 5 des Energieverbrauchskennzeichnungsgesetzes handelt, wer gegen die Verordnung (EU) 2020/740 des Europäischen Parlaments und des Rates vom 25. Mai 2020 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009 (ABl. L 177 vom 5.6.2020, S. 1; L 241 vom 27.7.2020, S. 46) verstößt, indem er vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 3 des Energieverbrauchskennzeichnungsgesetzes handelt, wer gegen die Verordnung (EU) 2020/740 des Europäischen Parlaments und des Rates vom 25. Mai 2020 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009 (ABl. L 177 vom 5.6.2020, S. 1; L 241 vom 27.7.2020, S. 46) verstößt, indem er vorsätzlich oder fahrlässig
 
 1. entgegen Artikel 4 Absatz 1 nicht sicherstellt, dass einem Reifen oder einem Posten eine dort genannte Reifenkennzeichnung oder ein Produktdatenblatt beigefügt ist,
 

@@ -428,7 +428,7 @@ i. V. m. § 54 Absatz 5 See-BV<br />
 <tr class="odd">
 <td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">17</td>
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Gleichwertigkeitsbescheinigung</td>
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">§ 9 Absatz 5 Satz 1 SeeLG</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">§ 9a Absatz 4 Satz 1 SeeLG</td>
 <td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">140 – 998</td>
 </tr>
 <tr class="even">

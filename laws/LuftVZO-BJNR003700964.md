@@ -1193,82 +1193,73 @@ IV\. Gemeinsame Vorschriften
 
 # Muster 1
 
-(Inhalt: nicht darstellbares Muster eines Eintragungsscheines,  
-Fundstelle: BGBl. I 2008, 1266)
+(Fundstelle: BGBl. I 2008, 1266)
+
+<a href="../normengrafiken/bgbl1_2008/j0029-1266_0010.pdf" class="jurextern" target="_blank" type="pdf" title="PDF-Dokument wird in eigenem Fenster geöffnet">PDF-Dokument wird in eigenem Fenster angezeigt</a>
 
 # Muster 2
 
-(Inhalt: nicht darstellbares Muster eines Lufttüchtigkeitszeugnisses,  
-Fundstelle: BGBl. I 2008, 1267)
+(Fundstelle: BGBl. I 2008, 1267)
+
+<a href="../normengrafiken/bgbl1_2008/j0029-1267_0010.pdf" class="jurextern" target="_blank" type="pdf" title="PDF-Dokument wird in eigenem Fenster geöffnet">PDF-Dokument wird in eigenem Fenster angezeigt</a>
 
 # Muster 3 – (§ 9 Abs. 1 LuftVZO)
 
-(Inhalt: nicht darstellbares Muster eines Lufttüchtigkeitszeugnisses für Luftsportgeräte,  
-Fundstelle: BGBl. I 2008, 1268)
+(Fundstelle: BGBl. I 2008, 1268)
+
+<a href="../normengrafiken/bgbl1_2008/j0029-1268_0010.pdf" class="jurextern" target="_blank" type="pdf" title="PDF-Dokument wird in eigenem Fenster geöffnet">PDF-Dokument wird in eigenem Fenster angezeigt</a>
 
 # Muster 4 – (§ 14 Abs. 2 LuftVZO)
 
-(Inhalt: nicht darstellbares Muster eines Eintragungsscheins für Luftsportgeräte,  
-Fundstelle: BGBl. I 2008, 1268)
+(Fundstelle: BGBl. I 2008, 1268)
 
-# Muster 5
+<a href="../normengrafiken/bgbl1_2008/j0029-1268_0020.pdf" class="jurextern" target="_blank" type="pdf" title="PDF-Dokument wird in eigenem Fenster geöffnet">PDF-Dokument wird in eigenem Fenster angezeigt</a>
 
-(weggefallen)
+# Muster 5 – (weggefallen)
 
 # Muster 6
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1269)
+(Fundstelle: BGBl. I 2008, 1269)
 
 # Muster 6a
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1269)
+(Fundstelle: BGBl. I 2008, 1269)
 
 # Muster 7
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1270)
+(Fundstelle: BGBl. I 2008, 1270)
 
 # Muster 7a
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1270)
+(Fundstelle: BGBl. I 2008, 1270)
 
 # Muster 8
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1271)
+(Fundstelle: BGBl. I 2008, 1271)
 
 # Muster 9
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1271)
+(Fundstelle: BGBl. I 2008, 1271)
 
 # Muster 10
 
-(Inhalt: nicht darstellbares Muster,  
-Fundstelle: BGBl. I 2008, 1272)
+(Fundstelle: BGBl. I 2008, 1272)
 
 # Muster 11a
 
-(Inhalt: nicht darstellbare Abbildung eines Ultraleichtflugzeugs, aerodynamisch gesteuert,  
-Fundstelle: BGBl. I 2008, 1273)
+(Fundstelle: BGBl. I 2008, 1273)
 
 # Muster 11b
 
-(Inhalt: nicht darstellbare Abbildung eines Ultraleichtflugzeugs, schwerkraftgesteuert,  
-Fundstelle: BGBl. I 2008, 1273)
+(Fundstelle: BGBl. I 2008, 1273)
 
 # Muster 12
 
-(Inhalt: nicht darstellbare Abbildung eines Hängegleiters,  
-Fundstelle: BGBl. I 2008, 1274)
+(Fundstelle: BGBl. I 2008, 1274)
 
 # Muster 13
 
-(Inhalt: nicht darstellbare Abbildung eines Gleitsegels,  
-Fundstelle: BGBl. I 2008, 1274)
+(Fundstelle: BGBl. I 2008, 1274)
 
 # Anlage 2 – (zu § 48c)Zu berücksichtigende Informationen gemäß § 48c Abs. 1
 

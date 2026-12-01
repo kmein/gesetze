@@ -97,7 +97,11 @@ L 13 vom 17.1.2020, S. 58; L 335 vom 13.10.2020, S. 20; L 405 vom 2.12.2020
 
 40b. Delegierte Verordnung (EU) 2015/61 in der Fassung vom 10. Februar 2022,
 
-41. Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1).
+41. Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1),
+
+42. Absatzfinanzierungsaufsichtsgesetz,
+
+43. EU-Verbraucherschutzdurchführungsgesetz.
 
 § 1 Nr. 15 Kursivdruck: Dies entspricht der amtlichen Kurzbezeichnung bis 29.4.2011. Anschließend verkündete amtliche Kurzbezeichnungen lauten "ZAG-Instituts-Eigenkapitalverordnung" (seit 30.4.2011 I 288) und "ZAG-Instituts-Eigenmittelverordnung" (seit 14.12.2018 I 2330)
 
@@ -3868,9 +3872,63 @@ die bei mehreren persönlich haftenden Gesellschaftern nach dem Anteil ihrer jew
 <td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
 </tr>
 <tr class="even">
-<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">33.2</td>
-<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">Genehmigung des Einsatzes interner Tester<br />
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">33.2</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Genehmigung des Einsatzes interner Tester<br />
 (Artikel 27 Absatz 2 der Verordnung (EU) 2022/2554)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Individuell zurechenbare öffentliche Leistungen auf der Grundlage des Absatzfinanzierungsaufsichtsgesetzes (AbsFinAG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.1</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Prüfung der Einhaltung der gesetzlichen Vorgaben (§ 3 Absatz 1 und Absatz 3 in Verbindung mit § 5 AbsFinAG und § 18a KWG und § 5 Absatz 1 Nummer 4 bis 5a InstitutsVergV) von Kreditgebern und Instituten</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.2</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Anordnung von Maßnahmen gegenüber Kreditgebern und Instituten zur Beseitigung von Missständen (inklusive Werbung) im Sinne des § 3 Absatz 1 in Verbindung mit § 5 AbsFinAG</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.3</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Registrierung von Kreditgebern<br />
+(§ 4 Absatz 1, 3, 4, 5 und 8 Satz 1 AbsFinAG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">242</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.4</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Entgegennahme der Mitteilungen von Kreditgebern über Änderungen über tatsächliche oder rechtliche Verhältnisse, die die Angaben des Registrierungsantrags betreffen, und Berichtigung der Registereintragung<br />
+(§ 4 Absatz 6 in Verbindung mit Absatz 7 Alternative 1 und Absatz 8 Satz 2 AbsFinAG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">117</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.5</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Aufhebung der Registrierung von Kreditgebern und Berichtigung der Registereintragung<br />
+(§ 4 Absatz 7 Alternative 2 und Absatz 8 Satz 2 AbsFinAG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.6</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Erstmalige Meldungen von Instituten (im Sinne des § 2 Absatz 2 AbsFinAG) und Eintragung ins Kreditgeberregister nach § 6 Absatz 2 Satz 1, Absatz 3 AbsFinAG</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">242</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">34.7</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Entgegennahme der Mitteilungen von Instituten (im Sinne des § 2 Absatz 2 AbsFinAG) über weitere Vertragsbeziehungen mit Warenlieferanten und Dienstleistungserbringern sowie Änderungen der Angaben nach § 6 Absatz 2 AbsFinAG<br />
+(§ 6 Absatz 2 AbsFinAG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">55,80</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">35</td>
+<td style="border-right: 0.5pt solid; border-bottom: 0.5pt solid" data-valign="top" data-charoff="50">Individuell zurechenbare öffentliche Leistungen auf der Grundlage des EU-Verbraucherschutzdurchführungsgesetzes (EU-VSchDG)</td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">35.1</td>
+<td style="border-right: 0.5pt solid" data-valign="top" data-charoff="50">Prüfung der Einhaltung der gesetzlichen Vorgaben und Maßnahmen, welche sich aus der Zuständigkeit der Bundesanstalt nach § 2 Nummer 2 Buchstabe c EU-VSchDG in Verbindung mit der Verordnung (EU) 2017/2394 ableiten</td>
 <td style="text-align: center;" data-valign="top" data-charoff="50">nach Zeitaufwand</td>
 </tr>
 </tbody>

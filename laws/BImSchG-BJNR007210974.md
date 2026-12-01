@@ -83,6 +83,90 @@
 
  
 
+Anlage (zu § 3 Absatz 6) Kriterien zur Bestimmung des Standes der Technik
+
+# Inhaltsübersicht
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
 # § 1 – Zweck des Gesetzes
 
 (1) Zweck dieses Gesetzes ist es, Menschen, Wild- und Nutztiere und Pflanzen, den Boden, das Wasser, die Atmosphäre, das Klima sowie Kultur- und sonstige Sachgüter vor schädlichen Umwelteinwirkungen zu schützen und dem Entstehen schädlicher Umwelteinwirkungen vorzubeugen.

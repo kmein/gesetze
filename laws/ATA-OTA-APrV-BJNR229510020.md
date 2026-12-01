@@ -446,7 +446,7 @@ b) die Verlängerung der Ausbildungsdauer nach § 25 Absatz 4 in Verbindung mit 
 
 (1) Vor Beginn der staatlichen Prüfung setzt die oder der Vorsitzende des Prüfungsausschusses auf Vorschlag der Schule jeweils eine Vornote für den schriftlichen, den mündlichen und den praktischen Teil der staatlichen Prüfung fest. Grundlage der Festsetzung sind die Jahreszeugnisse nach § 8 Absatz 1.
 
-(2) Zur Festsetzung der Vornote für den schriftlichen Teil und den mündlichen Teil der staatlichen Prüfung ist jeweils das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für den theoretischen und praktischen Unterricht zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist die Vornote für den schriftlichen Teil der staatlichen Prüfung.
+(2) Zur Festsetzung der Vornote für den schriftlichen Teil und den mündlichen Teil der staatlichen Prüfung ist jeweils das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für den theoretischen und praktischen Unterricht zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist sowohl die Vornote für den schriftlichen Teil als auch für den mündlichen Teil der staatlichen Prüfung.
 
 (3) Zur Festsetzung der Vornote für den praktischen Teil der staatlichen Prüfung ist das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für die praktischen Einsätze zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist die Vornote für den praktischen Teil der staatlichen Prüfung.
 
@@ -1013,7 +1013,7 @@ Der mündliche Teil der Kenntnisprüfung wird von zwei Personen abgenommen, von 
 
 1. im Fall einer Person, die die Erlaubnis zum Führen der Berufsbezeichnung Anästhesietechnische Assistentin oder Anästhesietechnischer Assistent beantragt hat, aus mindestens zwei und höchstens vier anästhesiologischen Situationen oder
 
-2. im Fall einer Person, die das Führen der Berufsbezeichnung der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten beantragt hat, aus mindestens zwei und höchstens vier operativen Situationen.
+2. im Fall einer Person, die das Führen der Berufsbezeichnung der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten beantragt hat, aus mindestens zwei und höchstens vier operativen Situationen.
 
 (2) Die zuständige Behörde legt die Anzahl der anästhesiologischen oder operativen Situationen, auf die sich die praktische Prüfung erstreckt, und die Kompetenzschwerpunkte der Anlagen 1 und 3 fest.
 
