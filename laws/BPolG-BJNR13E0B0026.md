@@ -875,6 +875,76 @@ Die Anordnung ist auf höchstens drei Monate zu befristen. Eine Verlängerung um
 
 (4) Auf Grund einer Anordnung nach Absatz 3 kann die Bundespolizei zur Ermittlung des Standortes eines Mobilfunkendgeräts nach Absatz 1 Nummer 2 von demjenigen, der Telekommunikationsdienste erbringt oder daran mitwirkt, Auskunft über die für die Ermittlung des Standortes des Mobilfunkendgeräts erforderliche Gerätenummer und die temporär oder dauerhaft in seinem Mobilfunknetz zugewiesenen Kennungen der darin verwendeten Mobilfunkkarte verlangen. Der Verpflichtete hat die zur Auskunftserteilung erforderlichen ihm vorliegenden Daten unverzüglich und vollständig zu übermitteln. § 40 Absatz 9 gilt entsprechend.
 
+# § 41a – Besondere Abwehrmaßnahmen gegen Angriffe auf die Sicherheit in der Informationstechnik
+
+(1) Zur Erfüllung ihrer Aufgaben nach § 1 Absatz 3 bis 5 sowie den §§ 2 bis 8 kann die Bundespolizei folgende besondere Abwehrmaßnahmen ergreifen, um eine Gefahr durch einen Angriff auf die Sicherheit in der Informationstechnik durch Verwirklichung von Straftaten nach den §§ 202a, 202b, 202c, 202d, 263a, 303a und 303b des Strafgesetzbuchs abzuwehren:
+
+1. die Untersagung des Betriebs eines informationstechnischen Systems, von dem eine vorgenannte Gefahr ausgeht,
+
+2. die Umleitung von Datenverkehr, von dem eine vorgenannte Gefahr ausgeht, an eine von der Bundespolizei vorgegebene Zieladresse und dessen Aufzeichnung oder dessen Einschränkung oder Unterbindung auch ohne Wissen der Betroffenen und
+
+3. das Auslesen, Löschen oder Verändern gefahrgegenständlicher Daten in dem informationstechnischen System, von dem eine vorgenannte Gefahr ausgeht, auch durch Eingriff mit technischen Mitteln und ohne Wissen der Betroffenen.
+
+Besondere Abwehrmaßnahmen nach Satz 1 Nummer 3, die ohne Einwilligung der Betroffenen durch Eingriff in private informationstechnische Systeme eine Datenerhebung ermöglichen, dürfen nur unter den Voraussetzungen der Absätze 5 bis 8 durchgeführt werden.
+
+(2) Gefahrgegenständliche Daten im Sinne des Absatzes 1 Satz 1 Nummer 3 sind die Daten von Schadprogrammen oder sonstigen informationstechnischen Angriffswerkzeugen, einschließlich Steuerungs- oder Protokolldateien, und Spuren, die technisch mit dem Angriff verbunden sind, sowie Daten, die selbst Gegenstand eines Angriffs auf die Sicherheit in der Informationstechnik sind, insbesondere Daten, die durch diesen Angriff an ein informationstechnisches System weitergeleitet werden oder wurden.
+
+(3) Die besonderen Abwehrmaßnahmen nach Absatz 1 Satz 1 dürfen auch durchgeführt werden, wenn Dritte unvermeidbar betroffen werden. Die besonderen Abwehrmaßnahmen nach Absatz 1 Satz 1 Nummer 3 dürfen nur durchgeführt werden, wenn die Abwehr der Gefahr durch eine Maßnahme nach Absatz 1 Satz 1 Nummer 1 oder 2 nicht oder zumindest nicht gleichwertig möglich und auch im Übrigen die Abwehr der Gefahr auf andere Weise aussichtslos oder wesentlich erschwert wäre.
+
+(4) Bei den besonderen Abwehrmaßnahmen nach Absatz 1 Satz 1 Nummer 3 ist sicherzustellen, dass
+
+1. technische Vorkehrungen, soweit dies möglich ist, getroffen werden, damit das Auslesen, Löschen und Verändern auf gefahrgegenständliche Daten beschränkt wird,
+
+2. die in den informationstechnischen Systemen vorgenommenen Veränderungen bei Beendigung der Maßnahme rückgängig gemacht werden, soweit dies technisch möglich ist und dem Zweck der Maßnahme nicht entgegensteht, und
+
+3. von der Bundespolizei eingesetzte Mittel nach dem Stand der Technik gegen unbefugte Nutzung geschützt werden.
+
+(5) Besondere Abwehrmaßnahmen nach Absatz 1 Satz 1 Nummer 3, die ohne Einwilligung der Betroffenen durch Eingriff in private informationstechnische Systeme eine Datenerhebung ermöglichen, dürfen nur durchgeführt werden zur Abwehr dringender Gefahren für
+
+1. den Bestand oder die Sicherheit des Bundes oder eines Landes,
+
+2. Behörden oder Einrichtungen, deren Funktionieren für das Gemeinwesen oder die Verteidigung von wesentlicher Bedeutung sind,
+
+3. die Verfügbarkeit, Vertraulichkeit oder Integrität informationstechnischer Systeme einer großen Anzahl von Personen oder
+
+4. Leib, Leben oder Freiheit einer Person oder Sachen von bedeutendem Wert, deren Erhalt für das Gemeinwesen oder die Verteidigung von wesentlicher Bedeutung sind.
+
+Privat ist ein informationstechnisches System, wenn es als eigenes privat genutzt wird und aufgrund seiner technischen Funktionalität allein oder durch technische Vernetzung Daten derart vorhalten kann, dass bei einem Zugriff auf das System Umfang, Vielfalt und Qualität der Daten einen Einblick in wesentliche Teile der Lebensgestaltung der Person oder ein aussagekräftiges Bild der Persönlichkeit ermöglichen. Bestehen insoweit begründete Zweifel, ist das informationstechnische System als privat zu betrachten. Bei besonderen Abwehrmaßnahmen nach Absatz 1 Satz 1 Nummer 3 gilt für den Schutz des Kernbereichs privater Lebensgestaltung § 40 Absatz 10 und 11 entsprechend.
+
+(6) Besondere Abwehrmaßnahmen nach Absatz 1 Satz 1 Nummer 3 in Verbindung mit Absatz 5 dürfen ohne Einwilligung des Betroffenen nur auf Antrag der Präsidentin oder des Präsidenten des Bundespolizeipräsidiums oder einer Bundespolizeidirektion, ihrer oder seiner Vertretung oder der Leiterin oder des Leiters einer Abteilung des Bundespolizeipräsidiums durch das Gericht angeordnet werden. Zuständig ist das Amtsgericht, in dessen Bezirk die Behörde des Antragsberechtigten nach Satz 1 ihren Sitz hat. Für das Verfahren gelten die Vorschriften des Buches 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit mit Ausnahme des § 23 Absatz 2 und des § 37 Absatz 2 entsprechend. Die Anordnung ergeht ohne Anhörung der betroffenen Person. Eine Bekanntgabe kann unterbleiben, soweit dies aus Gründen der Geheimhaltungsbedürftigkeit erforderlich ist. Die Anordnung wird mit Erlass wirksam. Bei Gefahr im Verzug kann die Anordnung durch die nach Satz 1 Antragsberechtigten getroffen werden. In diesem Fall ist die gerichtliche Entscheidung unverzüglich nachzuholen. Soweit die Anordnung nach Satz 7 nicht binnen 3 Tagen durch das Gericht bestätigt wird, tritt sie außer Kraft.
+
+(7) Im Antrag sind anzugeben:
+
+1. die Kennung des Anschlusses oder des Endgerätes des informationstechnischen Systems, in das eingegriffen werden soll,
+
+2. soweit bekannt, der Name und die Anschrift des Inhabers des informationstechnischen Systems, in das eingegriffen werden soll,
+
+3. Art, Umfang und Dauer der besonderen Abwehrmaßnahme,
+
+4. der Sachverhalt sowie
+
+5. eine Begründung.
+
+(8) Die Anordnung ergeht schriftlich. In ihr sind anzugeben:
+
+1. die Kennung des Anschlusses oder des Endgerätes des informationstechnischen Systems, in das eingegriffen werden soll,
+
+2. soweit bekannt, der Name und die Anschrift des Inhabers des informationstechnischen Systems, in das eingegriffen werden soll,
+
+3. Art, Umfang und Dauer der Maßnahme unter Benennung des Endzeitpunktes sowie
+
+4. die wesentlichen Gründe.
+
+(9) Die Bundespolizei darf anordnen, dass Verpflichtete nach § 170 Absatz 1 und 2 des Telekommunikationsgesetzes sowie Anbieter digitaler Dienste nach § 1 Absatz 4 Nummer 5 des Digitale-Dienste-Gesetzes Datenverkehr, von dem eine Gefahr ausgeht, umleiten oder unterbinden. Die in Satz 1 Genannten haben auf Anordnung der Bundespolizei an den Maßnahmen nach Absatz 1 Satz 1 Nummer 2 und 3 unverzüglich mitzuwirken und die erforderlichen Auskünfte zu erteilen. Nicht in Satz 1 Genannte dürfen zur Mitwirkung und Auskunftserteilung nach Satz 2 nur unter den Voraussetzungen des § 21 Absatz 1 in Anspruch genommen werden.
+
+(10) Im Falle einer Anordnung zur Umleitung von Datenverkehr nach Absatz 1 Satz 1 Nummer 2 setzt sich die Bundespolizei mit dem Bundesamt für Sicherheit in der Informationstechnik ins Benehmen.
+
+(11) Bei besonderen Abwehrmaßnahmen nach Absatz 1 Satz 1 kann die Bundespolizei im Einzelfall anordnen, dass der Betreiber des informationstechnischen Systems oder der zur Umleitung, Einschränkung oder Unterbindung von Datenverkehr Verpflichtete gegenüber den von der besonderen Abwehrmaßnahme Betroffenen die besondere Abwehrmaßnahme nicht offenbaren darf, solange die Offenbarung Zwecken der Gefahrenabwehr oder Strafverfolgung entgegensteht. Erfolgt die Aufhebung eines Offenbarungsverbots nicht binnen zwölf Monaten nach Beendigung der Maßnahme, bedarf die weitere Aufrechterhaltung der gerichtlichen Zustimmung. Absatz 6 Satz 2 bis 5 sowie § 78 Absatz 3 Satz 2 und 3 gelten entsprechend.
+
+(12) Für die Löschung der durch die Maßnahmen nach Absatz 1 Satz 1 Nummer 2 oder 3 erlangten personenbezogenen Daten gilt § 81 Absatz 1.
+
+(13) Die Bundespolizei übermittelt bei tatsächlichen Anhaltspunkten, dass die Aufgaben der Verteidigung betroffen sind, Informationen, die im Zusammenhang mit der Abwehr von Angriffen auf die Sicherheit in der Informationstechnik erlangt worden sind, an die Bundeswehr. § 42 des MAD-Gesetzes bleibt unberührt.
+
 # § 42 – Weiterverarbeitung personenbezogener Daten
 
 Die Bundespolizei kann personenbezogene Daten nach Maßgabe des § 43 weiterverarbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist und soweit dieses Gesetz keine zusätzlichen besonderen Voraussetzungen vorsieht. Sie kann ferner personenbezogene Daten weiterverarbeiten, soweit dies zur Erledigung besonderer Ersuchen nach § 17 Absatz 2 des Bundesverfassungsschutzgesetzes erforderlich ist. Die Sätze 1 und 2 gelten auch für personenbezogene Daten, die die Bundespolizei ohne Anforderung von Dritten erhalten hat.
@@ -1571,13 +1641,13 @@ Die Bundespolizei kann auch Informationen auf öffentlich zugänglichen Internet
 
 # § 77 – Ergänzende Befugnisse der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit
 
-(1) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit führt unbeschadet ihrer oder seiner in § 14 des Bundesdatenschutzgesetzes genannten Aufgaben Kontrollen bezüglich der Datenverarbeitung bei Maßnahmen nach den §§ 25, 31b, 35 bis 37, 40, 41, 50 und 51 und von deren Übermittlungen nach § 56 mindestens alle zwei Jahre durch.
+(1) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit führt unbeschadet ihrer oder seiner in § 14 des Bundesdatenschutzgesetzes genannten Aufgaben Kontrollen bezüglich der Datenverarbeitung bei Maßnahmen nach den §§ 25, 31b, 35 bis 37, 40, 41, 41a Absatz 1 Satz 1 Nummer 2 und 3 sowie den §§ 50 und 51 und von deren Übermittlungen nach § 56 mindestens alle zwei Jahre durch.
 
 (2) Sofern die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit Verstöße nach § 16 Absatz 2 des Bundesdatenschutzgesetzes beanstandet hat, kann sie oder er geeignete Maßnahmen anordnen, wenn dies zur Beseitigung eines erheblichen Verstoßes gegen datenschutzrechtliche Vorschriften erforderlich ist.
 
 # § 78 – Benachrichtigung bei verdeckten und eingriffsintensiven Maßnahmen
 
-(1) Über eine Maßnahme nach den §§ 25, 31b, 35 bis 37, 40, 41, 50 und 51 sind zu benachrichtigen im Falle
+(1) Über eine Maßnahme nach den §§ 25, 31b, 35 bis 37, 40, 41, 41a Absatz 1 Satz 1 Nummer 3 sowie den §§ 50 und 51 sind zu benachrichtigen im Falle
 
 1. des § 25 Absatz 1 (Erhebung von Verkehrsdaten) die Beteiligten der betroffenen Telekommunikation,
 
@@ -1597,7 +1667,9 @@ c) die Personen, deren nicht allgemein zugängliche Wohnung die beauftragte Pers
 
 6. des § 40 (Telekommunikationsüberwachung) die Beteiligten der überwachten Telekommunikation,
 
-7. des § 41 (Identifizierung und Lokalisierung von Mobilfunkkarten und -endgeräten) die Zielperson,
+7. des § 41a Absatz 1 Satz 1 Nummer 3 der Inhaber des informationstechnischen Systems, in das eingegriffen wurde,
+
+8. des § 41 (Identifizierung und Lokalisierung von Mobilfunkkarten und -endgeräten) die Zielperson,
 
 8. der §§ 50 und 51 die Zielperson einer Ausschreibung zur verdeckten Informationserhebung und die Personen, deren personenbezogene Daten gemeldet worden sind.
 
@@ -1629,13 +1701,13 @@ Die Benachrichtigung unterbleibt, wenn ihr überwiegende schutzwürdige Belange 
 
 # § 81 – Löschung von durch besondere Mittel der Datenerhebung oder vergleichbare Maßnahmen erlangten personenbezogenen Daten
 
-(1) Sind personenbezogene Daten, die durch eine Maßnahme nach § 15 oder durch Maßnahmen nach den §§ 22 bis 41 erlangt worden sind und die nicht dem Kernbereich privater Lebensgestaltung zuzuordnen sind, zur Erfüllung der mit der Maßnahme verfolgten Zwecke und für eine etwaige gerichtliche Überprüfung der Maßnahme nicht mehr erforderlich, sind sie unverzüglich zu löschen, soweit keine Weiterverarbeitung der Daten nach den Vorschriften des Abschnitts 2 Unterabschnitt 2 Titel 2 erfolgt. Die Tatsache der Löschung ist zu dokumentieren. Die Dokumentation darf ausschließlich für Zwecke der Datenschutzkontrolle verwendet werden. Sie ist sechs Monate nach der Benachrichtigung nach § 78 oder sechs Monate nach Erteilung der gerichtlichen Zustimmung über das endgültige Absehen von der Benachrichtigung zu löschen. Ist die Datenschutzkontrolle noch nicht beendet, ist die Dokumentation bis zu ihrem Abschluss aufzubewahren.
+(1) Sind personenbezogene Daten, die durch eine Maßnahme nach § 15 oder durch Maßnahmen nach den §§ 22 bis 41a erlangt worden sind und die nicht dem Kernbereich privater Lebensgestaltung zuzuordnen sind, zur Erfüllung der mit der Maßnahme verfolgten Zwecke und für eine etwaige gerichtliche Überprüfung der Maßnahme nicht mehr erforderlich, sind sie unverzüglich zu löschen, soweit keine Weiterverarbeitung der Daten nach den Vorschriften des Abschnitts 2 Unterabschnitt 2 Titel 2 erfolgt. Die Tatsache der Löschung ist zu dokumentieren. Die Dokumentation darf ausschließlich für Zwecke der Datenschutzkontrolle verwendet werden. Sie ist sechs Monate nach der Benachrichtigung nach § 78 oder sechs Monate nach Erteilung der gerichtlichen Zustimmung über das endgültige Absehen von der Benachrichtigung zu löschen. Ist die Datenschutzkontrolle noch nicht beendet, ist die Dokumentation bis zu ihrem Abschluss aufzubewahren.
 
 (2) Absatz 1 gilt entsprechend für personenbezogene Daten, die
 
 1. der Bundespolizei übermittelt worden sind und
 
-2. durch Maßnahmen erlangt wurden, die den Maßnahmen nach § 15 oder den §§ 22 bis 41 entsprechen.
+2. durch Maßnahmen erlangt wurden, die den Maßnahmen nach § 15 oder den §§ 22 bis 41a entsprechen.
 
 # § 82 – Berichtigung personenbezogener Daten, Einschränkung der Verarbeitung in Akten und Vernichtung von Akten
 
@@ -1687,7 +1759,7 @@ In diesen Fällen ist die Verarbeitung der Daten einzuschränken und sind die Un
 
 # § 85 – Protokollierung bei verdeckten und eingriffsintensiven Maßnahmen
 
-(1) Bei der Erhebung von Daten nach den §§ 25, 31b, 35 bis 37, 40, 41, 50 und 51 sind zu protokollieren:
+(1) Bei der Erhebung von Daten nach den §§ 25, 31b, 35 bis 37, 40, 41, 41a Absatz 1 Satz 1 Nummer 3 sowie den §§ 50 und 51 sind zu protokollieren:
 
 1. das zur Datenerhebung eingesetzte Mittel,
 
@@ -1719,7 +1791,9 @@ c) die Personen, deren nicht allgemein zugängliche Wohnung die beauftragte Pers
 
 6. bei Maßnahmen nach § 40 die Beteiligten der überwachten Telekommunikation,
 
-7. bei Maßnahmen nach § 41 die Zielperson,
+7. bei Maßnahmen nach § 41a Absatz 1 Satz 1 Nummer 3 Angaben zur Identifizierung des informationstechnischen Systems,
+
+8. bei Maßnahmen nach § 41 die Zielperson,
 
 8. bei Maßnahmen nach den §§ 50 und 51 die Zielperson einer Ausschreibung zur verdeckten Informationserhebung und die Personen, deren personenbezogene Daten gemeldet worden sind.
 
@@ -1969,13 +2043,17 @@ Das Bundesministerium des Innern erlässt die zur Durchführung dieses Gesetzes 
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen § 52 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 93 Absatz 1 dort genannte Daten nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder
+1. einer vollziehbaren Anordnung nach § 41a Absatz 1 Satz 1 Nummer 1 oder Absatz 9 Satz 1 zuwiderhandelt,
 
-2. einer vollziehbaren Anordnung nach § 96 Absatz 2 Satz 1 Nummer 4 zuwiderhandelt.
+2. einer vollziehbaren Anordnung nach § 41a Absatz 11 Satz 1 zuwiderhandelt,
 
-(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 2 Nummer 1 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro und in den Fällen des Absatzes 2 Nummer 2 mit einer Geldbuße bis zu tausend Euro geahndet werden.
+3. entgegen § 52 Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 93 Absatz 1 dort genannte Daten nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder
 
-(4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die in der Rechtsverordnung nach § 93 Absatz 1 bestimmte Bundespolizeibehörde. Sie teilt dem Luftfahrt-Bundesamt die Verhängung einer Geldbuße nach Absatz 2 Nummer 1 mit.
+4. einer vollziehbaren Anordnung nach § 96 Absatz 2 Satz 1 Nummer 4 zuwiderhandelt.
+
+(3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 2 Nummer 1 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 2 Nummer 2 und 3 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro und in den Fällen des Absatzes 2 Nummer 4 mit einer Geldbuße bis zu tausend Euro geahndet werden.
+
+(4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die in der Rechtsverordnung nach § 93 Absatz 1 bestimmte Bundespolizeibehörde. Sie teilt dem Luftfahrt-Bundesamt die Verhängung einer Geldbuße nach Absatz 2 Nummer 3 mit.
 
 # § 105 – Einschränkung von Grundrechten
 
@@ -1983,7 +2061,7 @@ Die Grundrechte der körperlichen Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des 
 
 # § 106 – Berichtspflichten; Evaluierung
 
-(1) Die Bundespolizei berichtet dem Bundesministerium des Innern alle zwei Jahre, erstmals bis zum 1. Oktober 2028 über die Ausübung ihrer Befugnisse zu verdeckten Maßnahmen nach den §§ 25, 30, 31, 31a, 31b, 33, 35 bis 41, 49 bis 51 und diesbezüglichen Übermittlungen nach § 56. In dem Bericht wird insbesondere dargestellt, in welchem Umfang von welchen Befugnissen Gebrauch gemacht wurde und inwieweit die betroffenen Personen hierüber benachrichtigt wurden. Das Bundesministerium des Innern leitet diesen Bericht der Bundesregierung und dem Deutschen Bundestag innerhalb von zwei Monaten zu. Der Deutsche Bundestag macht den Bericht öffentlich zugänglich.
+(1) Die Bundespolizei berichtet dem Bundesministerium des Innern alle zwei Jahre, erstmals bis zum 1. Oktober 2028 über die Ausübung ihrer Befugnisse zu verdeckten Maßnahmen nach den §§ 25, 30, 31, 31a, 31b, 33, 35 bis 41, 41a Absatz 1 Satz 1 Nummer 2 und 3 und den §§ 49 bis 51 und diesbezüglichen Übermittlungen nach § 56. In dem Bericht wird insbesondere dargestellt, in welchem Umfang von welchen Befugnissen Gebrauch gemacht wurde und inwieweit die betroffenen Personen hierüber benachrichtigt wurden. Das Bundesministerium des Innern leitet diesen Bericht der Bundesregierung und dem Deutschen Bundestag innerhalb von zwei Monaten zu. Der Deutsche Bundestag macht den Bericht öffentlich zugänglich.
 
 (2) Die Unterbringungssituation der Bundespolizei im Bereich der Unternehmen nach § 96 Absatz 2 wird durch die Bundespolizei im Zusammenwirken mit einer wissenschaftlichen Einrichtung evaluiert. Das Bundesministerium des Innern berichtet dem Deutschen Bundestag bis zum 28. Oktober 2028 über die Ergebnisse der Evaluation.
 

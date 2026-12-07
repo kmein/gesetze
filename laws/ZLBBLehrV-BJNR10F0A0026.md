@@ -119,7 +119,9 @@ Diese Verordnung regelt die besondere Lehrverpflichtung des hauptberuflichen wis
 
 Die Anrechnungen nach Satz 1 sind auf 3 Prozent des Gesamtumfangs der Jahreslehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Zentralen Lehrbereich begrenzt (§ 4 Absatz 4 Satz 2 der Allgemeinen Lehrverpflichtungsverordnung). Über die Anrechnung im Einzelfall entscheidet die Dekanin oder der Dekan des Zentralen Lehrbereichs. Die Anrechnung kann nur einmalig bei der Erstellung der Lehrformate nach Satz 1 erfolgen. Für die Erstellung des Lehrformats nach Satz 1 kann entsprechend der vorgesehenen zeitlichen Nutzungsdauer des jeweilig erstellten Lehrformats nicht mehr angerechnet werden als das Doppelte einer Präsenzveranstaltung mit vergleichbarer zeitlicher Dauer.
 
-(2) IT-Anwendungen werden nach § 5 Absatz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung als Modulprüfungen angerechnet.
+(2) IT-Anwendungen werden nach
+
+§ 5 Absatz 1 Satz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung als Modulprüfungen angerechnet.
 
 (3) Die Korrektur von Probeklausuren, die im Zusammenhang mit der Abnahme laufbahnrechtlicher Prüfungsleistungen angeboten werden, werden grundsätzlich mit 0,1 Lehrveranstaltungsstunden je Bearbeiterstunde und Klausur auf die Jahreslehrverpflichtung angerechnet.
 
@@ -140,6 +142,8 @@ Die Anrechnungen nach Satz 1 sind auf 3 Prozent des Gesamtumfangs der Jahreslehr
 (11) Bei Dienstreisen nach § 11 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung, die zu Präsenzlehrveranstaltungen der Studiengänge außerhalb der Hochschule stattfinden, können für die Fahrzeit pauschale Anrechnungen erfolgen.
 
 (12) Doppelanrechnungen sind nicht zulässig.
+
+§ 6 Abs. 2 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "§ 5 Absatz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung" durch die Angabe "§ 5 Absatz 1 Satz 1 Nummer 3 der Allgemeinen Lehrverpflichtungsverordnung" ersetzt.
 
 # § 7 – Verfahren bei Über- und Unterschreitung der Jahreslehrverpflichtung
 

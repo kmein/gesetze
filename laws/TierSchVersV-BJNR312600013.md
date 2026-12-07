@@ -990,23 +990,177 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 # Anlage 2 – (zu § 2 Absatz 2)Tötungsverfahren
 
-(Fundstelle: BGBl. I 2013, 3142 - 3143)
+(Fundstelle: BGBl. I 2013, 3142 - 3143;  
+bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1\.
 
-Zur Tötung von Tieren einer der in Zeile 1 der Tabelle genannten Tierkategorien dürfen nur diejenigen Verfahren angewendet werden, die in Spalte 1 Zeile 2 bis 9 gelistet sind und die in der die jeweilige Tierkategorie betreffenden Spalte mit einem Kreuz (+) bezeichnet sind, unter Beachtung der in den Anmerkungen enthaltenen Maßgaben. Hierbei ist immer die am wenigsten belastende Methode zu wählen, soweit dieses mit dem Versuchszweck vereinbar ist.   
+Zur Tötung von Tieren einer der in Zeile 1 der Tabelle genannten Tierkategorien dürfen nur diejenigen Verfahren angewendet werden, die in Spalte 1 Zeile 2 bis 11 gelistet sind und die in der die jeweilige Tierkategorie betreffenden Spalte mit einem Kreuz (+) bezeichnet sind, unter Beachtung der in den Anmerkungen enthaltenen Maßgaben. Hierbei ist immer die am wenigsten belastende Methode zu wählen, soweit dieses mit dem Versuchszweck vereinbar ist.   
 
-|                                                                               |                                              Fische                                              |                         Amphibien                          |                                            Reptilien                                             |                                              Vögel                                               |                                            Nagetiere                                             |                                            Kaninchen                                            |                               Hunde, Katzen, Frettchen und Füchse                                |                                         Große Säugetiere                                         |                         Primaten                          |
-|:---------|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| Überdosis eines Betäubungsmittels                                             | \+<span id="FnR.FnA1-f781900_02"></span><a href="#FnA1-f781900_02" class="FnR">1</a></sup>  | \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>  |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                     |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                     |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                     |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                    |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                     |                    \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup>                     | \+<a href="#FnA1-f781900_02" class="FnR">1</a></sup> |
-| Bolzenschuss                                                                  |                                                                                                  |                                                            | \+<span id="FnR.FnA1-f781900_03"></span><a href="#FnA1-f781900_03" class="FnR">2</a></sup>  |                                                                                                  |                                                                                                  |                                               \+                                                |                                                                                                  |                                                \+                                                |                                                           |
-| Kohlendioxidexposition                                                        |                                                                                                  |                                                            |                                                                                                  |                                                \+                                                | \+<span id="FnR.FnA1-f781900_04"></span><a href="#FnA1-f781900_04" class="FnR">3</a></sup>  |                                                                                                 |                                                                                                  |                                                                                                  |                                                           |
-| Zervikale Dislokation                                                         |                                                                                                  |                                                            |                                                                                                  | \+<span id="FnR.FnA1-f781900_05"></span><a href="#FnA1-f781900_05" class="FnR">4</a></sup>  | \+<span id="FnR.FnA1-f781900_06"></span><a href="#FnA1-f781900_06" class="FnR">5</a></sup>  | \+<span id="FnR.FnA1-f781900_07"></span><a href="#FnA1-f781900_07" class="FnR">6</a></sup> |                                                                                                  |                                                                                                  |                                                           |
-| Gehirnerschütterung/stumpfer Schlag auf den Kopf                              |                                                \+                                                |                             \+                             |                                                \+                                                | \+<span id="FnR.FnA1-f781900_08"></span><a href="#FnA1-f781900_08" class="FnR">7</a></sup>  | \+<span id="FnR.FnA1-f781900_09"></span><a href="#FnA1-f781900_09" class="FnR">8</a></sup>  | \+<span id="FnR.FnA1-f781900_10"></span><a href="#FnA1-f781900_10" class="FnR">9</a></sup> | \+<span id="FnR.FnA1-f781900_11"></span><a href="#FnA1-f781900_11" class="FnR">10</a></sup> |                                                                                                  |                                                           |
-| Dekapitation                                                                  |                                                                                                  |                                                            |                                                                                                  | \+<span id="FnR.FnA1-f781900_12"></span><a href="#FnA1-f781900_12" class="FnR">11</a></sup> | \+<span id="FnR.FnA1-f781900_13"></span><a href="#FnA1-f781900_13" class="FnR">12</a></sup> |                                                                                                 |                                                                                                  |                                                                                                  |                                                           |
-| Elektrische Betäubung                                                         | \+<span id="FnR.FnA1-f781900_14"></span><a href="#FnA1-f781900_14" class="FnR">13</a></sup> | \+<a href="#FnA1-f781900_14" class="FnR">13</a></sup> |                                                                                                  |                    \+<a href="#FnA1-f781900_14" class="FnR">13</a></sup>                    |                                                                                                  |                   \+<a href="#FnA1-f781900_14" class="FnR">13</a></sup>                    |                    \+<a href="#FnA1-f781900_14" class="FnR">13</a></sup>                    |                    \+<a href="#FnA1-f781900_14" class="FnR">13</a></sup>                    |                                                           |
-| Inhalation von Inertgasen (Argon, Stickstoff)                                 |                                                                                                  |                                                            |                                                                                                  |                                                \+                                                |                                                \+                                                |                                                                                                 |                                                                                                  | \+<span id="FnR.FnA1-f781900_15"></span><a href="#FnA1-f781900_15" class="FnR">14</a></sup> |                                                           |
-| Pistolen- oder Gewehrschuss mit angemessenen Waffen und angemessener Munition |                                                                                                  |                                                            | \+<span id="FnR.FnA1-f781900_16"></span><a href="#FnA1-f781900_16" class="FnR">15</a></sup> |                                                                                                  |                                                                                                  |                                                                                                 | \+<span id="FnR.FnA1-f781900_17"></span><a href="#FnA1-f781900_17" class="FnR">16</a></sup> |                    \+<a href="#FnA1-f781900_16" class="FnR">15</a></sup>                    |                                                           |
+<table width="100%" style="border-collapse: collapse;border-top: 0.5pt solid ; border-bottom: 0.5pt solid ; border-left: 0.5pt solid ; border-right: 0.5pt solid ; ">
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 9%" />
+<col style="width: 7%" />
+</colgroup>
+<thead data-valign="bottom">
+<tr class="header" data-valign="middle">
+<th style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50"> </th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Fische</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Amphibien</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Reptilien</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Vögel</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Nagetiere</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Kaninchen</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Hunde, Katzen, Frettchen und Füchse</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Große Säugetiere</th>
+<th style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Primaten</th>
+<th style="text-align: center; border-bottom: 0.5pt solid; font-weight: normal;" data-valign="middle" data-charoff="50">Kopffüßer</th>
+</tr>
+</thead>
+<tbody data-valign="top">
+<tr class="odd" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Überdosis eines Betäubungsmittels</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_02"></span><a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_02" class="FnR">1</a></sup></td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+</tr>
+<tr class="even" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Bolzenschuss</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_03"></span><a href="#FnA1-f781900_03" class="FnR">2</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="odd" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Kohlendioxidexposition</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_04"></span><a href="#FnA1-f781900_04" class="FnR">3</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="even" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Zervikale Dislokation</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_05"></span><a href="#FnA1-f781900_05" class="FnR">4</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_06"></span><a href="#FnA1-f781900_06" class="FnR">5</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_07"></span><a href="#FnA1-f781900_07" class="FnR">6</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="odd" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Gehirnerschütterung/stumpfer Schlag auf den Kopf</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_08"></span><a href="#FnA1-f781900_08" class="FnR">7</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_09"></span><a href="#FnA1-f781900_09" class="FnR">8</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_10"></span><a href="#FnA1-f781900_10" class="FnR">9</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_11"></span><a href="#FnA1-f781900_11" class="FnR">10</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="even" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Dekapitation</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_12"></span><a href="#FnA1-f781900_12" class="FnR">11</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_13"></span><a href="#FnA1-f781900_13" class="FnR">12</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="odd" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Elektrische Betäubung</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_14"></span><a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_14" class="FnR">13</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Inhalation von Inertgasen<br />
+(Argon, Stickstoff)</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_15"></span><a href="#FnA1-f781900_15" class="FnR">14</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="odd" data-valign="middle">
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">Pistolen- oder Gewehrschuss mit angemessenen Waffen und angemessener Munition</td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_16"></span><a href="#FnA1-f781900_16" class="FnR">15</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_17"></span><a href="#FnA1-f781900_17" class="FnR">16</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50">+<a href="#FnA1-f781900_16" class="FnR">15</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-bottom: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+</tr>
+<tr class="even">
+<td style="text-align: left; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50">Hypothermischer Schock</td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50">+<span id="FnR.FnA1-f781900_18"></span><a href="#FnA1-f781900_18" class="FnR">17</a></sup></td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center; border-right: 0.5pt solid;" data-valign="middle" data-charoff="50"> </td>
+<td style="text-align: center;" data-valign="middle" data-charoff="50"><br />
+</td>
+</tr>
+</tbody>
+</table>
 
   
 Anmerkungen:  
@@ -1107,6 +1261,16 @@ Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur von einem
 
 Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur von einem erfahrenen Schützen angewendet werden. Darüber hinaus darf es nur dann angewendet werden, wenn die Anwendung anderer Verfahren nicht möglich ist.
 
+<span id="FnA1-f781900_18"></span>
+
+17
+
+Das Verfahren darf nur bei Zebrafischen
+
+≥ 16 Tage nach der Befruchtung und mit einer Körperlänge von höchstens 5 cm angewendet werden. Die Temperatur des hypothermischen Schocks muss ≤ 4 °C betragen und der Temperaturunterschied zur Haltungstemperatur muss
+
+≥ 20 °C betragen. Die Fische dürfen nicht direkt mit Eis in Berührung kommen. Die Mindestexpositionsdauer muss 5 Minuten betragen.
+
 2\.
 
 Die Tötung der Tiere unter Anwendung der unter Nummer 1 genannten Verfahren ist durch eines der folgenden Verfahren abzuschließen:
@@ -1120,3 +1284,5 @@ c) Durchtrennen des Rückenmarks im Genick,
 d) Entbluten oder
 
 e) Bestätigen des Eintritts der Totenstarre.
+
+Die Methoden zur Bestätigung des Todes nach Satz 1 Buchstabe a und e müssen sich für die zu tötende Tierart eignen.
