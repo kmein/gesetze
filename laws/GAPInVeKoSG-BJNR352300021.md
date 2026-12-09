@@ -1,4 +1,4 @@
-% Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems  (GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz - GAPInVeKoSG)
+% Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems  (GAP--InVeKoS-Gesetz - GAPInVeKoSG)
 % Ausfertigungsdatum: 10.08.2021
  
 # § 1 – Anwendungsbereich
@@ -61,7 +61,7 @@ Das Integrierte Verwaltungs- und Kontrollsystem gemäß der in § 1 Absatz 1 Nu
 
 (3) Der Sammelantrag muss alle zur Feststellung der Förderfähigkeit und zur Kontrolle der Konditionalität erforderlichen Angaben enthalten.
 
-(4) Der Betriebsinhaber kann den Sammelantrag jederzeit zurücknehmen. Hat die zuständige Behörde den Betriebsinhaber bereits auf einen Verstoß hingewiesen, ihn von ihrer Absicht unterrichtet, eine Kontrolle vor Ort durchzuführen, oder wird bei einer Kontrolle vor Ort ein Verstoß festgestellt, so können die von dem Verstoß betroffenen Teile des Sammelantrags nicht zurückgenommen werden.
+(4) Der Sammelantrag kann jederzeit insgesamt zurückgenommen werden. Der Sammelantrag kann nach Maßgabe des Artikels 7 der Durchführungsverordnung (EU) 2022/1173 bis zum Ablauf des 30. September des Antragsjahres geändert oder teilweise zurückgenommen werden.
 
 # § 6 – Fristen
 

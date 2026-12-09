@@ -947,9 +947,13 @@ Die für die Durchführung der Luftaufsicht auf Flugplätzen erforderlichen Räu
 
 (2) Die Luftfahrtbehörden und die Flugsicherungsorganisation haben auf den Schutz der Bevölkerung vor unzumutbarem Fluglärm hinzuwirken.
 
-# § 29c
+# § 29c – Überwachung von Luftfahrzeugbetreibern und Flughäfen hinsichtlich der Verordnung (EU) 2023/2405
 
-(weggefallen)
+(1) Das Luftfahrt-Bundesamt fordert die Informationen nach Artikel 6 Absatz 2 Satz 1 der Verordnung (EU) 2023/2405 beim Leitungsorgan des Flughafens der Union gemäß Artikel 3 Nummer 2 der Verordnung (EU) 2023/2405 an und bewertet diese. Kommt das Luftfahrt-Bundesamt zu dem Schluss, dass das Leitungsorgan des Flughafens der Union seinen Verpflichtungen gemäß Artikel 6 Absatz 1 der Verordnung (EU) 2023/2405 nachkommt, so setzt das Luftfahrt-Bundesamt die Europäische Kommission und die Agentur der Europäischen Union für Flugsicherheit davon in Kenntnis. Bei Nichteinhaltung der Verpflichtungen fordert das Luftfahrt-Bundesamt das Leitungsorgan des Flughafens der Union auf, die erforderlichen Maßnahmen zu ermitteln und zu ergreifen, um den Mangel an angemessenem Zugang von Luftfahrzeugbetreibern zu Flugkraftstoffen mit Mindestanteilen von nachhaltigen Flugkraftstoffen gemäß Artikel 3 Nummer 7 der Verordnung (EU) 2023/2405 unverzüglich, in jedem Fall jedoch spätestens drei Jahre nach der Aufforderung des Luftfahrt-Bundesamtes gemäß Satz 1 zu beheben.
+
+(2) Das Leitungsorgan des Flughafens der Union ist verpflichtet, zum Zweck der Erfüllung der Aufgaben des Luftfahrt-Bundesamtes nach Absatz 1 den Angehörigen des Luftfahrt-Bundesamtes und dessen Beauftragten die Auskünfte zu erteilen und die Unterlagen vorzulegen, die zur Erfüllung ihrer Aufgaben erforderlich sind.
+
+(3) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 # § 29d
 
@@ -1215,7 +1219,7 @@ Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass dieser Vero
 
 (7) Die Beauftragung kann auch auf Antrag der Flugsicherungsorganisation widerrufen werden. § 49 Absatz 6 des Verwaltungsverfahrensgesetzes gilt nicht.
 
-# § 32
+# § 32 – Verordnungsermächtigungen; allgemeine Verwaltungsvorschriften
 
 (1) Das Bundesministerium für Verkehr erlässt mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes und von Rechtsakten der Europäischen Union notwendigen Rechtsverordnungen über
 
@@ -1299,9 +1303,13 @@ b) der Fortsetzung der übertragenen Tätigkeiten sowie
 
 c) der Wahrnehmung von Unterstützungsdiensten durch Dienstleister nach § 27c Absatz 2 Satz 3;
 
-8. die Festlegung von Flugverfahren für Flüge innerhalb von Kontrollzonen, für An- und Abflüge zu und von Flugplätzen mit Flugverkehrskontrollstelle und für Flüge nach Instrumentenflugregeln, einschließlich der Flugwege, Flughöhen und Meldepunkte.
+8. die Festlegung von Flugverfahren für Flüge innerhalb von Kontrollzonen, für An- und Abflüge zu und von Flugplätzen mit Flugverkehrskontrollstelle und für Flüge nach Instrumentenflugregeln, einschließlich der Flugwege, Flughöhen und Meldepunkte;
 
-(4a) In Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 6, 7 und 7a bestimmt das Bundesministerium für Verkehr die gebührenpflichtigen Tatbestände und die Höhe der Gebühren.
+9. die Höhe der Abgabe nach § 29d und das Verfahren zu deren Erhebung;
+
+10. die Kosten für Amtshandlungen zur Erhebung der Abgabe nach § 29d und zur Durchführung der Verordnung (EU) 2023/2405.
+
+(4a) In Rechtsverordnungen nach Absatz 4 Nummer 6, 7, 7a und 10 bestimmt das Bundesministerium für Verkehr die gebührenpflichtigen Tatbestände und die Höhe der Gebühren.
 
 1. Für Amtshandlungen nach Absatz 4 Satz 1 Nr. 6 sind die Gebührensätze so zu bemessen, dass der mit den Amtshandlungen verbundene Verwaltungsaufwand für die Flughafenkoordinierung gedeckt wird. Es kann festgelegt werden, dass die Kosten vom Flughafenkoordinator erhoben werden können.
 
@@ -1312,6 +1320,8 @@ c) der Wahrnehmung von Unterstützungsdiensten durch Dienstleister nach § 27c A
 (4b) Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 2, die sich auf die Art und Beschaffenheit von funktechnischen Anlagen, Einrichtungen und Geräten für die Flugsicherung und für die Flugsicherungsausrüstung an Bord beziehen, sind im Benehmen mit dem Bundesministerium für Wirtschaft und Energie zu erlassen. Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 5 werden im Einvernehmen mit dem Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend erlassen; die Regelungen des Berufsbildungsgesetzes bleiben unberührt.
 
 (4c) Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass von Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 2 bis 5 und 7 bis 8 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesaufsichtsamt für Flugsicherung übertragen. Verordnungen nach Absatz 4 Satz 1 Nr. 8, die von besonderer Bedeutung für den Schutz der Bevölkerung vor Fluglärm sind, werden im Benehmen mit dem Umweltbundesamt erlassen.
+
+(4d) Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass der Rechtsverordnung nach Absatz 4 Nummer 9 und 10 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Luftfahrt-Bundesamt übertragen.
 
 (5) Das Bundesministerium für Verkehr erlässt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Bestimmungen über
 
@@ -1805,6 +1815,22 @@ b) eine Erklärung nach Anhang III ORO.DEC.100 Buchstabe a, b, d oder e der Vero
 
 (3) Die Ordnungswidrigkeit nach Absatz 1 Nummer 2, 3, 9, 12, 12a und 16 kann mit einer Geldbuße bis zu zehntausend Euro, die Ordnungswidrigkeit nach Absatz 1 Nummer 5 bis 7 und 13 mit einer Geldbuße bis zu dreißigtausend Euro, die Ordnungswidrigkeit nach Absatz 1 Nummer 1, 1a, 4, 8, 8a, 10, 11, 14, 15, 18 und 19 sowie nach Absatz 2 mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
+# § 58a – Bußgeldvorschriften zur Verordnung (EU) 2023/2405
+
+(1) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2023/2405 in der Fassung vom 18. Oktober 2023 verstößt, indem er vorsätzlich oder fahrlässig
+
+1. entgegen Artikel 6 Absatz 2 Satz 2 oder Absatz 4 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
+
+2. einer vollziehbaren Anordnung nach Artikel 6 Absatz 3 Satz 3 zuwiderhandelt,
+
+3. entgegen Artikel 7 Absatz 3 Satz 1 in Verbindung mit Satz 2 nach dem 8. Dezember 2026 einen dort genannten Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+4. entgegen Artikel 8 Absatz 1 nach dem 8. Dezember 2026 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder
+
+5. entgegen Artikel 9 Absatz 1 Unterabsatz 1 Satz 1 die Verwendung einer dort genannten Charge im Rahmen mehrerer Treibhausgasminderungssysteme geltend macht.
+
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 5 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 2 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
+
 # § 59
 
 (1) Wer als Führer eines Luftfahrzeugs oder als sonst für die Sicherheit Verantwortlicher durch grob pflichtwidriges Verhalten gegen eine im Rahmen der Luftaufsicht erlassene Verfügung (§ 29) verstößt und dadurch Leib oder Leben eines anderen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
@@ -1845,15 +1871,15 @@ wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 # § 63
 
-Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist, soweit dieses Gesetz nicht von Landesbehörden ausgeführt wird,
+Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist, soweit dieses Gesetz nicht von Landesbehörden ausgeführt wird,
 
-1. das Luftfahrt-Bundesamt im Bereich der Aufgaben, die ihm übertragen sind oder für die das Bundesministerium für Verkehr zuständig ist, sowie für Ordnungswidrigkeiten nach § 58 Abs. 1 Nr. 15,
+1. das Luftfahrt-Bundesamt im Bereich der Aufgaben, die ihm übertragen sind oder für die das Bundesministerium für Verkehr zuständig ist, sowie für Ordnungswidrigkeiten nach § 58 Absatz 1 Nummer 15 und § 58a Absatz 1,
 
-2. das Bundesministerium für Verkehr im Bereich der Aufgaben, die nach den §§ 31a bis 31c den dort genannten natürlichen oder juristischen Personen des privaten Rechts übertragen sind; § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten gilt entsprechend,
+2. das Bundesministerium für Verkehr im Bereich der Aufgaben, die nach den §§ 31a bis 31c den dort genannten natürlichen oder juristischen Personen des privaten Rechts übertragen sind; § 36 Absatz 3 des Gesetzes über Ordnungswidrigkeiten gilt entsprechend,
 
 3. das Bundesamt für Logistik und Mobilität im Bereich der Vorlage und Untersagung von Beförderungsentgelten nach den §§ 21 und 21a,
 
-4. das Bundesaufsichtsamt für Flugsicherung für Ordnungswidrigkeiten nach § 58 Abs. 1 Nr. 10 im Zusammenhang mit der Verletzung von Regeln über das Führen von Luftfahrzeugen, Flüge nach Sichtflug- oder Instrumentenflugregeln, Flugverfahren und die damit verbundenen Festlegungen und Anordnungen der Flugverkehrskontrolle sowie für Ordnungswidrigkeiten, die von militärischen Luftfahrzeugführern mit militärischen Luftfahrzeugen begangen werden.
+4. das Bundesaufsichtsamt für Flugsicherung für Ordnungswidrigkeiten nach § 58 Absatz 1 Nummer 10 im Zusammenhang mit der Verletzung von Regeln über das Führen von Luftfahrzeugen, Flüge nach Sichtflug- oder Instrumentenflugregeln, Flugverfahren und die damit verbundenen Festlegungen und Anordnungen der Flugverkehrskontrolle sowie für Ordnungswidrigkeiten, die von militärischen Luftfahrzeugführern mit militärischen Luftfahrzeugen begangen werden.
 
 # § 64
 

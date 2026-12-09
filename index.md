@@ -3690,6 +3690,7 @@
 - [Münz2EuroBek 2026-11-12/2](laws/Münz2EuroBek_2026-11-12_2-BJNR1560A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Konrad Adenauer“)
 - [Münz2PfBek 1950](laws/Münz2PfBek_1950-BJNR006860950.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
 - [Münz2PfBek 1968](laws/Münz2PfBek_1968-BJNR013160968.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
+- [Münz35EuroBek 2026-11-26](laws/Münz35EuroBek_2026-11-26-BJNR16F0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)
 - [Münz5/10PfBek](laws/Münz5_10PfBek-BJNR700200949.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 5 und 10 Pfennig
 - [Münz50EuroBek 2017-05-15](laws/Münz50EuroBek_2017-05-15-BJNR122100017.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Lutherrose“)
 - [Münz50EuroBek 2018-08-02](laws/Münz50EuroBek_2018-08-02-BJNR132200018.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Kontrabass“)
@@ -4200,7 +4201,7 @@
 - [PrKultbBDOAnO](laws/PrKultbBDOAnO-BJNR024310969.md) Anordnung zur Durchführung der Bundesdisziplinarordnung für die Stiftung Preußischer Kulturbesitz
 - [PrLagerhBeihV](laws/PrLagerhBeihV-BJNR002240979.md) Verordnung über die Gewährung von Beihilfen für die private Lagerhaltung bestimmter Milcherzeugnisse
 - [ProdGewStatG](laws/ProdGewStatG-BJNR027790975.md) Gesetz über die Statistik im Produzierenden Gewerbe
-- [ProdHaftG](laws/ProdHaftG-BJNR021980989.md) Gesetz über die Haftung für fehlerhafte Produkte
+- [ProdHaftG](laws/ProdHaftG-BJNR1410B0026.md) Gesetz über die Haftung für fehlerhafte Produkte
 - [ProdMechTextAusbV](laws/ProdMechTextAusbV-BJNR127700005.md) Verordnung über die Berufsausbildung zum Produktionsmechaniker- Textil/zur Produktionsmechanikerin-Textil
 - [ProdSG](laws/ProdSG-BJNR314700021.md) Gesetz über die Bereitstellung von Produkten auf dem Markt *
 - [ProdTechAusbV](laws/ProdTechAusbV-BJNR103400008.md) Verordnung über die Berufsausbildung zum Produktionstechnologen/zur Produktionstechnologin *)

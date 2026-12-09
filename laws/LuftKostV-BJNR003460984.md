@@ -3252,5 +3252,25 @@ bei der Durchführung direkt genehmigter Lehrgänge nach Buchstabe c und Einzelm
 <td colspan="2" style="text-align: left;" data-valign="top" data-charoff="50">Bearbeitung von Anträgen auf Anerkennung alternativer Nachweisverfahren (Anhang Vc und Vd der Verordnung (EU) Nr. 1321/2014)</td>
 <td style="text-align: right;" data-valign="top" data-charoff="50">100 bis 10 000 EUR</td>
 </tr>
+<tr class="even">
+<td style="text-align: left;" data-valign="top" data-charoff="50">37.</td>
+<td colspan="2" style="text-align: left;" data-valign="top" data-charoff="50">Bearbeitung eines Antrags auf vorübergehende Ausnahme von der Betankungspflicht (Artikel 5 Absatz 3 bis 11 der Verordnung (EU) 2023/2405)</td>
+<td style="text-align: right;" data-valign="top" data-charoff="50">1 250 EUR</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;" data-valign="top" data-charoff="50">38.</td>
+<td colspan="2" style="text-align: left;" data-valign="top" data-charoff="50">Prüfung und Nachverfolgung der Informationen und der Maßnahmen der Leitungsorgane der Flughäfen der Europäischen Union zur Bereitstellung von nachhaltigen Flugkraftstoffen nach Artikel 6 Absatz 2 und 3 der Verordnung (EU) 2023/2405</td>
+<td style="text-align: right;" data-valign="top" data-charoff="50">1 215 EUR</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;" data-valign="top" data-charoff="50">39.</td>
+<td colspan="2" style="text-align: left;" data-valign="top" data-charoff="50">Prüfung der nach Artikel 8 Absatz 1 und 2 der Verordnung (EU) 2023/2405 jährlich vorzulegenden Berichte der Luftfahrzeugbetreiber über die Vertankung von Flugkraftstoffen und über den Kauf nachhaltiger Flugkraftstoffe</td>
+<td style="text-align: right;" data-valign="top" data-charoff="50">530 EUR</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;" data-valign="top" data-charoff="50">40.</td>
+<td colspan="2" style="text-align: left;" data-valign="top" data-charoff="50">Festsetzung der Abgabe nach § 29d Absatz 1 des Luftverkehrsgesetzes</td>
+<td style="text-align: right;" data-valign="top" data-charoff="50">2 100 EUR</td>
+</tr>
 </tbody>
 </table>
