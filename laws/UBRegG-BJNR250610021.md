@@ -7,9 +7,11 @@
 
 (2) Das Basisregister stellt konsistente, vollständige und aktuelle Unternehmensbasisdaten aus bereits in den Registern oder sonstigen Datenbeständen vorhandenen Daten der öffentlichen Stellen nach § 4 Absatz 1 und der Global Legal Entity Identifier Foundation her und dient damit
 
-1. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden und
+1. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden,
 
-2. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1.
+2. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1 und
+
+3. als authentische Quelle nach Artikel 3 Nummer 47 der Verordnung (EU) Nr. 910/2014 für Unternehmensdaten nach § 9 Absatz 3 des Gesetzes über die Europäische Brieftasche für die Digitale Identität.
 
 (3) Unternehmensbasisdaten im Sinne dieses Gesetzes sind Stammdaten, Identifikationsnummern und Metadaten.
 

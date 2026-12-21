@@ -189,6 +189,8 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 
 (5) Die Absätze 2 bis 4 finden keine Anwendung auf die Durchfuhr von Betäubungsmitteln bei Zwischenlandung im Luftverkehr oder bei Anlandung im Seeschiffsverkehr, wenn die Betäubungsmittel nicht aus dem Flugzeug oder dem Seeschiff entladen werden.
 
+(6) Die Absätze 1 bis 4 finden keine Anwendung auf die Durchfuhr einer angemessenen Menge an Betäubungsmitteln, wenn diese als Rettungsdienstbedarf auf einem Fahrzeug des Rettungsdienstes mitgeführt werden.
+
 # § 14 – Einfuhr und Ausfuhr im Rahmen internationaler Zusammenarbeit
 
 (1) Bundes- und Landesbehörden dürfen Betäubungsmittel für den Bereich ihrer dienstlichen Tätigkeit und die von ihnen mit der Untersuchung von Betäubungsmitteln beauftragten Behörden auch nach dem in den Absätzen 2 bis 4 geregelten vereinfachten Verfahren einführen oder ausführen. Die Vorschriften der §§ 1 bis 12 finden insoweit keine Anwendung.
@@ -215,9 +217,11 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 
 (1) Die Vorschriften der §§ 1 bis 12 finden keine Anwendung auf Zubereitungen der in den Anlagen II und III des Betäubungsmittelgesetzes aufgeführten Stoffe, die entweder
 
-1. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen oder
+1. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen,
 
-2. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
+2. als Rettungsdienstbedarf in angemessener Menge auf einem Fahrzeug des Rettungsdienstes oder
+
+3. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
 
 im grenzüberschreitenden Verkehr mitgeführt werden.
 

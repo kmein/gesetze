@@ -416,7 +416,7 @@
 - [BÄOuaÄndG 2004](laws/BÄOuaÄndG_2004-BJNR177600004.md) Gesetz zur Änderung der Bundesärzteordnung und anderer Gesetze
 - [BAF-ErmÜbertrV](laws/BAF-ErmÜbertrV-BJNR356900021.md) Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Bundesaufsichtsamt für Flugsicherung
 - [BAFABGebV](laws/BAFABGebV-BJNR431700021.md) Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen des Bundesamts für Wirtschaft und Ausfuhrkontrolle
-- [BAFG](laws/BAFG-BJNR242410009.md) Gesetz über die Errichtung des Bundesaufsichtsamtes für Flugsicherung
+- [BAFG](laws/BAFG-BJNR1750B0026.md) Gesetz über das Bundesaufsichtsamt für Flugsicherung
 - [BAFinBefugV](laws/BAFinBefugV-BJNR000300003.md) Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht
 - [BaFinHwgebV](laws/BaFinHwgebV-BJNR157200016.md) Verordnung zum Umgang mit Hinweisgebern und zur Bearbeitung ihrer Hinweise durch die Bundesanstalt für Finanzdienstleistungsaufsicht*
 - [BAFlSBAÜbnG](laws/BAFlSBAÜbnG-BJNR013760992.md) Gesetz zur Übernahme der Beamten und Arbeitnehmer der Bundesanstalt für Flugsicherung
@@ -915,7 +915,7 @@
 - [BmAusV](laws/BmAusV-BJNR128000015.md) Verordnung über die Berufsausbildung zum Bogenmacher und zur Bogenmacherin*
 - [BMDVBeihÜbertrAnO](laws/BMDVBeihÜbertrAnO-BJNR0610A0025.md) Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse
 - [BMDVDelegatAnO](laws/BMDVDelegatAnO-BJNR0490A0024.md) Anordnung über die Übertragung beamtenrechtlicher Zuständigkeiten im Geschäftsbereich des Bundesministeriums für Digitales und Verkehr
-- [BMDVTKBGebV](laws/BMDVTKBGebV-BJNR0010A0024.md) Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr für telekommunikationsrechtliche Tätigkeiten
+- [BMDVTKBGebV](laws/BMDVTKBGebV-BJNR0010A0024.md) Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten
 - [BMeldDAV](laws/BMeldDAV-BJNR320900021.md) Verordnung zu Voraussetzungen von automatisierten Meldedatenabrufen durch Behörden oder sonstige öffentliche Stellen des Bundes und der Länder
 - [BMeldDigiV](laws/BMeldDigiV-BJNR068310022.md) Verordnung zur Bestimmung von Inhalt, Form und Verfahren von Datenübermittlungen zwischen Meldebehörden und einem Verwaltungsportal zur Erbringung von digitalen Verwaltungsleistungen
 - [BMELWidVertrAnO](laws/BMELWidVertrAnO-BJNR129400017.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft
@@ -928,7 +928,7 @@
 - [BMFSFJBVABesBeihUnffAnO](laws/BMFSFJBVABesBeihUnffAnO-BJNR07B0A0024.md) Anordnung des Bundesministeriums für Familie, Senioren, Frauen und Jugend zur Übertragung von Zuständigkeiten in Angelegenheiten der Besoldung, der Beihilfe und der Unfallfürsorge auf das Bundesverwaltungsamt
 - [BMFStruBVfPAktV](laws/BMFStruBVfPAktV-BJNR1530A0025.md) Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Straf- und Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Finanzen
 - [BMFSVZustAnO](laws/BMFSVZustAnO-BJNR363700013.md) Anordnung zur Übertragung der örtlichen Zuständigkeit auf dem Gebiet der Soldatenversorgung im Geschäftsbereich des Bundesministeriums der Finanzen
-- [BMFWidVertrAnO](laws/BMFWidVertrAnO-BJNR162400019.md) Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen
+- [BMFWidVertrAnO](laws/BMFWidVertrAnO-BJNR17D0A0026.md) Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen
 - [BMFZVersAnO](laws/BMFZVersAnO-BJNR516700960.md) Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet der beamtenrechtlichen Versorgung im Dienstbereich des Bundesministers der Finanzen
 - [BMG](laws/BMG-BJNR108410013.md) Bundesmeldegesetz
 - [BMGBGebV](laws/BMGBGebV-BJNR439100021.md) Besondere Gebührenverordnung des Bundesministeriums für Gesundheit für die individuell zurechenbaren Leistungen in seinem Zuständigkeitsbereich
@@ -1138,6 +1138,7 @@
 - [BrennMstrPrV](laws/BrennMstrPrV-BJNR206500008.md) Verordnung über die Anforderungen in der Meisterprüfung für den Beruf Brenner/Brennerin im landwirtschaftlichen Bereich
 - [BrexitÜG](laws/BrexitÜG-BJNR040200019.md) Gesetz für den Übergangszeitraum nach dem Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union
 - [BRGO 2025](laws/BRGO_2025-BJNR0860A0025.md) Geschäftsordnung des Bundesrates
+- [BRHausO 2026](laws/BRHausO_2026-BJNR17C0A0026.md) Hausordnung des Bundesrates
 - [BRHG](laws/BRHG-BJNR014450985.md) Gesetz über den Bundesrechnungshof
 - [BRHSitzBek](laws/BRHSitzBek-BJNR191500999.md) Bekanntmachung des Organisationserlasses zur Sitzverlagerung des Bundesrechnungshofes
 - [BRHWidVertAnO](laws/BRHWidVertAnO-BJNR150900022.md) Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Bundesrechnungshofs in Angelegenheiten der Festsetzung, Berechnung und Zahlbarmachung von Bezügen
@@ -1149,7 +1150,6 @@
 - [BRPHVAnl](laws/BRPHVAnl-BJNR371210021.md) Länderübergreifender Raumordnungsplan für den Hochwasserschutz (Anlage zur Verordnung über die Raumordnung im Bund für einen länderübergreifenden Hochwasserschutz)
 - [BRPräsAmtsbezAnO](laws/BRPräsAmtsbezAnO-BJNR107610968.md) Anordnung des Präsidenten des Bundesrates über die Festsetzung einer Amtsbezeichnung
 - [BRRG](laws/BRRG-BJNR006670957.md) Rahmengesetz zur Vereinheitlichung des Beamtenrechts
-- [BRSekrHausO](laws/BRSekrHausO-BJNR396400002.md) Hausordnung für das Sekretariat des Bundesrates
 - [BRSekrZustAnO](laws/BRSekrZustAnO-BJNR160000015.md) Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und über die Vertretung von Klagen aus dem Beamtenverhältnis für die Beamtinnen und Beamten des Sekretariats des Bundesrates in Angelegenheiten der Besoldung, des Trennungsgelds, der Umzugskostenvergütung und der Beihilfe
 - [BrucelloseV](laws/BrucelloseV-BJNR010460972.md) Verordnung zum Schutz gegen die Brucellose der Rinder, Schweine, Schafe und Ziegen
 - [BRüG](laws/BRüG-BJNR007340957.md) Bundesgesetz zur Regelung der rückerstattungsrechtlichen Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger
@@ -1538,6 +1538,7 @@
 - [EBABGebV](laws/EBABGebV-BJNR318210021.md) Besondere Gebührenverordnung des Bundesministeriums für Verkehr und digitale Infrastruktur für individuell zurechenbare öffentliche Leistungen des Eisenbahn-Bundesamtes, der benannten Stelle und der bestimmten Stelle
 - [eBAnzV](laws/eBAnzV-BJNR320200006.md) Verordnung über die Übertragung der Führung des Unternehmensregisters
 - [EBArbSchV](laws/EBArbSchV-BJNR343500994.md) Verordnung über die Übertragung von Zuständigkeiten im Bereich des technischen Arbeitsschutzes bei Eisenbahnen des Bundes
+- [EBDIG](laws/EBDIG-BJNR1740B0026.md) Gesetz über die Europäische Brieftasche für die Digitale Identität
 - [EbertStiftG](laws/EbertStiftG-BJNR025530986.md) Gesetz über die Errichtung einer Stiftung Reichspräsident-Friedrich-Ebert-Gedenkstätte
 - [EBeV 2022](laws/EBeV_2022-BJNR301600020.md) Verordnung über die Emissionsberichterstattung nach dem Brennstoffemissionshandelsgesetz für die Jahre 2021 und 2022
 - [EBeV 2030](laws/EBeV_2030-BJNR286800022.md) Verordnung über die Emissionsberichterstattung nach dem Brennstoffemissionshandelsgesetz für die Jahre 2023 bis 2030
@@ -3025,6 +3026,7 @@
 - [LArbWoV](laws/LArbWoV-BJNR007300950.md) Verordnung über Steuervergünstigungen zur Förderung des Baues von Landarbeiterwohnungen
 - [LastG](laws/LastG-BJNR210500006.md) Gesetz zur Lastentragung im Bund-Länder-Verhältnis bei Verletzung von supranationalen oder völkerrechtlichen Verpflichtungen
 - [LasthandhabV](laws/LasthandhabV-BJNR184200996.md) Verordnung über Sicherheit und Gesundheitsschutz bei der manuellen Handhabung von Lasten bei der Arbeit
+- [LBA-ErmÜbertrV](laws/LBA-ErmÜbertrV-BJNR1760A0026.md) Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt
 - [LBAV](laws/LBAV-BJNR382400009.md) Verordnung über die Anerkennung europäischer Berufsqualifikationen als Laufbahnbefähigung *)
 - [LBG](laws/LBG-BJNR001340957.md) Gesetz über die Landbeschaffung für Aufgaben der Verteidigung
 - [LbPrZGleichstV](laws/LbPrZGleichstV-BJNR012330987.md) Verordnung zur Gleichstellung von Zeugnissen über die Laufbahnprüfung für die Laufbahnen des mittleren Postbankdienstes und des mittleren Fernmeldedienstes bei der Deutschen Bundespost mit den Zeugnissen über das Bestehen der Abschlußprüfung im Ausbildungsberuf Verwaltungsfachangestellter/Verwaltungsfachangestellte
@@ -3457,6 +3459,7 @@
 - [Münz100EuroBek 2023-12-11](laws/Münz100EuroBek_2023-12-11-BJNR18F0A0023.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze "Faust")
 - [Münz100EuroBek 2024-02-20](laws/Münz100EuroBek_2024-02-20-BJNR04D0A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze "Der zerbrochene Krug (Kleist)")
 - [Münz100EuroBek 2025-11-06](laws/Münz100EuroBek_2025-11-06-BJNR10E0A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Aus dem Leben eines Taugenichts (Joseph von Eichendorff)“)
+- [Münz100EuroBek 2026-12-08](laws/Münz100EuroBek_2026-12-08-BJNR17B0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Die Judenbuche (Annette von Droste-Hülshoff)“)
 - [Münz10DMBek](laws/Münz10DMBek-BJNR011590987.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Gedenkmünze 750-Jahr-Feier Berlins)
 - [Münz10DMBek 1987-10](laws/Münz10DMBek_1987-10-BJNR022880987.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Gedenkmünze 30 Jahre Römische Verträge)
 - [Münz10DMBek 1988-08](laws/Münz10DMBek_1988-08-BJNR015890988.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Gedenkmünze Arthur Schopenhauer)
@@ -3691,6 +3694,8 @@
 - [Münz2PfBek 1950](laws/Münz2PfBek_1950-BJNR006860950.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
 - [Münz2PfBek 1968](laws/Münz2PfBek_1968-BJNR013160968.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig
 - [Münz35EuroBek 2026-11-26](laws/Münz35EuroBek_2026-11-26-BJNR16F0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)
+- [Münz35EuroBek 2026-12-08/1](laws/Münz35EuroBek_2026-12-08_1-BJNR1790A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „125 Jahre Wuppertaler Schwebebahn“)
+- [Münz35EuroBek 2026-12-08/2](laws/Münz35EuroBek_2026-12-08_2-BJNR17A0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „100 Jahre Friedensnobelpreis Gustav Stresemann und Aristide Briand“)
 - [Münz5/10PfBek](laws/Münz5_10PfBek-BJNR700200949.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 5 und 10 Pfennig
 - [Münz50EuroBek 2017-05-15](laws/Münz50EuroBek_2017-05-15-BJNR122100017.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Lutherrose“)
 - [Münz50EuroBek 2018-08-02](laws/Münz50EuroBek_2018-08-02-BJNR132200018.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Kontrabass“)
@@ -4417,6 +4422,7 @@
 - [RVBeitrSBek 2024](laws/RVBeitrSBek_2024-BJNR1380A0023.md) Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2024
 - [RVBeitrSBek 2025](laws/RVBeitrSBek_2025-BJNR1700A0024.md) Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2025
 - [RVBeitrSBek 2026](laws/RVBeitrSBek_2026-BJNR1230A0025.md) Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2026
+- [RVBeitrSBek 2027](laws/RVBeitrSBek_2027-BJNR1770A0026.md) Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027
 - [RVBund/KnErG](laws/RVBund_KnErG-BJNR329200004.md) Gesetz zur Errichtung der Deutschen Rentenversicherung Bund und der Deutschen Rentenversicherung Knappschaft-Bahn-See
 - [RVBundDiszRAnO](laws/RVBundDiszRAnO-BJNR250000006.md) Anordnung über die Übertragung von Befugnissen auf dem Gebiet des Disziplinarrechts im Bereich der Deutschen Rentenversicherung Bund
 - [RVChilAbkG](laws/RVChilAbkG-BJNR122520993.md) Gesetz zu dem Abkommen vom 5. März 1993 zwischen der Bundesrepublik Deutschland und der Republik Chile über Rentenversicherung
@@ -5050,6 +5056,7 @@
 - [TechKontrollV](laws/TechKontrollV-BJNR077400003.md) Verordnung über technische Kontrollen von Nutzfahrzeugen auf der Straße
 - [TEHG](laws/TEHG-BJNR0460B0025.md) Gesetz über den Handel mit Berechtigungen zur Emission von Treibhausgasen
 - [TeleFinV 2026](laws/TeleFinV_2026-BJNR1350A0025.md) Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2026
+- [TeleFinV 2027](laws/TeleFinV_2027-BJNR17E0A0026.md) Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027
 - [TeleGebV](laws/TeleGebV-BJNR338200017.md) Verordnung über die Erhebung von Gebühren und Auslagen für die Erteilung von Zulassungen und Bestätigungen durch die Gesellschaft für Telematik
 - [TelekAGSa](laws/TelekAGSa-BJNR235000994.md) Satzung der Deutsche Telekom AG (Anhang des Gesetzes zur Umwandlung der Unternehmen der Deutschen Bundespost in die Rechtsform der Aktiengesellschaft)
 - [TelekomAZV](laws/TelekomAZV-BJNR093100000.md) Verordnung über die Arbeitszeit der Beamtinnen und Beamten bei der Deutschen Telekom AG
@@ -6108,7 +6115,7 @@
 - [32. BImSchV](laws/32._BImSchV-BJNR347810002.md) 32. Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 - [34. BImSchV](laws/34._BImSchV-BJNR051600006.md) Vierunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über die Lärmkartierung)
 - [35. BImSchV](laws/35._BImSchV-BJNR221810006.md) Fünfunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
-- [36. BImSchV](laws/36._BImSchV-BJNR006010007.md) Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Durchführung der Regelungen der Biokraftstoffquote)
+- [36. BImSchV](laws/36._BImSchV-BJNR006010007.md) Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
 - [37. BImSchV](laws/37._BImSchV-BJNR0830A0024.md) Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes 1, 2 (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405)
 - [38. BImSchV](laws/38._BImSchV-BJNR389200017.md) Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes 1, 2
 - [39. BImSchV](laws/39._BImSchV-BJNR106510010.md) Neununddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes*)

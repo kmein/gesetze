@@ -183,7 +183,7 @@ Bei einer Identitätsüberprüfung nach § 16 darf auch die aufgedruckte Zugangs
 
 # § 6 – Gültigkeitsdauer des Ausweises; vorzeitige Beantragung; räumliche Beschränkungen
 
-(1) Personalausweise werden für eine Gültigkeitsdauer von zehn Jahren ausgestellt.
+(1) Personalausweise werden für eine Gültigkeitsdauer von zehn Jahren ausgestellt. Ausnahmsweise kann ein Personalausweis nach Ablauf der angegebenen Gültigkeit weiterverwendet werden, wenn die Person bei Beantragung des Personalausweises 70 Jahre oder älter war. Die betreffende Person genügt damit ihrer Ausweispflicht nach § 1 Absatz 1 Satz 1. Eine Weiterverwendung des elektronischen Identitätsnachweises nach Ablauf der angegebenen Gültigkeit ist ausgeschlossen.
 
 (2) Vor Ablauf der Gültigkeit eines Personalausweises kann ein neuer Personalausweis beantragt werden, wenn ein berechtigtes Interesse an der Neuausstellung dargelegt wird.
 
@@ -232,6 +232,8 @@ Bei einer Identitätsüberprüfung nach § 16 darf auch die aufgedruckte Zugangs
 (3a) Für das elektronisch beantragte Neusetzen der Geheimnummer sowie für die elektronische Beantragung des nachträglichen Einschaltens der Funktion zum elektronischen Identitätsnachweis ist der Ausweishersteller zuständig.
 
 (3b) Für die Übermittlung von Daten nach § 5 Absatz 5a aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises auf ein elektronisches Speicher- und Verarbeitungsmedium in einem mobilen Endgerät nach § 10a Absatz 1 sowie für die Auskunft nach § 10a Absatz 5 ist der Ausweishersteller zuständig.
+
+(3c) Für die Übermittlung von Daten aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises in eine Europäische Brieftasche für die Digitale Identität gemäß der Verordnung (EU) Nr. 910/2014 sind die nach § 2 Absatz 2 Satz 1 Nummer 1 Buchstabe f des Gesetzes über die Europäische Brieftasche für die Digitale Identität benannten Stellen zuständig.
 
 (4) Für die Erteilung und Aufhebung von Berechtigungen nach § 21 ist die Vergabestelle für Berechtigungszertifikate nach § 4 Abs. 3 zuständig. Für das Führen einer Sperrliste nach § 10 Abs. 4 Satz 1 ist der Sperrlistenbetreiber nach § 4 Abs. 3 zuständig.
 
@@ -297,9 +299,9 @@ Eine Veränderung des Lichtbilds ist nur nach Maßgabe dieses Gesetzes oder nach
 
 (1) Der Personalausweis wird mit einer Funktion zum elektronischen Identitätsnachweis nach § 18 ausgegeben.
 
-(2) Der Ausweishersteller schaltet die Funktion aus, wenn die antragstellende Person zum Zeitpunkt der Antragstellung noch nicht 16 Jahre alt ist.
+(2) Der Ausweishersteller schaltet die Funktion aus, wenn die antragstellende Person zum Zeitpunkt der Antragstellung noch nicht 13 Jahre alt ist.
 
-(3) Auf Antrag des Ausweisinhabers und unter Vorlage des Personalausweises kann ein ausgeschalteter elektronischer Identitätsnachweis während der Gültigkeitsdauer des Personalausweises eingeschaltet werden, wenn der Ausweisinhaber zum Zeitpunkt der Antragstellung bereits 16 Jahre alt ist.
+(3) Auf Antrag des Ausweisinhabers und unter Vorlage des Personalausweises kann ein ausgeschalteter elektronischer Identitätsnachweis während der Gültigkeitsdauer des Personalausweises eingeschaltet werden, wenn der Ausweisinhaber zum Zeitpunkt der Antragstellung bereits 13 Jahre alt ist.
 
 (3a) Das Bundesministerium des Innern und für Heimat soll nach Prüfung durch das Bundesamt für Sicherheit in der Informationstechnik für Fälle, in denen der Nachweis der Identität durch einen elektronischen Identitätsnachweis nach § 18 dieses Gesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erbracht wurde, für die spätere Authentisierung des Inhabers des elektronischen Identitätsnachweises auch andere Authentisierungsmittel befristet zulassen. Das Bundesministerium des Innern und für Heimat gibt die Zulassung und die Dauer der Befristung im Bundesanzeiger bekannt.
 
@@ -401,7 +403,7 @@ Echtheits- oder Identitätskontrollen über öffentliche Kommunikationswege sind
 
 # § 18 – Elektronischer Identitätsnachweis
 
-(1) Der Personalausweisinhaber, der mindestens 16 Jahre alt ist, kann den elektronischen Identitätsnachweis dazu verwenden, seine Identität gegenüber öffentlichen und nichtöffentlichen Stellen elektronisch nachzuweisen. Dies gilt auch dann, wenn er für eine andere Person, ein Unternehmen oder eine Behörde handelt. Abweichend von Satz 1 ist der elektronische Identitätsnachweis ausgeschlossen, wenn die Voraussetzungen des § 3a Abs. 1 des Verwaltungsverfahrensgesetzes, des § 87a Abs. 1 Satz 1 der Abgabenordnung oder des § 36a Abs. 1 des Ersten Buches Sozialgesetzbuch nicht vorliegen.
+(1) Der Personalausweisinhaber, der mindestens 13 Jahre alt ist, kann den elektronischen Identitätsnachweis dazu verwenden, seine Identität gegenüber öffentlichen und nichtöffentlichen Stellen elektronisch nachzuweisen. Dies gilt auch dann, wenn er für eine andere Person, ein Unternehmen oder eine Behörde handelt. Abweichend von Satz 1 ist der elektronische Identitätsnachweis ausgeschlossen, wenn die Voraussetzungen des § 3a Abs. 1 des Verwaltungsverfahrensgesetzes, des § 87a Abs. 1 Satz 1 der Abgabenordnung oder des § 36a Abs. 1 des Ersten Buches Sozialgesetzbuch nicht vorliegen.
 
 (2) Der elektronische Identitätsnachweis erfolgt durch Übermittlung von Daten
 
@@ -533,6 +535,8 @@ Anlässlich der Datenverarbeitung nach Satz 1 überprüft die verarbeitende öff
 
 (3) Das Bundesamt für Sicherheit in der Informationstechnik erhält hoheitliche Berechtigungszertifikate zur Qualitätssicherung anhand von Testausweisen.
 
+(4) Die nach § 2 Absatz 2 Satz 1 Nummer 1 Buchstabe f des Gesetzes über die Europäische Brieftasche für die Digitale Identität benannten Stellen erhalten hoheitliche Berechtigungszertifikate. Umfang und Inhalt der hoheitlichen Berechtigungszertifikate bestimmen sich nach den in § 20 Absatz 1 des Gesetzes über die Europäische Brieftasche für die Digitale Identität zugewiesenen Aufgaben.
+
 # § 21 – Berechtigungen für Diensteanbieter
 
 (1) Um Daten im Wege des elektronischen Identitätsnachweises anzufragen, benötigen Diensteanbieter eine Berechtigung. Die Berechtigung lässt datenschutzrechtliche Vorschriften unberührt. Das Vorliegen einer Berechtigung ist durch die Vergabe von Berechtigungszertifikaten technisch abzusichern.
@@ -645,7 +649,7 @@ Der Personalausweis kann als qualifizierte elektronische Signaturerstellungseinh
 
 (1) Die Personalausweisbehörden dürfen personenbezogene Daten nur nach Maßgabe dieses Gesetzes, anderer Gesetze oder Rechtsverordnungen erheben oder verwenden.
 
-(1a) Personalausweisbehörden dürfen anderen Personalausweisbehörden im automatisierten Verfahren Daten des Personalausweisregisters übermitteln oder Daten aus Personalausweisregistern, die in Zuständigkeit anderer Personalausweisbehörden geführt werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist. Dies gilt nicht für biometrische Daten.
+(1a) Personalausweisbehörden dürfen anderen Personalausweisbehörden im automatisierten Verfahren Daten des Personalausweisregisters übermitteln oder Daten aus Personalausweisregistern, die in Zuständigkeit anderer Personalausweisbehörden geführt werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist.
 
 (2) Die Personalausweisbehörden dürfen anderen Behörden auf deren Ersuchen Daten aus dem Personalausweisregister übermitteln, wenn
 

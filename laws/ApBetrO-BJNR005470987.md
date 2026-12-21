@@ -504,10 +504,6 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 
 4. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
 
-# § 10 – (weggefallen)
-
-\-
-
 # § 9 – Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern
 
 (1) Die Herstellung eines medizinischen Gases mithilfe industrieller Verfahren in Krankenhäusern hat nach einer vorher erstellten schriftlichen Herstellungsanweisung zu erfolgen, die von einem Apotheker der Apotheke zu unterschreiben ist. Die Herstellungsanweisung muss mindestens Festlegungen treffen
@@ -537,6 +533,10 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 3. das Namenszeichen des Prüfenden sowie
 
 4. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
+
+# § 10 – (weggefallen)
+
+\-
 
 # § 11 – Ausgangsstoffe
 

@@ -1,9 +1,11 @@
-% Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr für telekommunikationsrechtliche Tätigkeiten  (Besondere Gebührenverordnung Telekommunikation - BMDVTKBGebV)
+% Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten  (Besondere Gebührenverordnung Telekommunikation - BMDVTKBGebV)
 % Ausfertigungsdatum: 20.12.2023
  
 # Eingangsformel
 
 Auf Grund des § 22 Absatz 4 Satz 1 in Verbindung mit Absatz 1 Satz 2 und 3 des Bundesgebührengesetzes vom 7. August 2013 (BGBl. I S. 3154) verordnet das Bundesministerium für Digitales und Verkehr:
+
+(+++ Änderung durch Art. 5 Nr. 2 G v. 8.12.2026 I Nr. 372 nicht ausführbar, da Eingangsformeln von Verordnungen nachträglich nicht geändert werden können +++)
 
 # § 1 – Erhebung von Gebühren und Auslagen
 
@@ -17,13 +19,13 @@ Auf Grund des § 22 Absatz 4 Satz 1 in Verbindung mit Absatz 1 Satz 2 und 3 des 
 
 4. Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (eIDAS-Verordnung), in der jeweils geltenden Fassung,
 
-5. Vertrauensdienstegesetz vom 18. Juli 2017 (BGBl. I S. 2745), das durch Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, in der jeweils geltenden Fassung,
+5. Vertrauensdienstegesetz vom 18. Juli 2017 (BGBl. I S. 2745), das zuletzt durch Artikel 3 des Gesetzes vom 8. Dezember 2026 (BGBl. 2026 I Nr. 372) geändert worden ist, in der jeweils geltenden Fassung,
 
-6. Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz vom 23. Juni 2021 (BGBl. I S. 1982; 2022 I S. 1045), das zuletzt durch Artikel 8 des Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) geändert worden ist,
+6. Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz vom 23. Juni 2021 (BGBl. I S. 1982; 2022 I S. 1045), das zuletzt durch Artikel 7 des Gesetzes vom 8. Dezember 2026 (BGBl. 2026 I Nr. 372) geändert worden ist, in der jeweils geltenden Fassung,
 
 7. Einwilligungsverwaltungsverordnung vom 6. Februar 2025 (BGBl. 2025 I Nr. 32),
 
-8. Amateurfunkgesetz vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt durch Artikel 53 des Gesetzes vom 23. Juni 2021 (BGBl. I S. 1858) geändert worden ist, in der jeweils geltenden Fassung,
+8. Amateurfunkverordnung vom 15. Februar 2005 (BGBl. I S. 242), die zuletzt durch Artikel 1 der Verordnung vom 27. Mai 2024 (BGBl. 2024 I Nr. 175) geändert worden ist, in der jeweils geltenden Fassung.
 
 9. Amateurfunkverordnung vom 15. Februar 2005 (BGBl. I S. 242), die zuletzt durch Artikel 1 der Verordnung vom 21. Juni 2023 (BGBl. 2023 I Nr. 160) geändert worden ist, in der jeweils geltenden Fassung.
 
@@ -47,15 +49,17 @@ Auf Grund des § 22 Absatz 4 Satz 1 in Verbindung mit Absatz 1 Satz 2 und 3 des 
 
 # § 4 – Gebührenbefreiung und -ermäßigung
 
-(1) Behörden und Organisationen mit Sicherheitsaufgaben sowie vergleichbare Organisationen sind, soweit nicht bereits nach § 8 Absatz 1 und 2 des Bundesgebührengesetzes Gebührenfreiheit besteht, für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur von der Zahlung von Gebühren befreit, wenn sie die individuell zurechenbare öffentliche Leistung zur Erfüllung ihrer Aufgaben benötigen, die ihnen aufgrund eines Gesetzes oder durch öffentlich-rechtliche Vereinbarung übertragen worden sind. Zuständig für die Feststellung der Vergleichbarkeit der Organisationen nach Satz 1 ist das Bundesministerium des Innern und für Heimat. Satz 1 gilt auch für die in § 4 der Funkrichtlinie Digitalfunk BOS – Anerkennungsrichtlinie – vom 7. Juli 2021 (GMBl S. 999) oder in § 4 der Bestimmungen für Frequenzzuteilungen zur Nutzung für das Betreiben von Funkanlagen der Behörden und Organisationen mit Sicherheitsaufgaben (BOS) – BOS-Funkrichtlinie – vom 7. September 2009 (GMBl S. 803) in der jeweils geltenden Fassung genannten Berechtigten.
+(1) Behörden und Organisationen mit Sicherheitsaufgaben sowie vergleichbare Organisationen sind, soweit nicht bereits nach § 8 Absatz 1 und 2 des Bundesgebührengesetzes Gebührenfreiheit besteht, für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur von der Zahlung von Gebühren befreit, wenn sie die individuell zurechenbare öffentliche Leistung zur Erfüllung ihrer Aufgaben benötigen, die ihnen aufgrund eines Gesetzes oder durch öffentlich-rechtliche Vereinbarung übertragen worden sind. Zuständig für die Feststellung der Vergleichbarkeit der Organisationen nach Satz 1 ist das Bundesministerium des Innern. Satz 1 gilt auch für die in § 4 der Funkrichtlinie Digitalfunk BOS – Anerkennungsrichtlinie – vom 7. Juli 2021 (GMBl S. 999) oder in § 4 der Bestimmungen für Frequenzzuteilungen zur Nutzung für das Betreiben von Funkanlagen der Behörden und Organisationen mit Sicherheitsaufgaben (BOS) – BOS-Funkrichtlinie – vom 7. September 2009 (GMBl S. 803) in der jeweils geltenden Fassung genannten Berechtigten.
 
 (2) Die Gebührenfreiheit tritt nicht ein, sofern die in Absatz 1 Genannten berechtigt sind, die ohne die Gebührenbefreiung zu entrichtenden Gebühren ihrerseits Dritten aufzuerlegen oder sonst auf Dritte umzulegen. Die in Absatz 1 Genannten haben entsprechende Angaben von Amts wegen zu machen.
 
-(3) Individuell zurechenbare öffentliche Leistungen nach der Anlage Abschnitt 1 Unterabschnitt 3 Nummer 3.1 bis 3.11 werden im Einzelfall gebührenfrei erbracht, sofern das Bundesministerium für Wirtschaft und Klimaschutz im Rahmen seiner Zuständigkeit feststellt, dass für die Erbringung dieser Leistungen ein besonderes öffentliches Interesse vorliegt. Die Beteiligung des Bundesministeriums der Finanzen stellt das Bundesministerium für Wirtschaft und Klimaschutz sicher.
+(3) Individuell zurechenbare öffentliche Leistungen nach der Anlage Abschnitt 1 Unterabschnitt 3 Nummer 3.1 bis 3.11 werden im Einzelfall gebührenfrei erbracht, sofern das Bundesministerium für Wirtschaft und Energie im Rahmen seiner Zuständigkeit feststellt, dass für die Erbringung dieser Leistungen ein besonderes öffentliches Interesse vorliegt. Die Beteiligung des Bundesministeriums der Finanzen stellt das Bundesministerium für Wirtschaft und Energie sicher.
 
 # § 5 – Zeitgebühr
 
-Für den Zeitaufwand von Verwaltungsbeschäftigten der Bundesnetzagentur, des Bundesamtes für Sicherheit in der Informationstechnik und der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit des mittleren, gehobenen und höheren Dienstes gelten die Stundensätze nach Anlage 1 Teil A Abschnitt 1 Nummer 1 der Allgemeinen Gebührenverordnung vom 11. Februar 2015 (BGBl. I S. 130), die zuletzt durch Artikel 1 der Verordnung vom 11. Februar 2021 (BGBl. I S. 204) geändert worden ist, in der jeweils geltenden Fassung.
+(1) Für den Zeitaufwand von Verwaltungsbeschäftigten der Bundesnetzagentur, des Bundesamtes für Sicherheit in der Informationstechnik und der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit des mittleren, gehobenen und höheren Dienstes gelten die Stundensätze nach Anlage 1 Teil A Abschnitt 1 Nummer 1 der Allgemeinen Gebührenverordnung vom 11. Februar 2015 (BGBl. I S. 130), die zuletzt durch Artikel 1 der Verordnung vom 11. Februar 2021 (BGBl. I S. 204) geändert worden ist, in der jeweils geltenden Fassung.
+
+(2) Für den Einsatz von besonderen Sachmitteln der Bundesnetzagentur gilt § 5 Absatz 2 der Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur, in der jeweils geltenden Fassung, entsprechend.
 
 # § 6 – Übergangsvorschrift
 

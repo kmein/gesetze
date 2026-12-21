@@ -3,7 +3,9 @@
  
 # Eingangsformel
 
-Auf Grund des § 129 Absatz 10 und des § 130b Absatz 6 des Fünften Buches Sozialgesetzbuch – Gesetzliche Krankenversicherung –, von denen § 129 Absatz 10 zuletzt durch Artikel 1 Nummer 30 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2325) geändert worden ist und § 130b Absatz 6 durch Artikel 1 Nummer 17 des Gesetzes vom 22. Dezember 2010 (BGBl. I S. 2262) eingefügt worden ist, verordnet das Bundesministerium für Gesundheit:
+Auf Grund des § 129 Abs. 10 des Fünften Buches Sozialgesetzbuch - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477), der zuletzt durch Artikel 1 Nr. 30 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2325) geändert worden ist, verordnet das Bundesministerium für Gesundheit:
+
+(+++ Änderung durch Art. 5 Nr. 1 G v. 22.12.2010 I 2262 nicht ausführbar, da Eingangsformeln von Verordnungen nachträglich nicht geändert werden können +++)
 
 # § 1 – Zusammensetzung und Bestellung
 

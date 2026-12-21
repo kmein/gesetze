@@ -343,11 +343,9 @@ Haben mindestens vier am Millionenkreditmeldeverfahren beteiligte Unternehmen ei
 (+++ § 19: Zur Anwendung vgl. § 20 Abs. 4 Satz 1 +++)  
 (+++ Teil 2 u. 3: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
-# § 20 – (weggefallen)
+# § 20 – Außerkrafttreten
 
-# § 21 – Inkrafttreten, Außerkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2014 in Kraft. Gleichzeitig tritt die Großkredit- und Millionenkreditverordnung vom 14. Dezember 2006 (BGBl. I S. 3065), die zuletzt durch Artikel 2 der Verordnung vom 26. Oktober 2011 (BGBl. I S. 2103) geändert worden ist, außer Kraft.
+Diese Verordnung tritt mit Ablauf des 29. Dezember 2026 außer Kraft.
 
 # Anlage 1 – (weggefallen)
 
