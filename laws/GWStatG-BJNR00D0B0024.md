@@ -47,7 +47,7 @@ Im Sinne dieses Gesetzes sind
 
 # § 6 – Erhebungsmerkmale
 
-(1) Erhebungsmerkmale sind die Merkmale zu dem Thema „globale Wertschöpfungsketten“ nach der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie nach der Durchführungsverordnung (EU) 2022/918 in der jeweils geltenden Fassung.
+(1) Erhebungsmerkmale sind die Merkmale zu dem Thema „globale Wertschöpfungsketten“ nach der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie nach der Durchführungsverordnung (EU) 2022/918 in der jeweils geltenden Fassung. Ausgenommen hiervon sind das Merkmal „Zahl der Lohn- und Gehaltsempfänger und Selbstständigen“ gemäß der Durchführungsverordnung (EU) 2022/918 sowie alle Merkmale, die in dieser Verordnung als freiwillig gekennzeichnet sind.
 
 (2) Das Statistische Bundesamt stellt über öffentlich zugängliche Netze Informationen zu der Verordnung (EU) 2019/2152 in der jeweils geltenden Fassung sowie zu den Rechtsakten, die auf der Grundlage dieser Verordnung erlassen werden, in der jeweils geltenden Fassung bereit. Das Statistische Bundesamt informiert dabei insbesondere über
 

@@ -132,7 +132,7 @@ Die Feststellung nach Artikel 23 des Übereinkommens, dass die Voraussetzungen f
 
 6. die Übernahme der Kosten für die Unterbringung nicht geregelt ist.
 
-(2) Im Fall einer Unterbringung, die mit Freiheitsentzug verbunden ist, oder einer Maßnahme im Sinn des § 1831 Absatz 4 oder § 1832 Absatz 1 oder Absatz 4 des Bürgerlichen Gesetzbuchs spricht sich das Gericht unbeschadet des Absatzes 1 nach Artikel 33 Abs. 2 des Übereinkommens gegen das Ersuchen aus, wenn
+(2) Im Fall einer Unterbringung, die mit Freiheitsentzug verbunden ist, oder einer Maßnahme im Sinn des § 1831 Absatz 4 oder § 1832 Absatz 1, 2 oder 5 des Bürgerlichen Gesetzbuchs spricht sich das Gericht unbeschadet des Absatzes 1 nach Artikel 33 Abs. 2 des Übereinkommens gegen das Ersuchen aus, wenn
 
 1. im ersuchenden Staat über die ersuchte Maßnahme kein Gericht entscheidet oder
 
@@ -144,7 +144,7 @@ Die Feststellung nach Artikel 23 des Übereinkommens, dass die Voraussetzungen f
 
 (5) Der Widerspruch nach Artikel 33 Abs. 2 des Übereinkommens ist der ersuchenden Behörde unverzüglich bekannt zu machen. Die Entscheidung, von einem Widerspruch abzusehen, ist dem Betroffenen selbst und, falls ein solcher bestellt ist, dem Betreuer oder einer Person mit vergleichbaren Aufgaben sowie dem Leiter der Einrichtung bekannt zu machen, in welcher der Betroffene untergebracht werden soll. Der Beschluss ist unanfechtbar.
 
-(6) Im Übrigen sind auf das Verfahren die §§ 316, 317 Absatz 1 Satz 1, Absatz 5, 6, die §§ 318, 325 Absatz 1 und § 338 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie § 8 Abs. 1 Satz 1, Abs. 3 und 4 entsprechend anzuwenden.
+(6) Im Übrigen sind auf das Verfahren die §§ 316, 317 Absatz 1 Satz 1, Absatz 3, 4, die §§ 318, 325 Absatz 1 und § 338 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie § 8 Abs. 1 Satz 1, Abs. 3 und 4 entsprechend anzuwenden.
 
 # § 13 – Bescheinigungen über inländische Schutzmaßnahmen
 

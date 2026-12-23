@@ -140,6 +140,7 @@
 - [ALBeitrBek 2024](laws/ALBeitrBek_2024-BJNR1560A0023.md) Bekanntmachung der Beiträge in der Alterssicherung der Landwirte für das Jahr 2024
 - [ALBeitrBek 2025](laws/ALBeitrBek_2025-BJNR1940A0024.md) Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2025
 - [ALBeitrBek 2026](laws/ALBeitrBek_2026-BJNR13C0A0025.md) Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2026
+- [ALBeitrBek 2027](laws/ALBeitrBek_2027-BJNR1880A0026.md) Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2027
 - [ALehrV](laws/ALehrV-BJNR07D0A0026.md) Verordnung über die allgemeine Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals an der Hochschule des Bundes für öffentliche Verwaltung
 - [ALG](laws/ALG-BJNR189100994.md) Gesetz über die Alterssicherung der Landwirte
 - [AlkopopStG](laws/AlkopopStG-BJNR185710004.md) Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen
@@ -428,6 +429,7 @@
 - [BAföG-TeilerlaßV](laws/BAföG-TeilerlaßV-BJNR014390983.md) Verordnung über den leistungsabhängigen Teilerlaß von Ausbildungsförderungsdarlehen
 - [BAföGZustV 2004](laws/BAföGZustV_2004-BJNR004200004.md) Verordnung über die örtliche Zuständigkeit für Ausbildungsförderung im Ausland
 - [BAföG§23Abs1S1Nr1FbBek](laws/BAföG§23Abs1S1Nr1FbBek-BJNR1170A0025.md) Bekanntmachung des Freibetrags für Auszubildende nach § 23 Absatz 1 Satz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes
+- [BAföG§23Abs1S1Nr1FbBek 2027](laws/BAföG§23Abs1S1Nr1FbBek_2027-BJNR197AA0026.md) Bekanntmachung des Freibetrags für Auszubildende nach § 23 Absatz 1 Satz 1 Nummer 1 des Bundesausbildungsförderungsgesetzes
 - [BahnG](laws/BahnG-BJNR200910934.md) Gesetz über Maßnahmen zur Aufrechterhaltung des Betriebs von Bahnunternehmen des öffentlichen Verkehrs
 - [BahnVorschrAnwG](laws/BahnVorschrAnwG-BJNR208110934.md) Gesetz betreffend die Anwendung landesgesetzlicher Vorschriften über Bahneinheiten
 - [BAIUDBwOWiZustV](laws/BAIUDBwOWiZustV-BJNR168500013.md) Verordnung über die Zuständigkeit des Bundesamtes für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr für die Verfolgung und Ahndung von Ordnungswidrigkeiten
@@ -2832,6 +2834,7 @@
 - [KHG](laws/KHG-BJNR010090972.md) Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze
 - [KHKapSurV](laws/KHKapSurV-BJNR626200022.md) Verordnung zur Krankenhauskapazitätssurveillance
 - [KHNG](laws/KHNG-BJNR017160984.md) Gesetz zur Neuordnung der Krankenhausfinanzierung
+- [KHPG](laws/KHPG-BJNR19C0B0026.md) Kraftstoffhöchstpreisgesetz
 - [KHSFV](laws/KHSFV-BJNR235000015.md) Verordnung zur Verwaltung des Strukturfonds im Krankenhausbereich
 - [KHStatV](laws/KHStatV-BJNR007300990.md) Verordnung über die Bundesstatistik für Krankenhäuser
 - [KHTFV](laws/KHTFV-BJNR0710A0025.md) Verordnung zur Verwaltung des Transformationsfonds im Krankenhausbereich
@@ -3645,6 +3648,7 @@
 - [Münz20EuroBek 2025-08-05/2](laws/Münz20EuroBek_2025-08-05_2-BJNR0C10A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 20 Euro (Gedenkmünze „Chemnitz - Kulturhauptstadt Europas 2025“)
 - [Münz20EuroBek 2025-11-06/1](laws/Münz20EuroBek_2025-11-06_1-BJNR1100A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 20 Euro (Gedenkmünze „Elly Heuss-Knapp – 75 Jahre Müttergenesungswerk“)
 - [Münz20EuroBek 2025-11-06/2](laws/Münz20EuroBek_2025-11-06_2-BJNR1110A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 20 Euro (Goldmünze „Luchs“)
+- [Münz20EuroBek 2026-12-11](laws/Münz20EuroBek_2026-12-11-BJNR1940A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 20 Euro (Goldmünze „Wisent“)
 - [Münz25EuroBek 2016-04-04](laws/Münz25EuroBek_2016-04-04-BJNR074900016.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 25 Euro (Gedenkmünze „25 Jahre Deutsche Einheit“)
 - [Münz25EuroBek 2021-09-15](laws/Münz25EuroBek_2021-09-15-BJNR463000021.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 25 Euro (Gedenkmünze „Weihnachten – Geburt Christi“)
 - [Münz25EuroBek 2022-11-17](laws/Münz25EuroBek_2022-11-17-BJNR213300022.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 25 Euro (Gedenkmünze „Herrnhuter Stern“)
@@ -3696,6 +3700,7 @@
 - [Münz35EuroBek 2026-11-26](laws/Münz35EuroBek_2026-11-26-BJNR16F0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)
 - [Münz35EuroBek 2026-12-08/1](laws/Münz35EuroBek_2026-12-08_1-BJNR1790A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „125 Jahre Wuppertaler Schwebebahn“)
 - [Münz35EuroBek 2026-12-08/2](laws/Münz35EuroBek_2026-12-08_2-BJNR17A0A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „100 Jahre Friedensnobelpreis Gustav Stresemann und Aristide Briand“)
+- [Münz35EuroBek 2026-12-11](laws/Münz35EuroBek_2026-12-11-BJNR1960A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „Margot Friedländer“)
 - [Münz5/10PfBek](laws/Münz5_10PfBek-BJNR700200949.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 5 und 10 Pfennig
 - [Münz50EuroBek 2017-05-15](laws/Münz50EuroBek_2017-05-15-BJNR122100017.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Lutherrose“)
 - [Münz50EuroBek 2018-08-02](laws/Münz50EuroBek_2018-08-02-BJNR132200018.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Kontrabass“)
@@ -3706,6 +3711,7 @@
 - [Münz50EuroBek 2023-10-06](laws/Münz50EuroBek_2023-10-06-BJNR12C0A0023.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Ernährung“)
 - [Münz50EuroBek 2024-02-20](laws/Münz50EuroBek_2024-02-20-BJNR0590A0024.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Mobilität“)
 - [Münz50EuroBek 2025-11-06](laws/Münz50EuroBek_2025-11-06-BJNR1120A0025.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Gesundheit“)
+- [Münz50EuroBek 2026-12-11](laws/Münz50EuroBek_2026-12-11-BJNR1950A0026.md) Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Gestaltung“)
 - [Münz50PfBek 1949](laws/Münz50PfBek_1949-BJNR503310949.md) Bekanntmachung über die Ausgabe von Münzen im Nennwert von 50 Pfennig
 - [Münz50PfBek 1950](laws/Münz50PfBek_1950-BJNR006940950.md) Bekanntmachung über die Ausgabe von Bundesmünzen im Nennwert von 50 Deutschen Pfennig
 - [Münz50PfBek 1972](laws/Münz50PfBek_1972-BJNR017260972.md) Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 50 Deutschen Pfennig
@@ -4626,7 +4632,7 @@
 - [SeeSchStrO](laws/SeeSchStrO-BJNR006410971.md) Seeschiffahrtsstraßen-Ordnung
 - [SeeSpbootV](laws/SeeSpbootV-BJNR345710002.md) Verordnung über die Inbetriebnahme von Sportbooten und Wassermotorrädern sowie deren Vermietung und gewerbsmäßige Nutzung im Küstenbereich 1) 2)
 - [SeeStrOV](laws/SeeStrOV-BJNR008130977.md) Verordnung zu den Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See
-- [SeeUmwVerhV](laws/SeeUmwVerhV-BJNR137110014.md) Verordnung über das umweltgerechte Verhalten in der Seeschifffahrt
+- [SeeUmwV](laws/SeeUmwV-BJNR1860B0026.md) Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt 1
 - [SeeUnterkunftsV](laws/SeeUnterkunftsV-BJNR145300019.md) Verordnung über die Unterkünfte und Freizeiteinrichtungen der Besatzungsmitglieder an Bord von Kauffahrteischiffen
 - [SeeVerkSiV](laws/SeeVerkSiV-BJNR012100978.md) Verordnung zur Sicherstellung des Seeverkehrs
 - [SeeVersNachwG](laws/SeeVersNachwG-BJNR147400013.md) Gesetz über bestimmte Versicherungsnachweise in der Seeschifffahrt*
@@ -5004,6 +5010,7 @@
 - [SVBezGrV 2024](laws/SVBezGrV_2024-BJNR1420A0023.md) Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2024
 - [SVBezGrV 2025](laws/SVBezGrV_2025-BJNR16D0A0024.md) Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2025
 - [SVBezGrV 2026](laws/SVBezGrV_2026-BJNR1160A0025.md) Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2026
+- [SVBLehrV](laws/SVBLehrV-BJNR1920A0026.md) Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Fachbereich Sozialversicherung der Hochschule des Bundes für öffentliche Verwaltung
 - [SVDDRAuflG](laws/SVDDRAuflG-BJNR255300005.md) Gesetz über die Auflösung der Staatlichen Versicherung der Deutschen Demokratischen Republik in Abwicklung
 - [SVersLV](laws/SVersLV-BJNR011740992.md) Verordnung über nicht überführte Leistungen der Sonderversorgungssysteme der DDR
 - [SVertO](laws/SVertO-BJNR011300986.md) Gesetz über das Verfahren bei der Errichtung und Verteilung eines Fonds zur Beschränkung der Haftung in der See- und Binnenschiffahrt
@@ -5029,6 +5036,7 @@
 - [SVWO](laws/SVWO-BJNR194600997.md) Wahlordnung für die Sozialversicherung
 - [SVZustAnO](laws/SVZustAnO-BJNR462800021.md) Anordnung zur Übertragung von Zuständigkeiten auf dem Gebiet der Soldatenversorgung
 - [SymbolVO](laws/SymbolVO-BJNR387000009.md) Verordnung zur Gestaltung und Verwendung des Akkreditierungssymbols der Akkreditierungsstelle
+- [SysdUVorbG](laws/SysdUVorbG-BJNR1990B0026.md) Gesetz zur Vorbereitung eines neuen Systems der Unternehmensstatistiken
 - [SysStabV](laws/SysStabV-BJNR163510012.md) Verordnung zur Gewährleistung der technischen Sicherheit und Systemstabilität des Elektrizitätsversorgungsnetzes
 - [SZAG](laws/SZAG-BJNR210400006.md) Gesetz zur innerstaatlichen Aufteilung von Sanktionszahlungen zur Sicherstellung der Haushaltsdisziplin in der Europäischen Union
 - [SzVersFachwPrV](laws/SzVersFachwPrV-BJNR020600013.md) Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Sozialversicherungsfachwirt – Fachrichtung gesetzliche Renten- und knappschaftliche Sozialversicherung und Geprüfte Sozialversicherungsfachwirtin – Fachrichtung gesetzliche Renten- und knappschaftliche Sozialversicherung
@@ -5418,6 +5426,7 @@
 - [VersorgAusglUmrFaktorBek 2024](laws/VersorgAusglUmrFaktorBek_2024-BJNR1510A0023.md) Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2024
 - [VersorgAusglUmrFaktorBek 2025](laws/VersorgAusglUmrFaktorBek_2025-BJNR1930A0024.md) Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2025
 - [VersorgAusglUmrFaktorBek 2026](laws/VersorgAusglUmrFaktorBek_2026-BJNR13B0A0025.md) Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2026
+- [VersorgAusglUmrFaktorBek 2027](laws/VersorgAusglUmrFaktorBek_2027-BJNR1970A0026.md) Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2027
 - [VersorgLErstV](laws/VersorgLErstV-BJNR023460991.md) Verordnung über die pauschale Erstattung der Aufwendungen der Träger der Rentenversicherung aufgrund der Übernahme der Versorgungslast für frühere Beamte und vergleichbare Personengruppen im Beitrittsgebiet
 - [VersResAbV](laws/VersResAbV-BJNR627320022.md) Verordnung zur befristeten Ausweitung des Stromerzeugungsangebots durch Anlagen aus der Versorgungsreserve
 - [VersRücklG](laws/VersRücklG-BJNR180000998.md) Gesetz über eine Versorgungsrücklage des Bundes
@@ -5917,6 +5926,7 @@
 - [ZFdG](laws/ZFdG-BJNR040210021.md) Gesetz über das Zollkriminalamt und die Zollfahndungsämter
 - [ZGÄndG 14](laws/ZGÄndG_14-BJNR009330973.md) Vierzehntes Gesetz zur Änderung des Zollgesetzes
 - [ZGÄndG 4 1964](laws/ZGÄndG_4_1964-BJNR008050964.md) Viertes Gesetz zur Änderung des Zollgesetzes
+- [ZGStG](laws/ZGStG-BJNR1890B0026.md) Zuckergetränkesteuergesetz
 - [ZHG](laws/ZHG-BJNR002210952.md) Gesetz über die Ausübung der Zahnheilkunde
 - [ZHG§10PrO](laws/ZHG§10PrO-BJNR000190954.md) Prüfungsordnung nach § 10 des Gesetzes über die Ausübung der Zahnheilkunde
 - [ZHG§19ZG](laws/ZHG§19ZG-BJNR004150970.md) Gesetz über die Zulassung von nach § 19 des Zahnheilkundegesetzes berechtigten Personen zur Behandlung der Versicherten in der gesetzlichen Krankenversicherung

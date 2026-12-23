@@ -19,6 +19,6 @@ Auf Grund des § 4 Satz 3 des Alkopopsteuergesetzes vom 23. Juli 2004 (BGBl. I S
 
 (2) Die Differenz zwischen dem Sollansatz eines Haushaltsjahres und dem für dieses Haushaltsjahr nach § 1 ermittelten Ist-Netto-Mehraufkommen sowie die Differenz zwischen dem Sollansatz eines Haushaltsjahres und den tatsächlichen Ausgaben der Bundeszentrale für gesundheitliche Aufklärung für Maßnahmen der Suchtprävention (§ 4 Satz 1 des Alkopopsteuergesetzes) werden jeweils mit dem Sollansatz für das übernächste Haushaltsjahr verrechnet.
 
-# § 3 – Inkrafttreten
+# § 3 – Außerkrafttreten
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.

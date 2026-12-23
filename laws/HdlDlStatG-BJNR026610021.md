@@ -159,7 +159,7 @@ a) Zahl der tätigen Personen nach Stellung im Beruf sowie nach Voll- und Teilze
 
 b) Summe der Bruttolöhne und -gehälter,
 
-c) gesetzliche und übrige Sozialaufwendungen der Arbeitgeber;
+c) Summe der gesetzlichen und übrigen Sozialaufwendungen der Arbeitgeber;
 
 3. Umsätze, Vorleistungen sowie Steuern und Subventionen:
 
@@ -187,7 +187,7 @@ a) Bruttoinvestitionen in Sachanlagen und immaterielle Vermögensgegenstände na
 
 b) Wert der selbst erstellten Sachanlagen und immateriellen Vermögensgegenstände.
 
-(2) Bei Erhebungseinheiten mit Umsätzen oder Einnahmen von weniger als 300 000 Euro im Berichtsjahr werden die Angaben nach Absatz 1 Nummer 2 Buchstabe a nur nach Stellung im Beruf erhoben und die Angaben nach Absatz 1 Nummer 2 Buchstabe c, Nummer 3 Buchstabe a, f und g sowie Nummer 4 jeweils nur als Summe erfasst. Abweichend von Absatz 1 werden bei Erhebungseinheiten der Wirtschaftszweige aus den Abschnitten G und I die Angaben zu Umsatz oder Einnahmen nach Absatz 1 Nummer 3 Buchstabe a nicht nach In- und Ausland differenziert.
+(2) Bei Erhebungseinheiten mit Umsätzen oder Einnahmen von weniger als 300 000 Euro im Berichtsjahr werden die Angaben nach Absatz 1 Nummer 2 Buchstabe a nur nach Stellung im Beruf erhoben und die Angaben nach Absatz 1 Nummer 3 Buchstabe a, f und g sowie Nummer 4 jeweils nur als Summe erfasst. Abweichend von Absatz 1 werden bei Erhebungseinheiten der Wirtschaftszweige aus den Abschnitten G und I die Angaben zu Umsatz oder Einnahmen nach Absatz 1 Nummer 3 Buchstabe a nicht nach In- und Ausland differenziert.
 
 (3) Bei Erhebungseinheiten mit Niederlassungen in mehreren Bundesländern und Umsätzen oder Einnahmen von 300 000 Euro und mehr im Berichtsjahr werden folgende Angaben zusätzlich unterteilt nach Bundesländern erfasst:
 

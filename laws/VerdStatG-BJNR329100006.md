@@ -93,13 +93,13 @@ i) Bruttomonatsverdienst, untergliedert nach Verdienstbestandteilen.
 
 (1) Das Statistische Bundesamt und die statistischen Ämter der Länder führen eine Verdienstverlaufsstatistik für alle Beschäftigten der Erhebungseinheiten, bei denen die Arbeitsverdienste nach § 4 erhoben werden.
 
-(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein eindeutiges, verschlüsseltes und nicht rückverfolgbares Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale gelöscht.
+(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein kryptografisch erzeugtes Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale unverzüglich gelöscht.
 
 (3) Die Einzelangaben werden mit den Pseudonymen auf einem nach dem Stand der Technik sicheren Kommunikationsweg an eine zentrale Datenbank des Statistischen Bundesamtes übermittelt und dort gespeichert. Eine Übermittlung der Pseudonyme an die Erhebungseinheiten ist nicht zulässig.
 
 (4) Mit Hilfe der Pseudonyme dürfen die Einzelangaben mit den entsprechenden Einzelangaben zurückliegender Monate von den statistischen Ämtern des Bundes und der Länder für den jeweiligen Zuständigkeitsbereich zusammengeführt werden, um Analysen über Verdienstverläufe durchzuführen.
 
-(5) Die Pseudonyme werden drei Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
+(5) Die Pseudonyme werden fünf Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
 
 # § 7 – Hilfsmerkmale
 

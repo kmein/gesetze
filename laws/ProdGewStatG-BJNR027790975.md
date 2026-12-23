@@ -99,7 +99,7 @@ III. bei höchstens 24 000 Unternehmen
 
 bei Unternehmen mit weniger als 20 Beschäftigten, von denen höchstens 6 000 befragt werden, werden nur die Sachverhalte nach den Nummern 1, 2 und 6 sowie zusätzlich die Investitionen erfasst;
 
-B. alle vier Jahre, beginnend 2003 für 2002,
+B. für das Berichtsjahr 2026, sowie beginnend ab dem Berichtsjahr 2030 alle fünf Jahre,
 
 bei höchstens 12 000 Unternehmen des Bergbaus und der Gewinnung von Steinen und Erden sowie des Verarbeitenden Gewerbes
 
@@ -290,9 +290,7 @@ f) den Wert der Ein- und Ausfuhr von Wasser;
 
 a) die von anderen Unternehmen und den fachlichen Unternehmensteilen bezogenen Erzeugnisse und Dienstleistungen,
 
-b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile;
-
-III. bei den nicht nach Ziffer I erfassten Unternehmen, die Erd- oder Erdölgas gewinnen oder Erd- oder Erdölgasleitungen erstellen oder betreiben, die Investitionen.
+b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile.
 
 # § 6a – Erhebungen bei Betrieben und Unternehmen der Wasserversorgung, der Abwasser- und Abfallentsorgung und der Beseitigung von Umweltverschmutzungen
 

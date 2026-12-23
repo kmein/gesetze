@@ -351,7 +351,7 @@ Es ist verboten, in Hinweisen und Aushängen, im Leitfaden, in Werbeschriften un
 
 # § 7 – Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 1 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 2 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 1. entgegen § 3 Absatz 1 Satz 1 nicht sicherstellt, dass ein Hinweis oder ein Aushang an einer dort genannten Stelle angebracht ist,
 
