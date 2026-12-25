@@ -1,4 +1,4 @@
-% Gesetz gegen den Handel mit illegal eingeschlagenem Holz  (Holzhandels-Sicherungs-Gesetz - HolzSiG)
+% Gesetz gegen den Handel mit illegal eingeschlagenem Holz *  (Holzhandels-Sicherungs-Gesetz - HolzSiG)
 % Ausfertigungsdatum: 11.07.2011
  
 # Eingangsformel

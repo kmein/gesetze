@@ -125,7 +125,7 @@ Bei dem gewerbsmäßigen Herstellen oder Behandeln der in Anlage 1 aufgeführten
 
 4. durch mikrobielle Fermentation gewonnene Makromoleküle
 
-nur die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 aufgeführten Stoffe unter Einhaltung der Beschränkungen und Spezifikationen nach Anhang I Nummer 1 Tabelle 1 Spalte 10 und Nummer 4 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 verwendet werden. Die Stoffe dürfen nur verwendet werden, wenn sie den allgemeinen Anforderungen nach Artikel 8 Satz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 entsprechen. Artikel 6 Absatz 3 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 gilt entsprechend.
+nur die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 aufgeführten Stoffe unter Einhaltung der Beschränkungen und Spezifikationen nach Anhang I Nummer 1 Tabelle 1 Spalte 10 und Nummer 4 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 verwendet werden. Die Stoffe dürfen nur verwendet werden, wenn sie den allgemeinen Anforderungen nach Artikel 8 Satz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 entsprechen. Artikel 6 Absatz 3 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 gilt entsprechend.
 
 (3) (weggefallen)
 
@@ -180,7 +180,7 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden
 
 2. Lebensmittelbedarfsgegenstände im Sinne des § 2 Nummer 2 Buchstabe c, wenn
 
-sie hinsichtlich der Beschichtung die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025 aufgeführten Stoffe über die dort jeweils in Spalte 10 festgesetzten Höchstmengen hinaus enthalten,
+sie hinsichtlich der Beschichtung die in Anhang I Nummer 1 Tabelle 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026 aufgeführten Stoffe über die dort jeweils in Spalte 10 festgesetzten Höchstmengen hinaus enthalten,
 
 3. in Anlage 5 aufgeführte Bedarfsgegenstände, wenn sie die dort in Spalte 3 genannten Stoffe über die in Spalte 4 festgesetzten Höchstmengen hinaus enthalten,
 
@@ -246,9 +246,9 @@ Darüber hinaus müssen der Hersteller oder der Einführer für Zwecke der Über
 
 (4) Wer Bedarfsgegenstände in Verkehr bringt, hat die Angaben nach Artikel 15 Abs. 1 Buchstabe a und b der Verordnung (EG) Nr. 1935/2004 in deutscher Sprache anzubringen.
 
-(5) Die in Artikel 1 Absatz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 bezeichneten Materialien und Gegenstände dürfen nur in den Verkehr gebracht werden, wenn ihnen die in Artikel 8 Absatz 1 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 entspricht.
+(5) Die in Artikel 1 Absatz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 bezeichneten Materialien und Gegenstände dürfen nur in den Verkehr gebracht werden, wenn ihnen die in Artikel 8 Absatz 1 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 entspricht.
 
-(6) Der in Artikel 2 Absatz 3 Nummer 4 der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 bezeichnete recycelte Kunststoff darf nur in den Verkehr gebracht werden, wenn ihm die in Artikel 5 Absatz 2 in Verbindung mit Artikel 29 der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 entspricht.
+(6) Der in Artikel 2 Absatz 3 Nummer 4 der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 bezeichnete recycelte Kunststoff darf nur in den Verkehr gebracht werden, wenn ihm die in Artikel 5 Absatz 2 in Verbindung mit Artikel 29 der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 genannte schriftliche Konformitätserklärung beigefügt ist und diese den Anforderungen des Anhangs III der Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 entspricht.
 
 # § 10a – Kennzeichnung von Schuherzeugnissen
 
@@ -338,9 +338,9 @@ b) entgegen Artikel 4 bei der Herstellung der dort genannten Materialien oder Ge
 
 2. gegen die Verordnung (EG) Nr. 450/2009 in der Fassung vom 29. Mai 2009 verstößt, indem er entgegen Artikel 5 Absatz 1 in Verbindung mit Absatz 2 Buchstabe c Ziffer i oder ii einen der dort genannten Stoffe benutzt,
 
-3. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 verstößt, indem er entgegen Artikel 4 Absatz 1 Materialien oder Gegenstände aus recyceltem Kunststoff in den Verkehr bringt, die die Anforderungen
+3. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 verstößt, indem er entgegen Artikel 4 Absatz 1 Materialien oder Gegenstände aus recyceltem Kunststoff in den Verkehr bringt, die die Anforderungen
 
-a) des Artikels 4 Absatz 2 in Verbindung mit Artikel 5 Absatz 1 oder Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025, jeweils auch in Verbindung mit Artikel 13 Absatz 1 oder Artikel 14 Absatz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 21. Februar 2025, an die Zusammensetzung der Materialien und Gegenstände aus recyceltem Kunststoff,
+a) des Artikels 4 Absatz 2 in Verbindung mit Artikel 5 Absatz 1 oder Artikel 9 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026, jeweils auch in Verbindung mit Artikel 13 Absatz 1 oder Artikel 14 Absatz 1 der Verordnung (EU) Nr. 10/2011 in der Fassung vom 2. Februar 2026, an die Zusammensetzung der Materialien und Gegenstände aus recyceltem Kunststoff,
 
 b) des Artikels 4 Absatz 3 Buchstabe a an den Einsatz einer geeigneten Recyclingtechnologie,
 
@@ -352,7 +352,7 @@ e) des Artikels 4 Absatz 4 Buchstabe b in Verbindung mit Artikel 7 Absatz 1 oder
 
 nicht erfüllen oder
 
-4. gegen die Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 verstößt, indem er entgegen Artikel 3 Absatz 1 Bisphenol A oder seine Salze verwendet oder die dort genannten Lebensmittelkontaktmaterialien oder -gegenstände in Verkehr bringt.
+4. gegen die Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 verstößt, indem er entgegen Artikel 3 Absatz 1 Bisphenol A verwendet oder die dort genannten Lebensmittelkontaktmaterialien oder -gegenstände in Verkehr bringt.
 
 (3) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 6 Satz 1 Bedarfsgegenstände in den Verkehr bringt, wenn sie dort genannte Stoffe über die festgesetzten Höchstmengen oder Restgehalte hinaus enthalten oder freisetzen.
 
@@ -400,7 +400,7 @@ a) entgegen Artikel 4 Buchstabe f in Verbindung mit Artikel 12 Absatz 1 und 2 Ma
 
 b) entgegen Artikel 13 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
-4. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 21. Februar 2025 verstößt, indem er
+4. gegen die Verordnung (EU) 2022/1616 in der Fassung vom 12. November 2025 verstößt, indem er
 
 a) entgegen Artikel 9 Absatz 1 Unterabsatz 2 in Verbindung mit Unterabsatz 3 Satz 1 die zuständige Behörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig informiert,
 
@@ -410,7 +410,7 @@ c) als Entwickler entgegen Artikel 10 Absatz 3 Unterabsatz 3 Satz 1 eine dort ge
 
 d) entgegen Artikel 25 Absatz 1 Buchstabe a eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder
 
-5. als Unternehmer entgegen Artikel 8 Absatz 3 Satz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 19. Dezember 2024 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt.
+5. als Unternehmer entgegen Artikel 8 Absatz 3 Satz 2 der Verordnung (EU) 2024/3190 in der Fassung vom 2. Februar 2026 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt.
 
 (+++ § 12 Abs. 2 Nr. 3: Zur Anwendung vgl. § 16 Abs. 16 +++)
 
@@ -775,11 +775,8 @@ Phthalate gelten als nicht verwendet, sofern ihre Konzentration im weichmacherha
 </tr>
 <tr class="odd">
 <td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">9.</td>
-<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">Materialien und Gegenstände aus Kunststoff im Sinne des Artikels 3 Nummer 1 der Verordnung (EU) Nr. 10/2011 und Lebensmittelbedarfsgegenstände im Sinne des § 2 Nummer 2 Buchstabe c hinsichtlich der Beschichtung</td>
-<td colspan="3" style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">2,4,4´-Trichlor-2´-hydroxydiphenylether<br />
-CAS-Nr.<br />
-0003380-34-5<br />
-PEM/REF-Nr. 93930</td>
+<td style="text-align: left; border-right: 0.5pt solid; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50">(weggefallen)</td>
+<td colspan="3" style="text-align: left; border-bottom: 0.5pt solid;" data-valign="top" data-charoff="50"> </td>
 </tr>
 <tr class="even">
 <td style="text-align: left; border-right: 0.5pt solid;" data-valign="top" data-charoff="50">10.</td>
@@ -1989,7 +1986,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 1        | 2                                                                                                                                                                                                                                 | 3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | 1\.      | (weggefallen)                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 2\.      | Bestimmung der Höchstmengen von Blei und Cadmium, die von Lebensmittelbedarfsgegenständen aus Keramik auf Lebensmittel übergehen dürfen                                                                                           | Grundregeln und Analysenmethode, die in den Anhängen I und II der Richtlinie 84/500/EWG in der Fassung vom 29. April 2005 genannt sind.                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| 3\.      | Bestimmung des Vinylchloridgehaltes bei Bedarfsgegenständen aus Vinylchloridpolymerisaten                                                                                                                                         | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches 1) unter der Gliederungsnummer B 80.32-1 (EG), Stand November 1981, veröffentlicht ist                                                                                                                                                                                                                                                                                                                                                          |
+| 3\.      | (weggefallen)                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 4\.      | (weggefallen)                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | 5a.      | Referenzprüfverfahren zur Bestimmung der Nickellässigkeit bei Bedarfsgegenständen im Sinne der Anlage 5a Nr. 1 bis 3 dieser Verordnung                                                                                            | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches unter der Gliederungsnummer B 82.02 - 6 (DIN EN 1811), Stand Oktober 1999, veröffentlicht ist                                                                                                                                                                                                                                                                                                                                                   |
 | 5b.      | Simulierte Abrieb- und Korrosionsprüfung zum Nachweis der Nickelabgabe von mit Beschichtungen versehenen Bedarfsgegenständen im Sinne der Anlage 5a Nr. 2 dieser Verordnung                                                       | Analysenmethode, die in der Amtlichen Sammlung von Untersuchungsverfahren nach § 64 Abs. 1 des Lebensmittel- und Futtermittelgesetzbuches unter der Gliederungsnummer B 82.02 - 7 (DIN EN 12 472), Stand Oktober 1999, veröffentlicht ist                                                                                                                                                                                                                                                                                                                                                 |

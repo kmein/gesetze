@@ -23,15 +23,13 @@ des § 31 Absatz 3 Satz 2 bis 8 der Gewerbeordnung in der Fassung der Bekanntmac
 
 4. KWK-Ausschreibungsverordnung,
 
-5. Erdölbevorratungsgesetz,
+5. Energiefinanzierungsgesetz,
 
-6. Erneuerbare-Energien-Gesetz,
+6. Verordnung (EU) 2015/936,
 
-7. Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates vom 9. Juni 2015 über die gemeinsame Regelung der Einfuhren von Textilwaren aus bestimmten Drittländern, die nicht unter bilaterale Abkommen, Protokolle, andere Vereinbarungen oder eine spezifische Einfuhrregelung der Union fallen (ABl. L 160 vom 25.6.2015, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2018/173 (ABl. L 32 vom 6.2.2018, S. 12) geändert worden ist, in der jeweils geltenden Fassung,
+7. Durchführungsverordnung (EU) 2016/2148,
 
-8. Durchführungsverordnung (EU) 2016/2148 der Kommission vom 7. Dezember 2016 zur Festlegung der Regeln für die Verwaltung und Aufteilung bestimmter durch die Verordnung (EU) 2015/936 des Europäischen Parlaments und des Rates für das Jahr 2017 eingeführter Höchstmengen für Textilwaren (ABl. L 333 vom 8.12.2016, S. 32), die zuletzt durch die Durchführungsverordnung (EU) 2017/992 (ABl. L 149 vom 13.6.2017, S. 66) geändert worden ist, in der jeweils geltenden Fassung,
-
-9. Durchführungsverordnung (EU) Nummer 498/2012 der Kommission vom 12. Juni 2012 über die Zuteilung von Zollkontingenten für Holzausfuhren aus der Russischen Föderation in die Europäische Union (ABl. L 152 vom 13.6.2012, S. 28), die zuletzt durch die Durchführungsverordnung (EU) 2021/11 (ABl. L 5 vom 8.1.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
+8. Durchführungsverordnung (EU) Nr. 498/2012.
 
 (2) Die Erhebung von Gebühren und Auslagen für gebührenfähige Leistungen, die vom Bundesamt für Wirtschaft und Ausfuhrkontrolle aufgrund anderer als der in Absatz 1 genannten Rechtsvorschriften erbracht werden, wird durch diese Verordnung nicht berührt.
 
@@ -47,6 +45,10 @@ des § 31 Absatz 3 Satz 2 bis 8 der Gewerbeordnung in der Fassung der Bekanntmac
 
 Für die Erhebung von Gebühren und Auslagen für eine gebührenfähige Leistung, die vor dem 1. Oktober 2021 beantragt oder begonnen, aber noch nicht vollständig erbracht wurde, sind die bis einschließlich zum 30. September 2021 geltenden gebührenrechtlichen Regelungen weiter anzuwenden.
 
+# § 3a – Übergangsvorschrift für gebührenfähige Leistungen nach dem Erneuerbare-Energien-Gesetz
+
+Für die Erhebung von Gebühren und Auslagen für eine gebührenfähige Leistung, die aufgrund des Erneuerbare-Energien-Gesetzes im Zeitraum vom 1. Oktober 2021 bis zum Ablauf des 31. Dezember 2022 beantragt oder begonnen, aber noch nicht vollständig erbracht wurde, ist § 1 Absatz 1 Nummer 6 in Verbindung mit Abschnitt 6 der Anlage dieser Verordnung in der am 31. Dezember 2022 geltenden Fassung anzuwenden.
+
 # § 4 – Inkrafttreten; Außerkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2021 in Kraft. Gleichzeitig tritt die Besondere-Ausgleichsregelung-Gebührenverordnung vom 5. März 2013 (BGBl. I S. 448), die zuletzt durch Artikel 8 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3138) geändert worden ist, außer Kraft.
@@ -54,12 +56,6 @@ Diese Verordnung tritt am 1. Oktober 2021 in Kraft. Gleichzeitig tritt die Beson
 # Anlage – (zu § 2 Absatz 1)Gebühren- und Auslagenverzeichnis
 
 (Fundstelle: BGBl. I 2021, 4319 - 4327)
-
- 
-
- 
-
- 
 
  
 
